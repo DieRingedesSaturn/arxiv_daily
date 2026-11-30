@@ -9,19 +9,19 @@
 - **ATel 范围**: 17680 之后
 ## 最新天文简报 (ATel)
 
-### [0] | ATel 18169: [Polarization behavior of comet 10P/Tempel after the outburst in late October](https://www.astronomerstelegram.org/?read=18169)
-- **日期**: 26 Nov 2026 UT | **源**: `10P/Tempel`
+### [1] | ATel 18171: [AT 2026aikp = NEXT26V001 = PNV J00422048+4120278 is Likely Not a Nova in M31](https://www.astronomerstelegram.org/?read=18171)
+- **日期**: 29 Nov 2026 UT | **源**: `AT 2026aikp`
 
-**爆发速递**: 本文报道了木星族彗星 10P/Tempel 在 2026 年 10 月爆发前后的多期 SLOAN r 波段成像偏振观测结果，探讨了爆发对尘埃颗粒特性的影响。
-**观测短评**: 该目标为太阳系彗星，属于非高能天体及暂现源，与本课题组的黑洞、活动星系核等核心研究领域完全无关，本组1米望远镜无需进行跟进观测。
+**爆发速递**: XOSS巡天项目在仙女座星系(M31)方向发现了一颗暂现源AT 2026aikp，初始测光显示其有一定程度的变亮。随后Ondrejov天文台0.65米望远镜进行了R波段和Hα窄带后随观测，发现其并未出现显著增亮且无Hα过剩。
+**观测短评**: 作者认为该源更倾向于是一颗前景变星而非M31的经典新星。虽然属于变星范畴且在我们的1米望远镜测光极限内，但由于其缺乏剧烈的爆发特征且科学意义有限，不建议投入望远镜资源进行跟进或申请其他大型设备观测。
 
 ---
 
-### [0] | ATel 18168: [Three outbursts of Comet 10P (Tempel)](https://www.astronomerstelegram.org/?read=18168)
-- **日期**: 24 Nov 2026 UT | **源**: `Comet 10P/Tempel`
+### [6] | ATel 18170: [Fermi-LAT detection of enhanced gamma-ray activity from the BL Lac PMN J0533-7216](https://www.astronomerstelegram.org/?read=18170)
+- **日期**: 29 Nov 2026 UT | **源**: `PMN J0533-7216`
 
-**爆发速递**: 本篇ATel简报报道了短周期彗星Comet 10P/Tempel在2026年过日心点前后通过LCO望远镜观测到的三次爆发事件，并分析了其内彗发形态变化及尘埃膨胀速度。
-**观测短评**: 该目标为太阳系彗星，与本课题组关注的致密星吸积、黑洞、AGN及大视场高能暂现源等核心研究领域完全无关，不具备光学后随观测和设备申请价值。
+**爆发速递**: Fermi-LAT望远镜观测到BL Lac型活动星系核PMN J0533-7216发生显著的伽马射线辐射增强，日均流量较4FGL目录平均值激增超过200倍，创下该源历史最高记录。
+**观测短评**: 该源属于活动星系核(AGN)，文章鼓励多波段观测。由于其位于南天球(Dec = -72度)，北半球的1m望远镜无法观测，且属于高能伽马射线耀发，对我们的光学跟进价值有限，暂无使用自有设备申请跟进的必要。
 
 ---
 
