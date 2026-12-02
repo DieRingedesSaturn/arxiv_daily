@@ -35,404 +35,418 @@
 
 *Tags: #arXiv #Astrophysics*
 
-## 重点关注 (21篇)
+## 重点关注 (23篇)
 
-### [10] | [Spectro-Temporal-Polarimetric View of GRS 1739-278 during its 2025--2026 outburst: Insights from Multi-mission Results](https://arxiv.org/abs/2611.35040v1)
-**Authors**: Subham Srimani, Dipak Debnath, Hsiang-Kuang Chang et al. | **Targets**: GRS 1739-278
+### [10] | [State-Space Modeling of X-Ray Spectral Component Variations in a Black Hole Binary](https://arxiv.org/abs/2611.39437v1)
+**Authors**: Tomoki Omama, Masahiro Tsujimoto, Makoto Uemura et al. | **Targets**: MAXI J1820+070
 
-> *利用多空间望远镜对黑洞X射线双星GRS 1739-278在2025-2026年爆发进行能谱、时变与偏振综合研究。*
+> *提出了一种基于状态空间模型的X射线谱分量变化联合时变分析方法，并应用于黑洞双星MAXI J1820+070的NICER观测数据中。*
 
-**研究背景**: 针对银河系瞬变X射线双星 GRS 1739-278 在 2025-2026 年的新一轮爆发，本次研究旨在通过多波段联合观测，揭示其异常爆发形态下的吸积盘几何结构与辐射物理机制。
+**研究背景**: 天体物理学中，X射线多能段光变曲线通常由多种物理来源不同的光谱成分混合而成，这种混合效应一直是传统时变分析的主要难民。
 
-**数据方法**: 本研究联合使用了 Swift/XRT、NuSTAR、IXPE、Insight-HXMT 以及 MAXI/GSC 的多卫星观测数据，开展了全面的能谱、时变与偏振（Spectro-Temporal-Polarimetric）综合研究。
+**数据方法**: 本文提出了一个联合光谱与时变建模框架，将光谱约束整合进状态空间框架内的动态因子模型中。研究人员利用NICER望远镜对黑洞X射线双星MAXI J1820+070低/硬态的观测数据进行了分析。
 
-**核心结论**: 爆发未呈现典型q型轨迹，时变分析发现B型QPO。宽能谱揭示其处于热占优的软态。偏振发现在2-8 keV达2.4%并在高能段显著上升。相对论反射拟合给出极高的黑洞自旋（$a_k\sim 0.95-0.98$），为探究内区吸积流几何提供了关键证据。
-
----
-
-### [10] | [Radio Emission Evolving with Quasi-Periodic Eruptions](https://arxiv.org/abs/2611.35369v1)
-**Authors**: Hiromichi Tagawa, Shigeo S. Kimura et al. | **Targets**: J0230+28
-
-> *探讨了超大质量黑洞X射线准周期爆发源J0230+28的射电辐射演化，提出并分析了星盘碰撞激波产生的同步辐射模型。*
-
-**研究背景**: X射线准周期喷发（QPEs）是超大质量黑洞吸积盘演化的新奇暂现源，主流模型将其归结为恒星与吸积盘的碰撞。针对具有10 GHz射电流量演化却尚无合理解释的QPE系统J0230+28，本研究旨在探讨其射电辐射的物理起源。
-
-**数据方法**: 本文基于理论推导，提出了一种新机制：恒星与吸积盘相互作用喷射出的气体与吸积盘风发生碰撞，从而产生激波并激发出同步辐射。结合同步辐射自吸收效应，对射电流量的演化时间尺度进行了理论估算。
-
-**核心结论**: 研究表明射电流量演化可持续数十天，且具有更长复发周期的事件因抛射物质量更大而更易被探测到。该模型为检验QPE的“星盘碰撞”图景提供了关键的时间节点预测，未来更高密度的射电观测将有效约束等离子体性质及星风密度剖面。
+**核心结论**: 该框架成功估计了康普顿化、盘黑体和软过剩三种成分的时变特性，揭示了盘→康普顿化→软过剩的信号传播序列及0.1秒与0.2秒的离散时滞。该时间尺度对应约100引力半径的截断吸积盘，验证了现有物理图像。
 
 ---
 
-### [10] | [Different origins for the line-emitting and photospheric components in Tidal Disruption Events: A case for ASASSN-14ae](https://arxiv.org/abs/2611.36956v1)
-**Authors**: Hare Takifuji, Keiichi Maeda et al. | **Targets**: ASASSN-14ae
+### [10] | [Energy Dependent Variability Properties of MAXI J1820+070 as Observed by NICER and AstroSat](https://arxiv.org/abs/2611.39607v1)
+**Authors**: Mary Bosco, V. Jithesh, Akash Garg et al. | **Targets**: MAXI J1820+070
 
-> *本文研究了潮汐撕裂事件ASASSN-14ae中辐射风驱动的外流模型，揭示了光球和发射线成分的不同起源及能量耦合机制。*
+> *利用NICER和AstroSat对黑洞X射线双星MAXI J1820+070开展宽能段能谱与时变分析，揭示了其吸积盘与电晕的物理机制。*
 
-**研究背景**: 潮汐瓦解事件（TDEs）通常被认为会抛射出对产生光学发射线起关键作用的外流，但其发射线与光球成分的具体起源机制长期存在争议，本研究旨在检验风驱动外流框架下的发射特性。
+**研究背景**: 深入理解黑洞X射线双星的吸积与冕区动力学机制，特别是揭示宽能段下X射线辐射的能量依赖变山特性，是探究致密天体周围极端物理环境的关键。
 
-**数据方法**: 研究团队基于风驱动外流理论框架，开展了精细的辐射转移计算以合成发射线属性，并将该理论模型成功应用并拟合了光学 TDE 目标 ASASSN-14ae 的观测数据。
+**数据方法**: 本研究利用 NICER 与 AstroSat 卫星对黑洞X射线双星 MAXI J1820+070 的近同时观测数据，对其 0.7-30 keV 宽能段光谱和时变性质进行了联合分析。
 
-**核心结论**: 研究表明，需高密度对比的两组分结构（致密光学厚内层与光学薄外层）才能同时复现观测特征。外流质量演化指向超爱丁顿盘驱动，而内层更可能为准流体静力学包层。两者能量均分且演化同步，揭示了吸积能先转化为外流动能、再通过相互作用耗散至包层的物理图景。
-
----
-
-### [10] | [A variable ADAF disk model for X-ray binary systems](https://arxiv.org/abs/2603.10311v3)
-**Authors**: Chun Xu et al. | **Targets**: GX 339-4, Her X-1
-
-> *提出了一种可变ADAF吸积盘模型，成功解释了黑洞X射线双星的爆发循环、硬度-强度图演化及能谱特征。*
-
-**研究背景**: 本研究旨在解决X波段双星系统中吸积盘构型与爆发演化机制的长期争议，特别是如何统一解释黑洞与中子星系统的复杂光谱与时变行为。
-
-**数据方法**: 论文提出了一种新型的可变平流主导吸积盘（ADAF/TADAF）理论模型。该模型包含外侧薄盘与内侧湍流、光学厚且尺寸可变的高温ADAF环面，并结合了二次费米加速机制。
-
-**核心结论**: 该模型成功重现了黑洞双星爆发的快升、峰值与衰减位相及硬度-强度图上的q轨演化，自然生成幂律X射线谱。它统一了截断盘图像与ISCO附近的铁发射线（如GX 339-4），并解释了Her X-1的35天周期，有望推广至活动星系核。
+**核心结论**: 证认该源处于不同光谱状态，在硬态下发现扰动均源自吸积盘并向内传播，且冕区参数变化大于吸积盘，证实冕区在主导变率中起关键作用，宽能段组合数据对完善变率物理图景至关重要。
 
 ---
 
-### [9] | [Testing X-ray reprocessing through optical continuum reverberation mapping of the X-ray weak AGN Mrk 304](https://arxiv.org/abs/2611.35199v1)
-**Authors**: Marcin Marculewicz, Edward M. Cackett, Russell W. Carroll et al. | **Targets**: Mrk 304
+### [10] | [Three-dimensional Simulations and Synthetic Polarization of the SS 433 Jet](https://arxiv.org/abs/2611.41623v1)
+**Authors**: Joana A. Kramer, Haocheng Zhang, Hui Li et al. | **Targets**: SS 433
 
-> *通过多波段光变监测研究活动星系核Mrk 304的时变特征，检验并挑战了标准X射线再处理模型。*
+> *通过三维相对论磁流体力学模拟与偏振辐射传输计算，研究了微类星体SS 433喷流中的磁场拓扑与同步辐射偏振特征。*
 
-**研究背景**: 本研究旨在检验标准X射线再处理模型在活动星系核（AGN）中的可行性，探讨X射线微弱的AGN Mrk 304中光学变率的物理起源。
+**研究背景**: SS 433作为经典的银河系微类星体，拥有持续且进动的相对论性喷流。近期X射线偏振观测揭示了高度有序的磁场及静止的高能辐射区，本研究旨在探究磁场拓扑结构如何影响再准直激波、喷流形态及偏振同步辐射，以约束观测到的X射线偏振磁场结构。
 
-**数据方法**: 研究团队联合使用了佐瓦达天文台（Zowada Observatory）的多波段（$u, g, r, i, z$）同步测光监测数据与NuSTAR存档X射线数据，并运用PyCCF和JAVELIN时间序列分析工具测量了波段间的时间延迟。
+**数据方法**: 本研究利用PLUTO代码进行了一系列三维相对论磁流体力学（RMHD）模拟，重点探索了纯极向、纯环向及混合螺旋磁场构型，并通过3DPol偏振辐射传输代码对模拟结果进行后处理，生成可直接与观测比对的合成同步辐射强度与偏振图。
 
-**核心结论**: 结果发现Mrk 304的X射线能量不足以仅靠再处理驱动光学/紫外变率，且高频下时间滞后趋于零。这挑战了标准外盘再处理模型，表明其可能源自极紫外对宽线区的辐照或存在其他混杂机制。
-
----
-
-### [9] | [The multi-wavelength evolution of the Luminous Red Nova AT2021aess](https://arxiv.org/abs/2611.36057v1)
-**Authors**: F. Guidolin, A. Pastorello, M. D. Stritzinger et al. | **Targets**: AT 2021aess
-
-> *本文分析了极亮红新星AT 2021aess的多波段光变与光谱演化，揭示其具有大质量前身星系统。*
-
-**研究背景**: 亮红新星（LRNe）是一类由恒星合并或包层相互作用引起的暂现源。AT 2021aess是迄今发现光度最高、持续时间最长的LRN之一，对其多波段演化的研究旨在揭示大质量恒星演化末期的物理机制与爆发特征。
-
-**数据方法**: 本文展示了该暂现源在光学和近红外波段的光变与光谱数据。通过密集的测光监测构建了采样极佳的光变曲线，并利用光谱观测追踪了从发现到第二个峰值的演化过程，同时通过档案图像检查了其前身星系统。
-
-**核心结论**: 该暂现源光变呈双峰结构，光谱随时间由蓝变红并涌现金属吸收线。研究推测其前身星总质量在50至70太阳质量之间，为拥有大质量前身星的极少数LRNe样本提供了关键补充，并对极端亮红新星的物理模型作出了新限制。
+**核心结论**: 磁场拓扑是调控喷流准直和激波演化的关键。环向场产生最窄的外流与最强的再准直激波；而极向场主导的模型产生与IXPE观测相符的高且稳定的偏振分数及沿喷流方向的磁场，为解析微类星体喷流磁结构提供了关键理论支撑。
 
 ---
 
-### [9] | [Discovery of a New Transient X-ray Source in M51 Detected in the Ultraluminous Regime](https://arxiv.org/abs/2611.37866v1)
-**Authors**: Anastasiya Yilmaz, Debora Lan\v{c}ov\'{a}, Felix F\"urst et al. | **Targets**: M51, M51 X*
+### [10] | [15-Year X-ray Study Links Variable Mass Accretion to Changing Look Behavior in AGN NGC 7582](https://arxiv.org/abs/2609.32324v2)
+**Authors**: Santanu Mondal, V. Jithesh, Neeraj Kumari et al. | **Targets**: NGC 7582
 
-> *本文利用多台X射线望远镜发现了M51星系中一个经历超爱丁顿吸积的新暂现X射线源。*
+> *通过15年X射线观测研究变源活动星系核NGC 7582，揭示了其吸积率变化与“变脸”行为及硬态X射线双星的相似性。*
 
-**研究背景**: 揭示近邻星系中极端X射线源的物理性质与吸积机制，是理解超大质量或恒星级致密天体高吸积率行为的关键。本研究旨在探究 M51 星系中新发现的暂现 X 射线源 M51 X* 的长期变率与爆发特征。
+**研究背景**: 变脸活动星系核（CLAGN）会在光学、紫外及X射线波段展现出快速的光谱状态转变，其物理机制一直是天体物理学界探讨的热点。本研究旨在通过长达十五年的X射线监测，揭示NGC 7582中“变脸”行为的根本起因。
 
-**数据方法**: 本研究联合使用了 Swift、XMM-Newton 和 Chandra 空间望远镜在 2018 年 6 月至 8 月期间的多波段观测数据，并结合了跨越二十多年的历史存档数据，对其进行了光谱与时变分析。
+**数据方法**: 本研究分析了来自Suzaku、XMM-Newton和NuSTAR望远镜长达十五年的X射线观测数据，深入探究了视线方向上的氢柱密度变化，并结合黑洞质量估算探讨了动力学、粘滞及热时标。
 
-**核心结论**: M51 X* 在 2018 年爆发期间光度达到超亮 X 射线源（ULX）区间，峰值后快速衰减；其光谱持续软态且未发现显著脉冲。这表明该源是由恒星级致密天体驱动的超爱丁顿吸积系统，为研究恒星级黑洞或中子星的高吸积物理提供了新样本。
-
----
-
-### [9] | [Detection of a warm absorber in a highly variable low-redshift quasar](https://arxiv.org/abs/2611.29990v2)
-**Authors**: SH. M. Shehata, Samuzal Barua, Ranjeev Misra et al. | **Targets**: 3XMMJ115535.8+232723
-
-> *利用XMM-Newton和Chandra对低红移类星体3XMM J115535.8+232723进行X射线光谱分析，首次探测到了变星系中的热吸收体及其变标特征。*
-
-**研究背景**: 目标源 3XMMJ115535.8+232723 是一个红移 $z=0.136$ 的低红移、射电宁静类星体，展现出异常的光谱特性。此前对其 X 射线性质及剧烈变源特征缺乏系统研究，探究其长期的 X 射线光谱演化具有重要意义。
-
-**数据方法**: 本研究联合使用了 *XMM-Newton* 与 *Chandra* 卫星在 2000 至 2008 年间获取的多期 X 射线观测数据。通过对不同光变状态下的 0.3–10 keV 光谱进行提取，采用了包含吸收幂律模型与暖吸收体成分的综合模型进行详细拟合与光谱分析。
-
-**核心结论**: 首次光谱分析揭示了约 0.7 keV 处由部分电离物质（暖吸收体）产生的强吸收特征。其柱密度与电离参数在不同观测中变幅超一个量级，表明中心存在距黑洞约 1000 个引力半径的高密度云团及远处的低密度云团，为活动星系核风的物理图像提供了新证据。
+**核心结论**: 研究表明，视线方向的 obscuration 与失效风（failed wind）模型相关，而质量吸积率的变化是驱动失效风与变脸行为的唯一关键，其吸积特征类似于低质量X变星的硬态。该成果直接关联了日冕与宽发射线区（BLR），深化了对AGN变脸物理驱动力的理解。
 
 ---
 
-### [8] | [Multiwavelength study of NGC 2993 and its candidate ultraluminous X-ray sources](https://arxiv.org/abs/2611.37480v1)
-**Authors**: Anastasia Kilina, Olivier Godet, Beno\^it Epinat et al. | **Targets**: NGC 2993, NGC 2992
+### [9] | [General Relativistic Radiative Transfer with a Physics-Motivated Electron Temperature Model](https://arxiv.org/abs/2611.38167v1)
+**Authors**: Yi Tung Tsang, Kaushik Satapathy, Chi-kwan Chan et al. | **Targets**: Sgr A*
 
-> *利用多波段观测研究星系NGC 2993中的超亮X射线源候选体及其对星际介质的影响。*
+> *本文利用广义相对论辐射转移模型研究黑洞吸积盘中的电子热力学，并评估了物理模型对Sgr A*事件观测特征的影响。*
 
-**研究背景**: 超亮X射线源（ULX）是超临界吸积致密天体，常通过辐射或星风电离周围星际介质（ISM）。本文旨在研究相互作用星系NGC 2993中两个ULX候选体及两个中心源的性质，探讨其局部环境及对ISM的影响。
+**研究背景**: 黑洞吸积盘中电子热力学的精确建模长期面临挑战。传统参数化 $R_\mathrm{l}$-$R_\mathrm{h}$ 模型缺乏对无碰撞等离子体微观物理的显式描述，限制了对黑洞物理性质的高效推断。
 
-**数据方法**: 本文结合了多波段档案数据：利用Chandra和XMM-Newton的X射线观测数据分析光谱变率与通量；借助甚大望远镜（VLT）的MUSE积分视场光谱研究NGC 2993 ISM的空间分辨性质；并使用哈勃太空望远镜（HST）图像对ULX候选体进行光学对应体光度测量。
+**数据方法**: 本研究探索了将 Satapathy 等人提出的物理动机电子温度模型（简称 SPO 模型）植入射线追踪代码 ipole 中，生成了合成图像，并将其与最佳拟合的 SANE 模型进行对比，评估其与事件视界望远镜（EHT）对 Sgr A* 观测结果的一致性。
 
-**核心结论**: 研究发现ULX2具有点状光学对应体，而ULX1位于一个分辨出的年轻星团中。虽然未检测到明显的直接电离或激波证据，但在ULX1位置发现了局域氮富集，可能源于双星演化或沃尔夫-拉叶星。同时，排除了该星系存在活动星系核（AGN）活动的可能。
-
----
-
-### [6] | [Nova-driven Dynamical Friction Regulates the Survival of Cataclysmic Variables](https://arxiv.org/abs/2611.35639v1)
-**Authors**: Vladislav Dodon, Xiang-Dong Li, Diogo Belloni et al.
-
-> *研究表明新星喷发产生的新星驱动动力学摩擦调节了激变变星的演化与生存，很好地解释了其白矮星质量分布。*
-
-**研究背景**: 激变变星演化中长期存在一个未解之谜：其白矮星质量系统性地大于分离态祖先星，表明低质量白矮星系统在演化中被优先移除。虽然总体模型可通过引入经验角动量损失来重现这一特征，但其物理机制十多年来一直未明。
-
-**数据方法**: 本研究采用理论推导与双星布居数合成方法，引入并计算了新星爆发期间由喷发物对伴星施加的气体力学动力学摩擦，并结合基于新星演化计算的喷发速度规律评估了其导致的角动量损失。
-
-**核心结论**: 研究发现，低质量白矮星的新星喷发速度更慢，受伴星引力聚焦更强，从而产生更强的阻力并驱动系统走向不稳定质量转移。这一物理机制成功重现了观测到的激变变星白矮星质量分布。
+**核心结论**: 研究发现 SPO 模型使发射更集中于黑洞附近，形成更不对称且光学上更薄的吸积盘，显著影响偏振与光变特征。同时，调节传统模型的参数可模拟 SPO 部分特征，揭示了物理与参数化模型间存在简并性。
 
 ---
 
-### [6] | [Radiative GRMHD simulations of super-Eddington accretion on neutron stars, ultra-compact stars, and black holes](https://arxiv.org/abs/2611.35953v1)
-**Authors**: Fatemeh Kayanikhoo, Debora Lan\v{c}ov\'a, Maciek Wielgus et al.
+### [9] | [Zooming Out From Magnetically-Dominated Quasar Disks: Radiation and Outflows From ISCO to Parsec Scales](https://arxiv.org/abs/2611.38339v1)
+**Authors**: Philip F. Hopkins, Jaeden Bardati, Hyerin Cho et al.
 
-> *利用广义相对论辐射磁流体动力学模拟研究了超爱丁顿吸积下中子星、致密星和黑洞的吸积流与辐射效率。*
+> *通过大规模时空跨度模拟研究了磁化类星体吸积盘从ISCO到秒差距尺度的辐射与外流物理。*
 
-**研究背景**: 该研究旨在探讨在超爱丁顿吸积流中，X射线双星中心致密天体的紧致度如何影响吸积动力学、辐射效率及表观光度，以揭示极端超亮X射线源（ULX）的能量机制。
+**研究背景**: 链接超大质量黑洞微观吸积盘（ISCO）与宏观星际介质（秒差距量级）的反馈过程，是理解类星体演化的关键，但以往模拟受限于多尺度物理与时间步长，难以自洽连接小尺度辐射与大尺度反馈。
 
-**数据方法**: 研究采用通用相对论辐射磁流体动力学（GRMHD）模拟方法，对质量同为 $2.2\,M_{\odot}$ 的标准中子星、超致密星以及黑洞周边的超爱丁顿吸积过程进行了数值建模。
+**数据方法**: 本文采用时间膨胀数值方法进行突破性拓展，将广义相对论磁流体力学模拟演化时间延长至约 $10^4$ 年（覆盖 $10^{9.5} G M_{\rm BH}/c^3$），系统研究了 Eddington 比吸积率在 $0.001 \lesssim \dot{m} \lesssim 30$ 范围内的辐射与外流特性。
 
-**核心结论**: 结果表明，具有实体表面和磁场的致密星能够产生强烈的喷流与几何辐射束射，其表观光度可达爱丁顿极限的100倍以上，辐射效率显著高于同质量黑洞。这证实了具磁场的超致密星是ULXs的潜在吸积体。
-
----
-
-### [6] | [Global Disc Simulations of the Magnetorotational Instability using Smoothed Particle Magnetohydrodynamics](https://arxiv.org/abs/2611.35984v1)
-**Authors**: Jacksen Narvaez Coral, Terrence S. Tricco, Yona B. Lapeyre et al.
-
-> *该论文使用光滑粒子磁流体力学（SPMHD）进行了全局吸积盘磁转动不稳定性（MRI）的三维数值模拟。*
-
-**研究背景**: 磁转动不稳定性（MRI）是吸积盘湍流和角动量输运的核心机制。目前该机制多基于网格方法研究，基于粒子方法的光顺粒子磁流体动力学（SPMHD）在局地模型中虽获成功，但全球吸积盘模型仍属空白。
-
-**数据方法**: 本研究使用 Phantom 和 Shamrock SPMHD 代码，首次开展了三维理想磁流体动力学全球吸积盘模拟，最高分辨率达到一亿个粒子，初始采用纯环形磁场且等离子体 $\beta=25$，并测试了几何密度加权梯度离散化方法以抑制耗散。
-
-**核心结论**: 最高分辨率计算成功复现了 MRI 驱动湍流的关键特征，包括环形磁场的周期性反转（蝴蝶图）、麦克斯韦应力主导角动量输运。研究表明，在数值耗散低且粒子数大于 2,000 万时，SPMHD 能够有效模拟磁化吸积盘中的 MRI 湍流。
+**核心结论**: 模拟成功追踪了从内盘到影响半径（ROI）的跨尺度辐射与外流。高吸积率下产生宽角辐射压驱动外流，动量加载达 $\sim 10 L/c$，速度跨越 $10^2 - 10^5\text{ km s}^{-1}$，对应多种观测外流形态；低吸积率下则转变为辐射低效吸积流。
 
 ---
 
-### [6] | [Revisiting the electromagnetic perspective on the black hole mass distribution](https://arxiv.org/abs/2611.36596v1)
-**Authors**: Aina S. Nambena (Institute for Theoretical Physics, Heidelberg University), Fabian R. N. Schneider (Heidelberg Institute for Theoretical Studies et al.
+### [9] | [A relativistic inflow candidate in a quasar at cosmic noon](https://arxiv.org/abs/2610.10267v2)
+**Authors**: Yerong Xu, Xiurui Zhao, Elena Bertola et al. | **Targets**: WISEA J094835.95+432302.6
 
-> *本文利用X射线双星等电磁观测数据重新构建了40个黑洞的质量分布样本，探讨了质量间隙问题。*
+> *本文利用XMM-Newton光谱在宇宙中午时期的类星体中发现了一个相对论性吸入流候选体。*
 
-**研究背景**: 电磁观测（EM）此前推测中子星与黑洞之间存在质量间距，但引力望远镜未发现此现象。本研究旨在通过成倍扩充的电磁观测黑洞样本，重新审视并对比两类观测在黑洞质量分布上的差异。
+**研究背景**: 宇宙正午是恒星形成和黑洞吸积活动的峰值时期，理论预期该阶段会伴随强烈的吸积与外流现象，探测此处的极端气体动力学对于理解黑洞演化至关重要。
 
-**数据方法**: 研究汇编了包含X射线双星、惰性黑洞双星系统及微引力透镜事件在内的40个具有精确质量测量的黑洞样本，样本量较以往增加一倍。并采用分层贝叶斯框架，拟合了四种不同灵活度的参数模型以约束黑洞质量分布。
+**数据方法**: 研究团队分析了类星体 WISEA J094835.95+432302.6（红移 $z=1.893$）的 XMM-Newton X射线谱，并通过考虑“look-elsewhere effect”的蒙特卡洛模拟评估了吸收特征的置信度。
 
-**核心结论**: 结果显示5至10太阳质量处存在主要峰值（约占半数系统），且质量分布平滑下降，无证据表明存在尖锐的质隙，这与引力波观测结果一致。然而，该分析基于现今质量而非诞生质量，未来仍需结合金属度和自旋演化通道作进一步约束。
-
----
-
-### [6] | [HST Ultraviolet Spectroscopic and Multi-band Imaging Constraints on the Candidate Coalescing Supermassive Black Hole Binary SDSS J1430+2303](https://arxiv.org/abs/2611.35381v1)
-**Authors**: Arran C. Gross, Xin Liu, Liam Nolan et al. | **Targets**: SDSS J1430+2303
-
-> *利用哈勃望远镜的紫外光谱和多波段成像对候选超大质量黑洞双星SDSS J1430+2303进行观测检验，结果不支持即将并合的假说。*
-
-**研究背景**: SDSS J1430+2303曾被解读为处于即将合并阶段的超大质量黑洞双星候选体。本研究旨在通过高分辨率紫外光谱与多波段成像，检验其双星合并模型的物理预言。
-
-**数据方法**: 研究团队利用哈勃空间望远镜（HST）的STIS近紫外光谱和WFC3三波段成像数据，对该源的近紫外连续谱缺口、宽发射线运动学特征（如Mg II与H$\beta$的相对位移及轮廓）以及宿主星系形态进行了系统分析。
-
-**核心结论**: 观测未发现明确的紫外连续谱缺口，Mg II与H$\beta$表现为单峰且存在约640 km/s的蓝移，宿主星系呈椭圆/S0型且无显著潮汐特征。结合22年后的多波段监测未见持续周期性，本研究不支持该系统为即将合并的超大质量黑洞双星。
+**核心结论**: 谱中发现两个红移吸收特征（静止帧 $\sim4.6$ 和 $\sim5.7$ keV），较强特征对应约 $0.37c$ 的超快内流候选体（UFI）。若经后续观测证实，该发现将把UFI候选体推至宇宙正午时期。
 
 ---
 
-### [6] | [Hierarchical Bayesian full-Stokes imaging and polarimetric calibration with Comrade: A 25-source 15 GHz VLBA benchmark](https://arxiv.org/abs/2611.35550v1)
-**Authors**: Jongho Park, Paul Tiede et al. | **Targets**: M87
+### [9] | [X-ray Flare Evolution and Changing-Look Nature of the TeV Blazar OQ 334](https://arxiv.org/abs/2611.21518v2)
+**Authors**: Navaneeth P K, Gopal Bhatta, Cosimo Nigro et al. | **Targets**: OQ 334, B2 1420+326
 
-> *本文利用层次贝叶斯全Stokes成像与偏振定标方法对25个活动星系核（AGN）的VLBA 15 GHz数据进行分析。*
+> *本文对TeV耀变体OQ 334进行了多波段联合观测与X射线光谱变山研究，探讨了其光变行为与吸积-喷流物理。*
 
-**研究背景**: 贝叶斯正演模型在视界尺度VLBI中展现出超分辨率潜力，但此前尚未在活动星系核（AGN）的大尺度、复杂喷流巡天观测中得到充分测试。
+**研究背景**: 变源 OQ 334 是极少数在 FSRQ 和 BL Lac 状态之间发生重复“变脸”（Changing-Look, CL）的喷流活动星系核之一。探究其 X 射线耀发演化与 CL 特性的物理关联，对理解这类特殊天体的喷流动力学和辐射机制至关重要。
 
-**数据方法**: 本研究利用甚长基线阵列（VLBA）在15 GHz观测的25个AGN样本，应用分层Comrade贝叶斯框架，对全Stokes亮度分布、剩余天线增益及仪器偏振泄漏（D项）进行联合推演，并与传统CLEAN+GPCAL方法进行对比。
+**数据方法**: 研究团队利用 Swift-XRT 在 2017 年 12 月至 2024 年 9 月期间的多波段数据，重点分析了三次 X 射线耀发的光谱演化与时变滞后特征，并结合单区轻子模型对宽带光谱能量分布（SEDs）进行了拟合。
 
-**核心结论**: 结果表明，贝叶斯重建与传统方法在标称分辨率下高度一致。原生分辨率重建成功揭示了M87边缘增亮的喷流与反喷流，以及被传统CLEAN图像平滑掉的偏振特征，证明了该方法在巡天尺度VLBI中的实用性与可靠性。
-
----
-
-### [6] | [Probing the High-Energy Emission of the VHE-emitting Changing-Look Blazar B2~1420+32](https://arxiv.org/abs/2607.20375v2)
-**Authors**: Anjum Peer, Zahir Shah, Sikandar Akbar et al. | **Targets**: B2 1420+32
-
-> *利用多波段观测对变脸耀变体B2 1420+32进行能谱与时变分析，探讨其高能辐射机制与喷流物理。*
-
-**研究背景**: 变脸耀变体 B2 1420+32 是一类特殊的甚高能伽马射线源，探究其多波段时变与宽波段光谱能量分布，对揭示其极端相对论喷流的物理机制与高能辐射起源至关重要。
-
-**数据方法**: 本研究利用 Fermi-LAT、Swift-XRT 和 Swift-UVOT 在 MJD 58818-60721 期间的多波段监测数据，划分出五个活动状态，并采用同步辐射自康普顿（SSC）、外场康普顿（EC）及其组合模型对宽波段光谱能量分布进行物理建模。
-
-**核心结论**: 观测发现该源经历了强烈的伽马射线耀发，变率呈强烈的能量依赖性。SSC+EC 复合模型（引入源自红外环面的种子光子）成功自洽地解释了甚高能辐射；研究表明多普勒增强与喷流能量学决定了活动水平，而截断能量则调控了耀发间的光谱演化。
+**核心结论**: 随着耀发进行，X 射线光谱逐渐变硬，光变滞后从顺时针演化为多环轨迹。不同 CL 状态对应着不同的 X 射线谱指数，揭示了同步辐射与逆康普顿辐射贡献的动态平衡，证实了 X 射线是探究该源变脸机制的灵敏探针。
 
 ---
 
-### [6] | [An Exact Engine for Black-Hole Jets: A Self-Gravitating Einstein--Maxwell Split-Monopole Solution](https://arxiv.org/abs/2609.02742v2)
-**Authors**: Yu Wang et al.
+### [8] | [Evolution of Binary Systems with a Black Hole Component: Low- and Intermediate-Mass Donor Systems](https://arxiv.org/abs/2611.38162v1)
+**Authors**: Kadri Yakut, Belinda Kalomeni, Saul A. Rappaport et al.
 
-> *本文提出了一个自引力的爱因斯坦-麦克斯韦分裂单极子精确解，用于研究黑洞喷流的引擎机制及能量提取上限。*
+> *通过长期演化模型研究了黑洞低质量X-快双星的质量转移历史、X射线辐射对演化轨迹的影响及潜在的极短周期子类。*
 
-**研究背景**: 自布兰福德-日纳杰机制提出五十年来，黑洞喷流长期依赖无力电动力学在给定度规下的测试场近似，忽略了喷流磁场自身的引力效应。
+**研究背景**: 银河系黑洞低质量X射线双星的演化历史及X赛辐照对其质量转移的影响尚待深入理解，探究双星系统尤其是低质量和中等质量施主星系统的长期演化规律是天体物理学的重要课题。
 
-**数据方法**: 该研究构建了一个自引力的爱因斯坦-麦克斯韦分裂单极精确解，通过将两个磁性赖斯纳-诺斯特朗几何拼接并引入赤道电流片与磁层等离子体，在静止及一阶旋转下推导了解析模型。
+**数据方法**: 本研究结合规则网格与双星布居数合成方法，利用MESA演化代码计算了约7.9万条无辐照及约4.4万条有辐照的长期演化序列，系统对比了轨道周期、施主星质量、质量比及有效温度与动力学约束黑洞双星观测数据的契合度。
 
-**核心结论**: 研究发现稳态喷流不可行，工作喷流实为耗散衰减过程；磁通量与自旋共享极值预算，将喷流功率上限锁定于 $c^5/48G$；最大自旋黑洞可释放 9.2% 的质量，揭示了强磁场下黑洞与自身喷流场的角动量转换。
-
----
-
-### [6] | [Superoutbursts and Superhumps of Cataclysmic Variables observed with TESS](https://arxiv.org/abs/2609.12461v2)
-**Authors**: Qi-Bin Sun, Sheng-Bang Qian, Li-Ying Zhu et al. | **Targets**: RZ LMi, ASASSN-14kj
-
-> *利用TESS空间望远镜对30个SU UMa型激变变星的超爆发和超驼峰现象进行系统性光变分析。*
-
-**研究背景**: 超大爆发和超峰是SU UMa型激变变星的典型特征，但受限于地面观测，超峰演化行为多样性的制约尚不充分，迫切需要高质量空间光变数据来检验吸积盘动力学与岁差模型。
-
-**数据方法**: 本文利用凌日系外行星巡天卫星（TESS）的高频光变数据，对30个SU UMa型矮新星的37次超大爆发事件进行了系统性分析。
-
-**核心结论**: 研究在29个系统中检测到相干超峰信号（含6个新发现），确定或精化了13个天体的轨道周期，推导出18个系统的动力学质量比。数据清晰解析了经典的三阶段超峰演化，发现RZ LMi等系统打破了标准模板，且3个系统在正常爆发期间持续存在超峰，表明偏心吸积盘结构可存活至超大爆发之后，揭示了热吸积与潮汐偏心循环的解耦。
+**核心结论**: 研究表明无辐照与有辐照模型均能复现短周期系统，揭示了约2600条无辐照径迹可演化至施主星小于0.1太阳质量、周期10分钟至3小时的潜在长寿新天体类群，并预测了致密CO核心遗迹的演化特征。
 
 ---
 
-### [6] | [The origin of the apparent ultraluminous X-ray source deficit in NGC 3256](https://arxiv.org/abs/2611.25857v2)
-**Authors**: N. Torres-Alb\`a (Department of Astronomy, University of Virginia, P.O. Box 400325 et al. | **Targets**: NGC 3256
+### [8] | [Starclashes: X-Ray Bursts from Relativistic Stellar Collisions near Massive Black Holes](https://arxiv.org/abs/2611.40309v1)
+**Authors**: Huan Yang, Mengqi Yang, Houyi Sun et al.
 
-> *利用Chandra观测研究NGC 3256中的超亮X射线源，发现高金属丰度解释了其表面上的ULX亏缺现象。*
+> *该论文研究了超大质量黑洞附近恒星高速碰撞产生的X射线爆发及多波段对应体，契合课题组对暂现源与吸积物理的研究兴趣。*
 
-**研究背景**: 极亮X射线源（ULX）通常与大质量X射线双星相关，因此其数量应随恒星形成率（SFR）增加。然而，以往研究发现发光红外星系（LIRGs）似乎普遍存在ULX数量亏缺的现象，本研究旨在探究其背后的物理原因。
+**研究背景**: 准周期喷发星盘碰撞模型表明，超大质量黑洞附近存在数百引力半径轨道上的恒星伴星，这些伴星与周围恒星的碰撞率及由此产生的极端天体物理现象尚待探究。
 
-**数据方法**: 本研究分析了三次钱德拉X射线天文台（Chandra）对合并型LIRG星系NGC 3256的观测数据。通过表征其所有探测到的X射线点源光度，构建了该星系的ULX光度函数，并探讨了宿主星系的星际消光和金属丰度对ULX数量的影响。
+**数据方法**: 本研究利用核星团的时间依赖Fokker-Planck模型估算碰撞率，并通过三维辐射流体力学模拟，分析了相对论速度下恒星碰撞产生的高能激波火球及其辐射特征。
 
-**核心结论**: NGC 3256实际拥有10-15个ULX，是已知ULX最丰富的星系之一。研究表明，当计入其极高的金属丰度后，该星系并不存在ULX亏缺甚至可能过剩。高消光并非解释ULX/SFR比值的必要因素，若消光确实存在影响，则LIRG生产ULX的效率可能显著高于普通星系。
-
----
-
-### [6] | [The critical role of clumping in line-driven disc winds](https://arxiv.org/abs/2512.05029v2)
-**Authors**: Amin Mosallanezhad, Christian Knigge, Nicolas Scepi et al.
-
-> *研究表明小尺度团块化能显著降低吸积盘风的电离态，从而解决辐射流体力学模拟中辐射压驱动盘风被抑制的问题。*
-
-**研究背景**: 谱线辐射压驱动是解释吸积白矮星和活动星系核盘风的重要机制，但传统辐射流体力学模拟常因过度电离导致谱线不透明度下降、驱动力淬灭而无法产生有效外流。
-
-**数据方法**: 本研究采用微团块近似（microclumping approximation）开展辐射流体力学模拟，通过引入不同的体积填充因子（$f_V \sim 0.1$-$0.001$）来考察小尺度团块对盘风动力学的影响。
-
-**核心结论**: 团块结构能有效降低气体电离态并恢复谱线驱动力，显著提升质量流失率（在强团块模型下 $\dot{M}_{\rm wind}/\dot{M}_{\rm acc}\!\gtrsim\!10^{-4}$）。同时，该模型成功复现了平滑风模型缺失的紫外共振线，并能修正宽波段光学/紫外光谱能量分布，为解决理论与观测的冲突提供了自洽的物理方案。
+**核心结论**: 结果显示碰撞率约为每伴星每年 $10^{-5}$ 至 $10^{-4}$ 次，产生持续数小时的强X-ray爆发，并可能伴随光学与射电对应体，为探测超大质量黑洞附近的恒星群落提供了独立新途径。
 
 ---
 
-### [6] | [Physically motivated AGN emissivity profiles and their effects on quasar microlensing signatures. 1. Multi-epoch accretion disc size inference](https://arxiv.org/abs/2607.03291v2)
-**Authors**: Scott Hagen (IFPU, SISSA, INAF-OATs) et al.
+### [8] | [Energy extraction via magnetic reconnection in slowly spinning Kerr black holes: The role of the magnetosphere](https://arxiv.org/abs/2611.41254v1)
+**Authors**: Jibril Ben Achour, Ileyk El Mellah et al.
 
-> *本文研究了活动星系核中宽线区漫射辐射对类星体微引力透镜效应及吸积盘尺寸推断的影响。*
+> *该论文研究了慢转Kerr黑洞磁层中磁重联过程及等离子体动力学，探讨了通过磁重联提取黑洞转动能量的新机制。*
 
-**研究背景**: 类星体微引力透镜是探测微角秒级吸积盘大小的关键手段。但光学/紫外观测得到的吸积盘尺寸普遍比标准Shakura-Sunyaev理论预期的大，长期存在“吸积盘尺寸之谜”，此前研究多忽略了更大空间尺度的宽发射线区（BLR）漫射辐射的影响。
+**研究背景**: 黑洞磁层中的磁场重联被视为驱动吸积黑洞高能耀斑的重要机制。传统解析模型预测，利用重联产生的等离子体团（plasmoids）提取黑洞转动能量通常要求黑洞自旋较高（$a\sim 0.8$以上），这与数值模拟和低自旋黑洞观测存在差距。
 
-**数据方法**: 本文基于物理驱动的 agnsed 模型构建了能量自洽的辐射率剖面，并结合 cloudy 预测了漫射 BLR 成分。通过将其与代表性的微引力透镜放大图进行卷积，生成了模拟微引力透镜光变曲线，以评估不同物理条件下的源尺寸推断结果。
+**数据方法**: 本研究采用了创新的理论推导与解析模型，首次将布兰德福特-日涅克（BZ）磁层的动力学效应纳入等离子体运动方程中，突破了以往忽略大规模磁层环境影响的局限。
 
-**核心结论**: 研究表明，BLR 的引入会平滑焦散线网络，导致若将其纯粹解释为致密吸积盘会产生显著偏差。这种偏差取决于漫射辐射对光谱能量分布的贡献分数。该结论成功解释了部分微引力透镜推断出的吸积盘尺寸过大问题。
+**核心结论**: 研究解析地证明，BZ磁层对上游等离子体施加的漂移效应，使得即使在自旋和磁化强度任意小（非零）的情况下，也能产生具有负Killing能量的等离子体团。该成果弥合了解析模型与数值模拟间的鸿沟，彰显了磁层结构在黑洞能量提取中的关键作用。
 
 ---
 
-## 其他相关 (61篇)
+### [7] | [Mean-motion Resonances in the Accretion Disks of Active Galactic Nuclei](https://arxiv.org/abs/2510.12895v2)
+**Authors**: Marguerite Epstein-Martin, Nicholas Stone, Juliette Becker et al.
 
-- **[3]** [Spectral modelling of IXPE HSP blazars: exploring one-zone and two-zone leptonic scenarios](https://arxiv.org/abs/2611.35091v1)
-  - *利用IXPE等多波段观测数据对HSP耀变体喷流进行单区和双区轻子模型光谱拟合与偏振分析。*
-- **[3]** [A Multi-Wavelength Search for Nearby Black Holes Accreting from the Interstellar Medium](https://arxiv.org/abs/2611.35343v1)
-  - *利用多波段星表搜索并筛选出了银河系内通过吸积星际介质的邻近孤立恒星级黑洞候选体。*
-- **[3]** [On the neutron star cooling in transient X-ray sources as probes of the neutron $^{3}\mathrm{P}_{2}$ pairing](https://arxiv.org/abs/2611.35903v1)
-  - *本文研究了瞬变低质量X射线双星中中子星吸积后的冷却过程，探讨了中子3P2超流性对表面温度演化的影响。*
-- **[3]** [Euclid: Data Release 1 (DR1) -- A deep near-infrared search for low-mass and substellar companions to white dwarfs](https://arxiv.org/abs/2611.36036v1)
-  - *利用Euclid首批数据对白矮星低质量和次恒星伴星进行了深度近红外巡天搜索。*
-- **[3]** [AT2026aabo: a luminous dusty nova in M31](https://arxiv.org/abs/2611.36421v1)
-  - *本文对M31中的亮红尘埃新星AT2026aabo进行了近红外光谱研究，推断其为一亮流星经典新星。*
-- **[3]** [The Astrometric Companion Mass Function: Two white dwarf -- neutron star candidates and a tool for finding white dwarf -- black hole binaries](https://arxiv.org/abs/2611.36976v1)
-  - *本文利用Gaia天体测量数据提出了天体伴星质量函数，用于寻找白矮星与中子星或黑洞的双星系统。*
-- **[3]** [Spin-Orbit Alignment of Gravitational Atoms in Binaries](https://arxiv.org/abs/2611.35084v1)
-  - *研究了双星系统中旋转黑洞周围超轻玻色子超辐射云的自旋-轨道演化与对齐机制。*
-- **[3]** [Precession resonances in the strong-gravity environment of a Kerr black hole](https://arxiv.org/abs/2611.35107v1)
-  - *本文研究了克尔黑洞强引力场中致密双星系统的进动共振及其引力波特征。*
-- **[3]** [Nucleosynthesis in the Accretion-induced Collapse of Rotating White Dwarfs and Impact of Magnetic Fields](https://arxiv.org/abs/2608.21000v2)
-  - *本文通过三维广义相对论中微子磁流体动力学模拟研究了旋转白矮星吸积诱发塌缩中的核合成与磁场影响。*
-- **[3]** [Selection-aware inference of supernova kicks](https://arxiv.org/abs/2611.31123v2)
-  - *该论文提出了一种考虑选择效应的脉冲星与致密天体初速度（natal kicks）推断框架。*
-- **[3]** [Gas-induced gravitational-wave dephasing and accretion periodicities of live post-Newtonian massive black hole binaries: warm disk](https://arxiv.org/abs/2606.20787v4)
-  - *通过三维流体力学模拟研究了大质量黑洞双星在暖盘中的引力波相位退相干与吸积周期性。*
-- **[3]** [Little Red Dots at z~2 in EIGER reveal a gentle decline with respect to their peak number density at z~5](https://arxiv.org/abs/2607.00084v2)
-  - *利用JWST在z~2发现了小红点（LRDs）样本，探讨了其与经典AGN的演化关系及数密度演化。*
-- **[3]** [Multimessenger spectroscopy](https://arxiv.org/abs/2609.06805v2)
-  - *本文提出了一种结合LISA引力波数据与光学光谱测量的新方法，用于精确测定超致密双白矮星系统的轨道参数与质量。*
-- **[2]** [Tight bound on nanohertz Gravitational-Wave Background with 17.6 years of Fermi-LAT data](https://arxiv.org/abs/2611.35404v1)
-  - *利用Fermi-LAT长达17.6年的伽马射线脉冲星计时阵列数据限制了纳赫兹引力波背景。*
-- **[2]** [Orbital Bias of Baroclinic Double-Cell Circulation in Binary Stars](https://arxiv.org/abs/2611.35678v1)
-  - *利用光滑粒子流体动力学研究双星内部斜压驱动的双胞环流及其轨道偏置效应。*
-- **[2]** [How far do galactic magnetic fields diffuse into cosmic voids?](https://arxiv.org/abs/2611.35097v1)
-  - *该论文研究了星系磁场通过湍流扩散延伸至宇宙空洞的范围，评估了其对解释TeV耀变源磁场观测结果的贡献。*
-- **[2]** [Towards Analytical Description of Dust Alignment and Disruption by Mechanical Torques](https://arxiv.org/abs/2611.35301v1)
-  - *该论文研究了由尘埃-气体漂移引起的机械力矩对尘埃颗粒排列与破坏的解析描述。*
-- **[2]** [Unveiling the Milky Way with a Gaia DR3 census of OB-type stars within 2 kpc. I. Tracing local Galactic structure, massive star-forming regions and core-collapse supernova progenitors](https://arxiv.org/abs/2607.07068v3)
-  - *利用盖亚DR3数据对2 kpc内的OB型大质量恒星进行了普查，分析了银河系局域结构与大质量恒星演化。*
-- **[1]** [Common Envelope Formation of Apparently Single WN Stars at Low Metallicity](https://arxiv.org/abs/2611.35149v1)
-  - *本文研究了低金属度下大质量恒星与小质量伴星通过共同包层演化形成单星沃尔夫-拉叶星的新渠道。*
-- **[1]** [Delayed collapse of massive proto-neutron stars to a black hole as a signature of non-nucleonic degrees of freedom](https://arxiv.org/abs/2611.35154v1)
-  - *该论文研究了大质量原中子星延迟坍缩为黑洞的现象，探讨其作为非核子强子自由度特征的物理机制。*
-- **[1]** [First Discovery of a Hot Subdwarf B Variable Star in a Young Open Cluster](https://arxiv.org/abs/2611.35565v1)
-  - *本文首次在年轻疏散星团中发现了热亚矮星B（sdB）变星，利用Gaia和ZTF等数据研究了其形成机制。*
-- **[1]** [Kilonova Signatures of Nuclear Mass Model and Composition Variations](https://arxiv.org/abs/2611.36702v1)
-  - *该论文研究了中子星合并产生的千新星光变曲线和光谱对核质量模型及元素成分变化的敏感性。*
-- **[1]** [Weakened Inspirals --- II: High Mass Ratio Common Envelope Interactions in AGB Stars](https://arxiv.org/abs/2611.37022v1)
-  - *本文通过三维SPH模拟研究了渐近巨支星（AGB）与主序星伴星的高质量比共同包层相互作用，探讨了包层质量和状态方程对双星轨道演化的影响。*
-- **[1]** [Multimessenger probes of the galactic to extragalactic cosmic-ray transition](https://arxiv.org/abs/2611.37878v1)
-  - *该文研究银河系与河外宇宙射线过渡区，利用中微子和伽马射线数据探讨银河系及河外宇宙射线的贡献。*
-- **[1]** [Joint Inference of Strongly Lensed Gravitational Waves and Electromagnetic Strong-Lensing Systems](https://arxiv.org/abs/2611.35893v1)
-  - *该论文提出了一种强引力透镜引力波与电磁观测系统的联合推断贝叶斯框架，主要关注宇宙学与引力波源的参数约束。*
-- **[1]** [Observational Constraints on Substellar Companions to High-Mass WDs with VLT/ERIS](https://arxiv.org/abs/2611.36604v1)
-  - *本文利用VLT/ERIS对高质量白矮星进行直接成像观测，限制了中等质量恒星残余周围次恒星伴星的发生率。*
-- **[1]** [Investigating encounters between black holes in gravitational NBODY simulations of globular clusters using BH-VR](https://arxiv.org/abs/2611.37586v1)
-  - *开发了一款名为BH-VR的虚拟现实应用，用于可视化球状星团中黑洞的引力动力学与多体相互作用。*
-- **[1]** [Searching for axions from the Galactic nuclear star cluster with NuSTAR](https://arxiv.org/abs/2611.37658v1)
-  - *利用NuSTAR数据和恒星演化模型搜索银河系核星团中的轴子。*
-- **[1]** [Forward-modeled cosmo-astrophysical inference from binary black hole number counts with the Einstein Telescope](https://arxiv.org/abs/2611.37949v1)
-  - *本文利用爱因斯坦望远镜对双黑洞合并数进行正向建模推断，探讨了其对宇宙学常数和共同包层效率的约束能力。*
-- **[1]** [Continuum Degeneracy and Systematic Limitations in X-Ray Pulsar Searches for Axion-Like Particles](https://arxiv.org/abs/2511.03316v3)
-  - *利用NICER对脉冲星X射线光谱的研究，评估了连续谱简并性对寻找类轴子粒子的系统性限制。*
-- **[1]** [The Indian Pulsar Timing Array Data Release 2: III. Search for a Stochastic Gravitational Wave Background](https://arxiv.org/abs/2608.02808v2)
-  - *印度脉冲星计时阵列（InPTA）利用升级版巨世米波射电望远镜进行了随机引力波背景的独立搜索。*
-- **[1]** [Lense-Thirring induced repeating blast trains in continuous gravitational waves](https://arxiv.org/abs/2611.16914v2)
-  - *该论文研究了超大质量黑洞自转引起的Lense-Thirring效应在连续引力波源中产生重复引力波爆发的现象。*
-- **[1]** [The Alma catalog of OB stars. IV. A massive star census of the Magellanic Clouds System](https://arxiv.org/abs/2611.32808v2)
-  - *本文发布了大麦哲伦星系和小麦哲伦星系中大质量恒星候选体的综合星表（ALS IV）。*
-- **[1]** [How black hole mimickers and Shapiro-free lenses signal effective dark matter](https://arxiv.org/abs/2504.20144v3)
-  - *研究了修改牛顿动力学理论中的奇异致密星体黑洞模拟物及无夏皮罗引力透镜效应。*
-- **[0]** [Probing the Outer Edge of the Sun's Alfven Zone with Early-Mission PUNCH Observations --- Fourier Motion Filtering and Inbound Flows](https://arxiv.org/abs/2611.35126v1)
-  - *本文利用PUNCH观测研究了太阳阿尔芬区外缘的太阳风动力学与入流现象。*
-- **[0]** [Formation versus Dynamical Survival: Decoding the Temperature-dependent Reversal of the Wide-binary Fraction](https://arxiv.org/abs/2611.35269v1)
-  - *利用Gaia和LAMOST数据研究主序星宽双星比例与金属丰度的温度依赖性反转及其演化。*
-- **[0]** [Near-Infrared Photometry of SN 2023bee and the Standardization of Type Ia Supernovae](https://arxiv.org/abs/2611.35469v1)
-  - *本文报道了Ia型超新星SN 2023bee的近红外光度观测，并探讨了其在超新星标准化和距离测量中的应用。*
-- **[0]** [Investigating the stability of Binary Neutron Star Post-Merger Remnants with Realistic Equations of State](https://arxiv.org/abs/2611.35701v1)
-  - *本文利用真实的核与超子状态方程研究了双中子星合并剩余物的稳定性与瞬时坍缩阈值。*
-- **[0]** [Cosmic Ray Transport in Protoplanetary Disk Winds: A Theoretical Framework](https://arxiv.org/abs/2611.35734v1)
-  - *本文构建了原行星盘星风中宇宙射线输运的理论框架，探讨了磁场和湍流对宇宙射线通量的影响。*
-- **[0]** [Tracking Large-Amplitude Oscillations in a Partially Erupting Quiescent Prominence: Evolution of Oscillation Properties Before and After Eruption](https://arxiv.org/abs/2611.36557v1)
-  - *本文利用多颗太阳观测卫星追踪并分析了太阳日珥在大振幅振荡及爆发前后的动力学演化特征。*
-- **[0]** [Disentangling Kinematic, Magnetic, and Solar Wind Contributions to CME Arrival Time Prediction Using a Large MHD Simulation Grid](https://arxiv.org/abs/2611.36675v1)
-  - *本文利用大规模MHD模拟网格和机器学习模型研究太阳日冕物质抛射到达地球时间的预测。*
-- **[0]** [Prediction of the Initial Magnetic Field Properties of the CMEs Based on Simulated L1 Dynamics](https://arxiv.org/abs/2611.36686v1)
-  - *利用机器学习模型基于L1点原位动力学预测日冕物质抛射（CME）的初始磁场属性。*
-- **[0]** [Calibrating a Near-IR Metallicity Relation for Mid-to-Late M Dwarfs](https://arxiv.org/abs/2611.36765v1)
-  - *本文开发了一种基于近红外特征校准中晚期M型矮星金属度的新关系，与课题组研究方向无关。*
-- **[0]** [A Quantitative Reconciliation of Conflicting Galactic Center Excess Inferences](https://arxiv.org/abs/2611.36862v1)
-  - *本文利用Fermi-LAT数据研究银心伽马射线超额的形态学与背景模型依赖性，与课题组黑洞吸积及暂现源方向无关。*
-- **[0]** [The MeerKAT Pulsar Timing Array: Search for gravitational wave bursts with memory with the 4.5-yr data release](https://arxiv.org/abs/2611.36886v1)
-  - *本文利用MeerKAT脉冲星计时阵列4.5年数据寻找引力波记忆暴发信号，未发现相关证据并给出了上限约束。*
-- **[0]** [New cold brown dwarfs with SPHEREx](https://arxiv.org/abs/2611.37777v1)
-  - *本文利用SPHEREx巡天数据证认并发现了数百颗冷棕矮星（T和Y矮星）。*
-- **[0]** [Relativistic Dynamics of Centrifugally Accelerated Particles Along Rotating Dipolar Trajectories](https://arxiv.org/abs/2611.37826v1)
-  - *本文研究了刚性旋转偶极磁场中离心加速粒子的相对论动力学，探讨了脉冲星磁层中的粒子运动与辐射。*
-- **[0]** [4MIDABLE-HR: Science motivation and overview of the 4MOST Milky Way disk and bulge high-resolution survey. Stellar physics, star-planet connection, and Galactic archaeology](https://arxiv.org/abs/2611.35043v1)
-  - *该论文介绍了4MOST巡天项目的银河系盘与核球高分辨率巡天（4MIDABLE-HR）的科学动机与概况，主要关注银河系恒星物理与银河考古学。*
-- **[0]** [ISPY: NaCo Imaging Survey for Planets around Young stars - SPHERE follow-up observations reveal scattered-light disks, stellar binaries, and candidate exoplanets](https://arxiv.org/abs/2611.35279v1)
-  - *本文介绍了ISPY-NaCo巡天项目的SPHERE后续观测结果，重点关注年轻恒星周围的系外行星、星周盘及恒星伴星成像。*
-- **[0]** [Helicity fluctuations in the mean-field dynamo model](https://arxiv.org/abs/2611.35957v1)
-  - *本文研究了平均场磁发电机模型中流体力学螺旋度涨落对磁场增长的影响。*
-- **[0]** [Cosmic Ray-Dark Matter Interactions shining as PeV photons](https://arxiv.org/abs/2611.36488v1)
-  - *该论文利用伽马射线观测限制了宇宙射线与暗物质的相互作用，属于暗物质物理领域。*
-- **[0]** [Planet formation around intermediate-mass stars. II. From dust growth and pebble accretion to giant planet populations](https://arxiv.org/abs/2611.36573v1)
-  - *本文利用数值模型研究了中等质量恒星周围的行星形成与吸积盘演化，与课题组的吸积与喷流物理研究领域无关。*
-- **[0]** [Polarization geometry of magnetohydrodynamic turbulence](https://arxiv.org/abs/2607.15347v2)
-  - *该论文提出了磁流体动力学湍流极化几何学的理论框架。*
-- **[0]** [Plato benchmark stars I. The initial benchmark sample](https://arxiv.org/abs/2610.02956v2)
-  - *本文构建了用于ESA PLATO任务的基准恒星样本库，包含1090颗FGKM型主序星和次巨星的基本参数与大气属性。*
-- **[0]** [Torque lags from magnetic unlocking in neutron stars and gravitational-wave smearing](https://arxiv.org/abs/2610.35117v2)
-  - *本文研究了中子星磁场解锁区域的转矩延迟及其对连续引力波探测频率弥散的影响。*
-- **[0]** [Transport of High Energy Protons from CME-Shock to the Sun and its Connection to Extended Gamma-rays Observed by FERMI](https://arxiv.org/abs/2611.33598v2)
-  - *该论文研究了太阳耀斑中CME激波加速高能质子的传输及其与费米卫星观测到的扩展伽马射线之间的联系。*
-- **[0]** [Model-independent cosmology with joint observations of gravitational waves and $\gamma$-ray bursts](https://arxiv.org/abs/2411.02490v2)
-  - *该论文利用引力波与伽马射线暴的联合观测进行无模型宇宙学研究，与课题组的黑洞吸积、暂现源及多波段观测研究方向无关。*
-- **[0]** [Are PTA measurements sensitive to gravitational wave non-Gaussianities?](https://arxiv.org/abs/2605.05157v3)
-  - *本文研究了脉冲星计时阵列（PTA）测量对引力波非高斯性的敏感度，指出在无模型假设下无法区分高斯与非高斯引力波背景。*
-- **[0]** [Lorentz-Violating Photon Decay into Neutrinos and Constraints from PeV Photon Stability](https://arxiv.org/abs/2607.10404v2)
-  - *本文研究了洛伦兹破缺下光子衰变为中微子对的过程，并利用PeV光子稳定性对其进行了限制。*
-- **[0]** [Relativistic chiral MHD with application to the early Universe](https://arxiv.org/abs/2607.22816v3)
-  - *本文推导了膨胀宇宙中相对论手征磁流体动力学的方程，并将其应用于早期宇宙的磁场演化研究。*
-- **[0]** [Diagnosing the Fe line complex of the intracluster medium using XRISM high-resolution spectroscopy](https://arxiv.org/abs/2608.08094v2)
-  - *利用XRISM高分辨率X射线光谱诊断星系团内介质的铁复合谱线，测试CIE框架的有效性。*
+> *该论文研究了活动星系核吸积盘中恒星级黑洞对的平均运动共振及其稳定性，对理解引力波源的形成途径具有重要意义。*
+
+**研究背景**: 行星系统中的平均运动共振（MMR）是收敛迁移的普遍产物，活动星系核（AGN）吸盘中的恒星级黑洞对也应经历该过程，但其在复杂环境下的稳定性尚不明确。
+
+**数据方法**: 本工作通过理论推导，建立了描述黑洞对脱离共振的简单解析判据，并在广义相对论 apsidal 进动、流体动力学湍流和恒星扰动等破坏机制下，绘制了 AGN 参数空间中的 MMR 稳定性图。
+
+**核心结论**: 研究发现 AGN 存在三个质量区：超大质量区（$\gtrsim 10^{7.5} M_\odot$）一级共振不稳定，利于 LVK 波段直接合并；低质量区（$\lesssim 10^{6.5} M_\odot$）共振稳定存在；中等质量区则视盘参数而定。稳定共振通常出现在热力扭矩形成的出射迁移区，将重塑黑洞合并路径。
+
+---
+
+### [7] | [A morphological search for stable year-scale modulation in gamma-ray blazars](https://arxiv.org/abs/2610.12356v2)
+**Authors**: Adithiya Dinesh, Alberto Dom\'inguez, Alba Rico et al. | **Targets**: PG 1553+113, B2 1215+30
+
+> *利用Fermi-LAT长达18年的伽马射线光变数据，开发形态学框架系统搜寻并约束了耀变体中稳定年尺度准周期振荡的发生率。*
+
+**研究背景**: 耀变体伽马射线光变曲线中发现的年级准周期振荡（QPOs），常被视为超大质量双黑洞和进动喷流的特征。但红噪声易假冒周期性，且检测本身无法确立其持续性与稳定性。
+
+**数据方法**: 本文分析了18.1年间120条 Fermi-LAT 光变曲线。利用奇异谱分析筛选振荡模式与周期，通过加权小波Z变换脊追踪测量持续性与周期漂移，并结合红噪声模拟和信号注入严格校准分类框架。
+
+**核心结论**: 在97个优质源中，仅2个源（PG 1553+113和B2 1215+30）呈现与平稳周期一致的持续调制，但其显著性未超出红噪声预期。结果表明稳定的年级调制在耀变体中并不常见，且尚无明确证实的周期源。
+
+---
+
+### [6] | [CHORD as a Slow Transient Detector? A Simulated Time-Domain Imaging Survey Using Four Novel Transient Search Statistics](https://arxiv.org/abs/2611.38275v1)
+**Authors**: Josh Goodeve, Adrian Liu, Daryl Haggard et al.
+
+> *探讨了加拿大氢历险天文台和射电暂现源探测器（CHORD）在射电波段探测潮汐撕裂事件（TDE）等慢暂现源的模拟巡天能力。*
+
+**研究背景**: 潮汐瓦解事件和伽马暴的射电余辉近年来取得了突破性发现，但已知样本较少限制了深入研究。寻找更多此类暂现源需要兼顾高灵敏度、大巡天面积和高观测频率，加拿大氢天文台与射电暂现源探测器（CHORD）有望胜任此项任务。
+
+**数据方法**: 本研究对CHORD的时域成像巡天进行了全面模拟，涵盖暂现源注入、可变背景、热噪声及波束效应，并开发了四种针对暂现源的新型敏感统计量，以克服源混叠带来的挑战。
+
+**核心结论**: 模拟表明，在五年巡天中CHORD有望发现相对论性潮汐瓦解事件、数十个非喷流潮汐瓦解事件的晚期射电增亮，以及低红移孤立伽马暴余辉。该统计量对其他时域成像巡天亦具推广价值。
+
+---
+
+### [6] | [Thermal Synchrotron Flares Driven by Magnetic Reconnection in the Plunging Region of a Kerr Black Hole](https://arxiv.org/abs/2611.38761v1)
+**Authors**: Fan Zhou, Bin Chen, Minyong Guo et al. | **Targets**: M87*
+
+> *研究了克尔黑洞下落区磁重联驱动的热同步辐射耀发，探讨其对M87*射电图像与时变信号的影响。*
+
+**研究背景**: 磁场重联被视为黑洞耀发的重要能量来源。由于理想磁流体力学可能低估无碰撞重联的能量释放率，且全球流场与磁场的演化掩盖了其辐射贡献，隔离并研究该加热通道对黑洞图像及变标信号的影响至关重要。
+
+**数据方法**: 本研究未直接使用望远镜观测数据，而是构建了一个半解析厚盘模型。该模型在固定背景流中追踪重联外流能量如何改变吸积盘温度与辐射，并针对具有M87*质量与距离的克尔黑洞进行了数值计算与模拟。
+
+**核心结论**: 持续加热会导致230 GHz图像中的环状结构局部显著变亮，光变曲线出现多峰，总通量较平静期提升19%至25%；法拉第旋转的热响应增强了线偏振度。这表明局域磁场重联能驱动M87*环状结构的瞬时毫米波增亮。
+
+---
+
+### [6] | [3D Radiation Magneto-hydrodynamic Simulations of Gravitational Instability in AGN Disks: Challenges to Magnetic Stabilization in the Radiation-Dominated Regime](https://arxiv.org/abs/2611.38875v1)
+**Authors**: Yi-Xian Chen, Yan-Fei Jiang, Jeremy Goodman et al.
+
+> *本文利用三维辐射磁流体力学模拟研究了活动星系核盘中引力不稳定性与磁场的相互作用。*
+
+**研究背景**: 活动星系核(AGN)吸积盘外围易发生引力不稳定性(GI)。尽管局部等温和绝热模拟表明净垂直磁通量可通过MRI加热和发电机效应抑制GI及碎片化，但在辐射压主导区，磁场对该过程的稳定作用仍存在不确定性。
+
+**数据方法**: 本研究采用三维辐射磁流体动力学(RMHD)剪切盒模拟，设定初始等离子体 $\beta_z=10^3$--$10^4$ 且 Toomre $Q_T\gtrsim1$，系统探究了中性垂直磁通量下辐射压和气体压对盘动力学的影响。
+
+**核心结论**: 气压主导区中，MRI湍流产生显著麦克斯韦应力提供加热并使盘趋于稳定；而在辐射压主导区，高压缩性导致剧烈密度涨落，致使盘即使在加热下仍易碎裂。研究表明磁场通过加热而非磁压力抑制GI，强磁化区需结合风驱动质量和能量损失作进一步探究。
+
+---
+
+### [6] | [X-Ray Observations of Four z > 2 Radio-loud AGNs with Extended kpc-scale Relativistic Jets](https://arxiv.org/abs/2611.38888v1)
+**Authors**: Kyra Bettwy, Luca Ighina, Thomas Connor et al.
+
+> *利用钱德拉X射线望远镜对四颗高红移射电响亮活动星系核的千秒差距级相对论喷流进行X射线观测与多波段分析。*
+
+**研究背景**: 在高红移宇宙中，不断增强的宇宙微波背景（CMB）能量密度会显著增强千秒差距（kpc）尺度上的X射线喷流辐射。结合射电与X射线观测，对于理解喷流性质及其物理反馈机制至关重要。
+
+**数据方法**: 本工作分析了四个红移在 $z = 2-3$ 之间的射电响亮活动星系核（AGN）的钱德拉（Chandra）X射线天文台观测数据。这些源均具有与甚长基线干涉测量（VLBI）及甚大阵（VLA）观测一致的kpc级射电喷流。
+
+**核心结论**: 在四个源中有三个探测到了沿喷流方向的kpc级扩展X射线辐射，另有一个喷流候选体和一个反喷流候选体。该发现将高红移X射线喷流的总数扩展至21个，为未来深入研究高红移喷流辐射提供了宝贵的样本。
+
+---
+
+### [6] | [The Chandra Legacy Survey of the Central 4$^\circ$ $\times$ 6$^\circ$ around Sgr A*. I. WavLEX Source Detection Tool](https://arxiv.org/abs/2611.40357v1)
+**Authors**: Harry Van Der Ark, Shifra Mandel, Kaya Mori et al. | **Targets**: Sgr A*
+
+> *本文介绍了钱德拉银心大视场巡天（CLS）及其专为强背景和低曝光观测开发的X射线源探测工具WavLEX，有助于发现X射线双星和激变变星等致密天体。*
+
+**研究背景**: 银河中心是夜空中最拥挤的区域，光学观测受限，X射线成为关键探针。钱德拉（Chandra）具备足够的分辨率进行多波段交叉证认，但以往深空巡天仅覆盖了中心约2°×1°的区域。
+
+**数据方法**: 本研究推出了钱德拉遗迹巡天（CLS），覆盖银心中央4°×6°的区域，在多个能段获取了包含5461个点源的星表。针对强背景、低曝光观测的痛点，开发了全自动开源点源探测工具WavLEX。
+
+**核心结论**: 应用WavLEX工具较钱德拉经典源表管道多探测出51%的源且可靠性相当。该更完整的天体普查将有力推动对该区域激变变星、脉冲星和X射线双星等致密天体的星族研究，WavLEX代码也已公开。
+
+---
+
+### [6] | [Blazar S4 0954+65 in Outbursts: A Broadband View of High-Energy Flaring](https://arxiv.org/abs/2611.40768v1)
+**Authors**: Navaneeth P K, Gopal Bhatta et al. | **Targets**: S4 0954+65
+
+> *本文对耀变体S4 0954+65进行了多波段高能耀发的研究，探讨了其吸积与喷流物理特性。*
+
+**研究背景**: 耀变体S4 0954+65在2008至2026年间表现出剧烈的多波段高能爆发，其辐射机制及分类地位长期受到关注，本研究旨在揭示其高能耀发的物理起因。
+
+**数据方法**: 本工作基于费米大视场望远镜（Fermi-LAT）及多波段观测数据，深入分析了五次高能耀发的时变特征、通量分布，并利用单区轻子模型对耀发期间的能谱能量分布（SED）进行了拟合。
+
+**核心结论**: 研究发现该源具有亚天级高能光变、对数正态通量分布及FSRQ式的能谱可变性。其伽马射线主要来自尘埃环光子的外康普顿散射，位置超出宽线区。S4 0954+65是一个具有FSRQ式中心引擎的过渡型耀变体。
+
+---
+
+### [6] | [Kinematic and gamma-ray limits on a binary origin for the offset broad H$\alpha$ line of PKS 0903-57](https://arxiv.org/abs/2611.40925v1)
+**Authors**: Alberto Dom\'inguez (IPARCOS, UCM), Adithiya Dinesh et al. | **Targets**: PKS 0903-57
+
+> *通过轨道运动学和伽马射线时变分析，探讨了耀变体PKS 0903-57中宽Hα发射线偏移的双黑洞起源。*
+
+**研究背景**: 平谱射电类星体 PKS 0903-57 的宽 H$\alpha$ 发射线相对于系统红移存在 1460 km/s 的显著偏移，超大质量双黑洞系统是其可能的物理解释之一。本研究旨在检验这一假说。
+
+**数据方法**: 研究团队结合轨道动力学模型，约束了宽线区在运动黑洞引力束缚下的最小轨道周期；同时利用长达 18 年的 Fermi-LAT 伽马射线数据，通过广义 Lomb-Scargle 周期图、奇异谱分析（SSA）及波小波脊追踪等多统计方法开展周期性搜索。
+
+**核心结论**: 动力学分析表明其轨道周期远超百年，而伽马射线光变未检测到显著的统计周期证据（约 2.1 年的振荡成分无统计显著性）。因此，现有数据既不支持动力学上的双黑洞起源，也未证实伽马射线与宽线偏移的关联，但宽窄双黑洞模型在更长尺度上仍未被完全排除。
+
+---
+
+### [6] | [The Galactic Cosmic-Ray Knee in the LHAASO Era](https://arxiv.org/abs/2611.41198v1)
+**Authors**: Bing Theodore Zhang, Zhen Cao et al.
+
+> *本文综述了LHAASO时代银河系宇宙线拐折的起源与候选PeVatron，重点讨论了微类星体在其中的贡献。*
+
+**研究背景**: 银河系宇宙线能谱“膝区”的起源长期未决，缺乏单核素能谱的精确测量及银河系PeVatrons（超高能粒子加速器）的直接观测限制。
+
+**数据方法**: 本综述基于LHAASO对质子和氦核谱的最新精确测量数据，结合银河系源（特别是微类星体）的超高能伽马射线观测结果，系统梳理了能量在PeV量级附近的粒子加速证据。
+
+**核心结论**: LHAASO数据表明“膝区”可能标志着某一宇宙线高能成分的终止。微类星体具备极端的粒子加速能力与充足的能量预算，是贡献膝区宇宙线的重要候选者。未来对中等质量及重核的测量将进一步验证该物理图景。
+
+---
+
+### [6] | [Fifteen years of the variable infrared sky with the WISE Transients Project (WTP): Processing architecture and public data release](https://arxiv.org/abs/2611.38160v1)
+**Authors**: Kishalay De, Robert Simcoe, Aaron M. Meisner et al.
+
+> *论文介绍了WISE暂现源项目（WTP）的红外时变天空巡天处理架构与公共数据发布，可用于发现变源。*
+
+**研究背景**: 广域红外巡天探测器（WISE）在2010至2024年间对全天进行了多轮红外波段巡天，但此前缺乏系统的时域变源搜寻，多依赖多波段已知源的变源研究。
+
+**数据方法**: 本研究介绍了WISE暂现源项目（WTP），利用图像相减技术对WISE观测数据进行系统性重新处理。通过unWISE叠加图构建参考底图并与时域叠加图相减，生成暂现源警报包，并提供完整的测光历史与多波段交叉证认。
+
+**核心结论**: WTP实现了极佳的天体测量与测光精度，50%探测完整度极限约为$W1=19.6$和$W2=18.8$ AB星等。研究团队公开发布了包含约5000万条警报及46亿次强制测光记录的星表，为动力学红外天空研究奠定了基础，并为鲁宾天文台和罗曼太空望远镜的后续巡天提供了重要支撑。
+
+---
+
+### [6] | [Probing the accretion geometry of the transient accreting millisecond pulsar SAX J1808.4-3658: a possible transition to the propeller regime](https://arxiv.org/abs/2604.06933v2)
+**Authors**: Mahasweta Bhattacharya, Aditya S. Mondal, Gulab C. Dewangan et al. | **Targets**: SAX J1808.4-3658
+
+> *利用NuSTAR和NICER对暂现吸积毫秒脉冲星SAX J1808.4-3658的X射线光谱分析，探讨了其吸积几何构型及接近螺旋桨态的可能。*
+
+**研究背景**: 瞬变吸积毫秒脉冲星SAX J1808.4-3658在爆发期间的吸积几何构型及物质动力学演化，一直是理解中子星磁场与吸积盘相互作用的关键切入点。
+
+**数据方法**: 本工作分析了该源在2022年和2025年最新爆发硬态期间的3次NuSTAR和2次NICER X射线观测数据，利用吸收型热康普顿化模型及relxillCP反射模型进行了能谱拟合。
+
+**核心结论**: 拟合显示其具有中等倾角（30°–60°）。在2025年9月观测中，内盘半径扩展至25倍引力半径，磁层半径超越共转半径，暗示系统正接近推进器阶段；同时捕捉到I型X射线爆燃证实物质仍落至表面。
+
+---
+
+## 其他相关 (55篇)
+
+- **[3]** [Implications of the X-ray radiation from the hydrogen-poor SLSN 2018bsz in the context of shock-driven emission](https://arxiv.org/abs/2611.40495v1)
+  - *本文分析了贫氢超亮超新星SN 2018bsz的多时期X射线观测数据，并利用激波驱动辐射模型探讨了其X射线辐射机制与星周介质特征。*
+- **[3]** [Gammapy v2.0: An upgrade of the Python package for gamma-ray astronomy](https://arxiv.org/abs/2611.40885v1)
+  - *本文介绍了伽马射线天文学开源Python分析软件包Gammapy v2.0的重大升级与新功能。*
+- **[3]** [Gaia in Technicolor. II. Overlooked Post-Common-Envelope Hot Subdwarf Binary Candidates Identified from Their Variability-Encoded CMD Trajectories](https://arxiv.org/abs/2611.41828v1)
+  - *利用盖亚多期测光数据通过变异颜色-星等图轨迹识别出27个新的致密热亚矮星双星候选体。*
+- **[3]** [Constraining the origin of magnetic white dwarfs](https://arxiv.org/abs/2412.05400v4)
+  - *通过观测约束分析了磁性白矮星的起源机制，发现吸积盘发电机和双星并合模型最具可行性。*
+- **[3]** [Halo-driven Origin and Evolution of Overmassive Black Holes and Little Red Dots](https://arxiv.org/abs/2605.16485v3)
+  - *提出了一种基于暗晕驱动的理论模型，解释高红移超大质量黑洞与“小红点”的起源与演化。*
+- **[2]** [A Calorimetric Framework for Energy Partition in GW170817/GRB 170817A](https://arxiv.org/abs/2611.38684v1)
+  - *该论文建立了GW170817/GRB 170817A的多信使能量分配量热框架，但其重点在于中子星并合与引力源能量收支，与课题组的黑洞吸积、暂现源及中小望远镜跟进兴趣相关性较低。*
+- **[2]** [Taking the long view: Rossby-number transition and Rieger-type stellar cycles for 15,000 Kepler stars](https://arxiv.org/abs/2611.39352v1)
+  - *利用Kepler光变数据构建了超过15000颗恒星的里格型周期星表，并探讨了其与罗斯比数及恒星磁发电机机制的关系。*
+- **[1]** [Energy budget for magnetic field amplification in long-lived neutron star merger remnants](https://arxiv.org/abs/2611.39258v1)
+  - *该论文研究了中子星合并遗迹中微分旋转驱动磁场放大的能量预算与上限。*
+- **[1]** [Exploring Young Stellar Variability with THESEUS: Multi-wavelength Synergies and Gamma-ray Megaflare Prospects](https://arxiv.org/abs/2611.40721v1)
+  - *本文探讨了TH THESEUS卫星在年轻恒星多波段变源研究及伽马射线巨耀斑探测中的潜力。*
+- **[1]** [A candidate binary companion in the CQ Tau transitional disk](https://arxiv.org/abs/2611.41389v1)
+  - *利用LBT的高对比度观测寻找CQ Tau过渡盘中的伴星与行星，发现了一个候选恒星伴星并解析了盘的结构。*
+- **[1]** [Gravitational-wave detection of LISA massive black hole hierarchical triples via line-of-sight acceleration](https://arxiv.org/abs/2611.41749v1)
+  - *本文研究了LISA空间引力波探测器中大质量黑洞双星的视线加速度效应及其参数测量精度。*
+- **[1]** [Gravitational-Wave Fingerprints of White Dwarfs Ignited by Primordial Black Holes](https://arxiv.org/abs/2611.38144v1)
+  - *探讨了原初黑洞引燃白矮星触发Ia型超新星的引力波特征。*
+- **[1]** [Dark-Matter--Gravitational-Wave Coupling in a Perfect Fluid Dark Matter Black Hole: Lensing Estimate and Ringdown Detectability Analyses](https://arxiv.org/abs/2611.38926v1)
+  - *研究了完满流体暗物质黑洞中的暗物质与引力波耦合效应及其引力透镜和微扰特征。*
+- **[1]** [Seeing through plasmoids: the hidden Petschek structure of fast magnetic reconnection](https://arxiv.org/abs/2611.39037v1)
+  - *该论文通过动理学模拟研究了无碰撞磁重联中等离子体团与佩奇激波的关系。*
+- **[1]** [The window that survives: detectability of gravitational-wave echoes after horizon backreaction](https://arxiv.org/abs/2611.41157v1)
+  - *该论文研究了引力波回波在视界反作用下的可探测性及其在未来引力波探测器中的观测预期。*
+- **[1]** [Probing Ultralight Dark Matter with Multiband Gravitational Waves: The Full Relativistic Effect of Cloud Self-Gravity](https://arxiv.org/abs/2611.41497v1)
+  - *利用多波段引力波探测旋转黑洞周围超轻暗物质玻色子云的相对论自引力效应。*
+- **[1]** [Infrared spectral signatures of light r-process elements in kilonovae](https://arxiv.org/abs/2510.12410v2)
+  - *本文通过光谱合成模型研究了千新星中轻r过程元素的红外光谱特征，探讨了中子星合并的元素核合成产物。*
+- **[1]** [Intermediate States in Chaotic Triple Evolution and Applications to Black Hole Merger Statistics](https://arxiv.org/abs/2606.11294v3)
+  - *该论文研究了混沌三体演化中的中间状态及其在黑洞合并统计和引力波探测中的应用。*
+- **[1]** [Multimessenger probes of the galactic to extragalactic cosmic-ray transition](https://arxiv.org/abs/2611.37878v2)
+  - *该论文研究了银河系与河外星系宇宙线过渡的能区及多信使观测特征。*
+- **[0]** [Optimal subbanding to model frequency-dependent pulse profile evolution in narrowband pulsar timing](https://arxiv.org/abs/2611.38166v1)
+  - *该论文研究了射电脉冲星计时中频率依赖的脉冲轮廓演化及次频带优化方法。*
+- **[0]** [Stellar Evolution Models and Asteroseismic Predictions for Red Giants in the Galactic Nuclear Star Cluster](https://arxiv.org/abs/2611.38203v1)
+  - *该论文利用恒星演化模型和星震学预测了银河系核星团中红巨星的性质，与本课题组的黑洞吸积和暂现源研究兴趣无关。*
+- **[0]** [Initial magnetic obliquities of normal radio pulsars from their kinematic ages](https://arxiv.org/abs/2611.38210v1)
+  - *本文通过运动学年龄研究了35颗孤立射电脉冲星的初始磁倾角和自转周期演化。*
+- **[0]** [JWST Edge-on Disk Ice (JEDIce): An Analysis of PAH Signatures in Edge-on Class II T Tauri Disks](https://arxiv.org/abs/2611.38452v1)
+  - *本文利用JWST对金牛座T型星边缘原行星盘中的多环芳香烃（PAHs）进行了观测和光谱分析。*
+- **[0]** [Extreme Ultraviolet Microlensing of Primordial Black Hole Dark Matter in the Asteroid-Mass Window](https://arxiv.org/abs/2611.38983v1)
+  - *该论文研究了利用极端紫外微引力透镜探测小行星质量原初黑洞暗物质的可行性。*
+- **[0]** [Tracing the Radial Evolution of Switchback Patches into Microstreams in Alfv\'enic Slow Solar Wind Using Physics Informed Dynamic Time Warping (Pi-DTW)](https://arxiv.org/abs/2611.39234v1)
+  - *本文利用多颗空间探测器研究了太阳风中磁转折斑块向微流的径向演化。*
+- **[0]** [Photospheric Emission of an Accelerating/a Decelerating Relativistic Jet](https://arxiv.org/abs/2611.39361v1)
+  - *本文研究了伽马射线暴中加速或减速相对论喷流的光球层辐射特性及其能谱演化。*
+- **[0]** [On the polarisation of large-amplitude relativistic Alfven waves in magnetohydrodynamics and force-free degenerate electrodynamics](https://arxiv.org/abs/2611.39612v1)
+  - *本文理论研究了相对论磁流体力学和无力简并电动力学中大振幅阿尔芬波的偏振特性。*
+- **[0]** [Maxwell-Bloch Modelling of Periodic 6.7 GHz Methanol Flares. I. Stable Quiescent Emission](https://arxiv.org/abs/2611.40055v1)
+  - *该论文利用麦克斯韦-布洛赫方程对四个区域的周期性6.7 GHz甲醇脉泽耀发及稳定宁形态进行了建模研究。*
+- **[0]** [A Catalog of Beta Cep Stars and Their Characterization](https://arxiv.org/abs/2611.40093v1)
+  - *本文构建了迄今为止最大的Beta Cep型脉动变星及候选星星表，并进行了分类和参数分析。*
+- **[0]** [Intensity of Homologous Solar Jets: Late-stage Magnetic Cancellation Triggers Major Jet with Remarkable Drift Motion](https://arxiv.org/abs/2611.40558v1)
+  - *本文利用NVST和SDO高分辨率观测分析了活动区12781中由磁浮现与磁重联触发的同源太阳喷流。*
+- **[0]** [Observing biases and the quest for the disc mass: bulk properties of protostellar discs from the 3mm and 7mm continuum](https://arxiv.org/abs/2611.40876v1)
+  - *本文利用毫米波连续谱模拟研究了年轻恒星吸积盘的观测偏差与质量、半径推导方法。*
+- **[0]** [The Daniel K. Inouye Solar Telescope Captures Ambient Shock Waves Ignited by Magnetic Vortices](https://arxiv.org/abs/2611.41143v1)
+  - *本文利用丹尼尔·K·井上太阳望远镜观测并研究了太阳色球层中由磁涡旋激发的环境激波。*
+- **[0]** [From cores to the inner envelope: Tracing variations in the dust emissivity index of the L1448 protostars](https://arxiv.org/abs/2611.41191v1)
+  - *本文利用多波段毫米波观测研究了原恒星L1448的尘埃发射率指数径向变化及其尘埃演化特征。*
+- **[0]** [3D magnetorotational supernova simulations of a $20 M_\odot$ progenitor](https://arxiv.org/abs/2611.41333v1)
+  - *本文利用三维磁流体力学模拟研究了20倍太阳质量前身星的磁转动超新星爆炸及磁场放大机制。*
+- **[0]** [Search for Coincidences between IceCube Sub-TeV Neutrinos and Sub-Threshold Gravitational Wave Events in the LIGO-Virgo-KAGRA Third Observing Run](https://arxiv.org/abs/2611.41349v1)
+  - *本文利用IceCube次TeV中微子数据对LIGO-Virgo-KAGRA第三观测运行期的次阈值引力波事件进行了符合搜寻，未发现显著关联。*
+- **[0]** [Contribution of coronal holes to geoeffective events of solar cycle 25](https://arxiv.org/abs/2611.41516v1)
+  - *本文统计分析了第25太阳活动周期间由日冕洞引起的地磁暴及其驱动机制。*
+- **[0]** [Turbulent Electron Transport and Asymmetric Energy Deposition in Chromospheric Fare Ribbons](https://arxiv.org/abs/2611.41543v1)
+  - *该论文研究了太阳耀斑中高能电子传输与色球耀斑带能量沉积的湍流电子输运机制。*
+- **[0]** [A physical population model for Type Ia supernovae: implications for standardisation](https://arxiv.org/abs/2611.41605v1)
+  - *本文提出了一种物理人口模型用于研究Ia型超新星的抛射物与镍56质量，以改进其宇宙学标准化。*
+- **[0]** [Magnetized Dense Matter in the Nambu-Jona-Lasinio Model and Its Applications to Compact Stars](https://arxiv.org/abs/2611.38078v1)
+  - *本文综述了Nambu-Jona-Lasinio模型下外磁场中强相互作用物质的性质及其在致密星中的应用。*
+- **[0]** [LAGO Detection of the January 2026 Forbush Decrease in Antarctica and Near the Tropic of Capricorn](https://arxiv.org/abs/2611.38093v1)
+  - *本文利用LAGO地面探测器阵列观测并分析了2026年1月由日冕物质抛射引起的福布什减弱事件。*
+- **[0]** [Data-taking strategy for dark-photon dark matter searches with FLASH and BabyIAXO](https://arxiv.org/abs/2611.38175v1)
+  - *本文研究了FLASH和BabyIAXO实验中寻找暗光子暗物质的数据采集策略与分析方法。*
+- **[0]** [Discovery of Externally Irradiated "Molecular Proplyds" in the Low-FUV Upper Scorpius star-forming region](https://arxiv.org/abs/2611.38181v1)
+  - *利用JWST观测首次在低FUV区域发现了外部光致蒸发的原行星盘（分子原行星盘）。*
+- **[0]** [Testing star formation models through compression and expansion with a local deforming patch](https://arxiv.org/abs/2611.39200v1)
+  - *利用磁流体动力学模拟研究星系盘局部补丁在压缩与膨胀循环下的恒星形成模型。*
+- **[0]** [Prior Convictions: Considerations for analysing weak gravitational-wave signals](https://arxiv.org/abs/2611.39942v1)
+  - *本文探讨了微弱引力波信号分析中的先验选择问题，提出了基于光度距离的Jeffreys先验方法。*
+- **[0]** [Can model-agnostic signal reconstruction unmask eccentricity disguised as precession in IMBH mergers?](https://arxiv.org/abs/2611.39966v1)
+  - *本文研究了中等质量黑洞并合事件中轨道偏心率与自旋进动的简并性，属于引力波数据分析领域。*
+- **[0]** [The BANANA Project: A Super-Jupiter on a 6.7-Year Circumbinary Orbit](https://arxiv.org/abs/2611.41553v1)
+  - *本文报告了通过掩星计时变分法在日食双星系统中发现一颗长周期、大质量的环双星行星KIC 9028474 b。*
+- **[0]** [A Circumplanetary Pebble Disk around a Three-Earth-Mass Protoplanet in a Wind-Launching Non-ideal MHD Disk](https://arxiv.org/abs/2611.41620v1)
+  - *该论文利用磁流体动力学模拟研究了原行星盘中亚热带原行星周围周行星卵石盘的形成与演化。*
+- **[0]** [Formation and evolution of the Gaia wide binaries](https://arxiv.org/abs/2611.41649v1)
+  - *本文利用盖亚卫星数据研究了宽双星的形成与演化及其偏心率分布。*
+- **[0]** [Limits on primordial black holes from the extragalactic gamma-ray background: Current status and future projections](https://arxiv.org/abs/2606.10013v2)
+  - *利用伽马射线背景限制原初黑洞丰度。*
+- **[0]** [Oxygen isotopic ratio in open cluster RGB stars: A new method for accurate mass and age estimations](https://arxiv.org/abs/2610.11404v2)
+  - *利用红巨星表面氧同位素比值提出了一种估算疏散星团年龄的新方法。*
+- **[0]** [Orbital Parameters for 64 Wide Binary Systems: no evidence for gravitational anomaly at low acceleration](https://arxiv.org/abs/2610.28220v2)
+  - *利用蒙特卡洛分析研究了64个宽双星系统的轨道参数，发现牛顿动力学在低加速度下依然适用。*
+- **[0]** [Is the learner or the summary the limit? Auditing machine-learning energy reconstruction for air-shower arrays on KASCADE and GRAPES-3](https://arxiv.org/abs/2611.29363v2)
+  - *该论文研究了利用机器学习对空气簇射阵列进行能量重建的方法与性能审计。*
+- **[0]** [Error Propagation from Integral Moments and Spectral Derivatives of Stokes Profiles to Magnetic Observables](https://arxiv.org/abs/2609.32948v3)
+  - *本文研究了偏振光谱中斯托克斯剖面积分矩和光谱导数的误差传递，用于评估太阳或恒星磁场推断误差。*
+- **[0]** [A combined HST and JWST analysis of the stellar population in Draco II](https://arxiv.org/abs/2610.28738v2)
+  - *本文利用HST和JWST对超暗弱矮星系Draco II的恒星布居进行了多波段光度分析，探讨其本质并测定了双星比例。*
+- **[0]** [Evolution of Jeans instability in nonthermal magnetized complex plasmas](https://arxiv.org/abs/2610.30332v2)
+  - *该论文研究了磁化非热复等离子体中金斯不稳定性与引力坍缩的非线性演化。*
 
 [查看历史目录](./posts/index.md)
