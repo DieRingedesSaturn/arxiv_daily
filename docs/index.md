@@ -9,23 +9,23 @@
 - **ATel 范围**: 17680 之后
 ## 最新天文简报 (ATel)
 
-### [1] | ATel 18171: [AT 2026aikp = NEXT26V001 = PNV J00422048+4120278 is Likely Not a Nova in M31](https://www.astronomerstelegram.org/?read=18171)
-- **日期**: 29 Nov 2026 UT | **源**: `AT 2026aikp`
+### [3] | ATel 18175: [NuSTAR detection of pulsations from the ultraluminous X-ray pulsar M82 X-2 on 2026 November 24-25](https://www.astronomerstelegram.org/?read=18175)
+- **日期**: 2 Dec 2026 UT | **源**: `M82 X-2`
 
-**爆发速递**: XOSS巡天项目在仙女座星系(M31)方向发现了一颗暂现源AT 2026aikp，初始测光显示其有一定程度的变亮。随后Ondrejov天文台0.65米望远镜进行了R波段和Hα窄带后随观测，发现其并未出现显著增亮且无Hα过剩。
-**观测短评**: 作者认为该源更倾向于是一颗前景变星而非M31的经典新星。虽然属于变星范畴且在我们的1米望远镜测光极限内，但由于其缺乏剧烈的爆发特征且科学意义有限，不建议投入望远镜资源进行跟进或申请其他大型设备观测。
-
----
-
-### [6] | ATel 18170: [Fermi-LAT detection of enhanced gamma-ray activity from the BL Lac PMN J0533-7216](https://www.astronomerstelegram.org/?read=18170)
-- **日期**: 29 Nov 2026 UT | **源**: `PMN J0533-7216`
-
-**爆发速递**: Fermi-LAT望远镜观测到BL Lac型活动星系核PMN J0533-7216发生显著的伽马射线辐射增强，日均流量较4FGL目录平均值激增超过200倍，创下该源历史最高记录。
-**观测短评**: 该源属于活动星系核(AGN)，文章鼓励多波段观测。由于其位于南天球(Dec = -72度)，北半球的1m望远镜无法观测，且属于高能伽马射线耀发，对我们的光学跟进价值有限，暂无使用自有设备申请跟进的必要。
+**爆发速递**: 利用NuSTAR望远镜对超亮X射线脉冲星M82 X-2进行了观测，在3-30 keV波段探测到了自转脉冲信号，频率为0.711397 Hz，并证实该源持续处于长期自转变慢状态。
+**观测短评**: 该目标为外部星系中的超亮X射线脉冲星，主要依靠X射线和空间高能设备进行研究，缺乏光学后随观测价值，且超出我们1米光学望远镜的观测能力，无申请跟进必要。
 
 ---
 
-[查看本周完整 ATel](./atels/2026-W48.md)
+### [6] | ATel 18174: [Spectroscopic and photometric confirmation of TCP J00191270+2207325 = SDSS J001912.58+220733.0 and TCP J03500058+7247467 = WISEA J035000.52+724746.6 as hydrogen-rich WZ Sge-type dwarf novae](https://www.astronomerstelegram.org/?read=18174)
+- **日期**: 1 Dec 2026 UT | **源**: `TCP J00191270+2207325`
+
+**爆发速递**: 日本京都大学Seimei望远镜利用KOOLS-IFU对暂现源TCP J00191270+2207325和TCP J03500058+7247467进行了光谱和光度观测，确认二者均为富氢的WZ Sge型矮新星。
+**观测短评**: 两者均属于激变变星（CV），其中TCP J00191270+2207325爆发时亮度达到11.5等，处于我们1m望远镜的测光极限范围内，具有一定光学跟进价值。但考虑到该目标已得到大设备光谱确认且国内团队观测资源有限，暂无紧急申请其他大型设备观测的必要。
+
+---
+
+[查看本周完整 ATel](./atels/2026-W49.md)
 
 [查看所有 ATel 索引](./atels/index.md)
 
