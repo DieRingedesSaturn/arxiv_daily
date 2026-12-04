@@ -9,19 +9,19 @@
 - **ATel 范围**: 17680 之后
 ## 最新天文简报 (ATel)
 
-### [3] | ATel 18175: [NuSTAR detection of pulsations from the ultraluminous X-ray pulsar M82 X-2 on 2026 November 24-25](https://www.astronomerstelegram.org/?read=18175)
-- **日期**: 2 Dec 2026 UT | **源**: `M82 X-2`
+### [2] | ATel 18177: [Fermi-LAT Gamma-ray Observations of IceCube-261123A](https://www.astronomerstelegram.org/?read=18177)
+- **日期**: 4 Dec 2026 UT | **源**: `IceCube-261123A`
 
-**爆发速递**: 利用NuSTAR望远镜对超亮X射线脉冲星M82 X-2进行了观测，在3-30 keV波段探测到了自转脉冲信号，频率为0.711397 Hz，并证实该源持续处于长期自转变慢状态。
-**观测短评**: 该目标为外部星系中的超亮X射线脉冲星，主要依靠X射线和空间高能设备进行研究，缺乏光学后随观测价值，且超出我们1米光学望远镜的观测能力，无申请跟进必要。
+**爆发速递**: Fermi-LAT团队利用大面积望远镜对高能中微子事件IceCube-261123A的定位区域进行了分析，未在爆发位置发现显著的新伽马射线辐射，但在误差圈内发现了一个新的伽马射线源Fermi J2125.5+2439，其最可能的对应体为射电源CRATES J2125+2442。此外，对光学暂现源AT2026ahvn的分析也未检测到伽马射线发射。
+**观测短评**: 本文属于中微子与高能伽马射线的联合观测研究，涉及暂现源与高能天体物理，与本课题组侧重的黑洞吸积及常规光学跟进方向相关性较低，暂无使用自有光学望远镜跟进的直接价值，也无需申请其他专用设备观测。
 
 ---
 
-### [6] | ATel 18174: [Spectroscopic and photometric confirmation of TCP J00191270+2207325 = SDSS J001912.58+220733.0 and TCP J03500058+7247467 = WISEA J035000.52+724746.6 as hydrogen-rich WZ Sge-type dwarf novae](https://www.astronomerstelegram.org/?read=18174)
-- **日期**: 1 Dec 2026 UT | **源**: `TCP J00191270+2207325`
+### [3] | ATel 18176: [LHAASO-WCDA detection of a bright TeV flare from the BL Lacertae object 1ES 2344+514](https://www.astronomerstelegram.org/?read=18176)
+- **日期**: 3 Dec 2026 UT | **源**: `1ES 2344+514`
 
-**爆发速递**: 日本京都大学Seimei望远镜利用KOOLS-IFU对暂现源TCP J00191270+2207325和TCP J03500058+7247467进行了光谱和光度观测，确认二者均为富氢的WZ Sge型矮新星。
-**观测短评**: 两者均属于激变变星（CV），其中TCP J00191270+2207325爆发时亮度达到11.5等，处于我们1m望远镜的测光极限范围内，具有一定光学跟进价值。但考虑到该目标已得到大设备光谱确认且国内团队观测资源有限，暂无紧急申请其他大型设备观测的必要。
+**爆发速递**: LHAASO-WCDA设备于2026年12月1日至2日探测到高频峰值BL Lac型天体1ES 2344+514发生了一次明亮的TeV耀发。
+**观测短评**: 该目标为活动星系核(AGN)，属于高能伽马射线耀发，不属于我们重点关注的黑洞X射线双星或潮汐撕裂事件。其光学端可能处于活跃期，但由于缺乏具体的变星测光或光学跟进需求，且我们1米望远镜在测光和光谱极限上对远距离TeV AGN的快速光变监测效率有限，因此暂不需要立即申请我们的望远镜或联合多波段空间设备进行观测。
 
 ---
 
