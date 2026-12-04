@@ -35,323 +35,272 @@
 
 *Tags: #arXiv #Astrophysics*
 
-## 重点关注 (16篇)
+## 重点关注 (13篇)
 
-### [10] | [The atypical radio-bright outburst of 4U 1630-47 as seen by MeerKAT](https://arxiv.org/abs/2612.03594v1)
-**Authors**: I. Mariani, S. E. Motta, M. Del Santo et al. | **Targets**: 4U 1630-47
+### [10] | [The Disk Luminosity Deficit as a Tracer of Disk Recession during Soft-to-Hard Transitions in Black Hole X-ray Binaries](https://arxiv.org/abs/2607.05249v2)
+**Authors**: Sai-En Xu, Bei You, Yi Long et al.
 
-> *本文利用MeerKAT和Swift研究了黑洞X射线双星4U 1630-47在2025年的反常射电亮爆发及吸积-喷流耦合特性。*
+> *利用RXTE/PCA观测分析黑洞X射线双星软硬态转变中的热盘光度亏损，揭示吸积盘向外退缩与时变特征的关系。*
 
-**研究背景**: 黑洞X射线双星通常在吸积态转换时伴随喷流活动，多波段观测显示吸积与喷流强耦合。本研究旨在探讨黑洞候选体4U 1630-47在2025年爆发时表现出异常强烈射电辐射的物理机制及反常行为。
+**研究背景**: 黑洞X射线双星在软态向硬态转变过程中，标准薄吸盘内径的演化追踪一直存在困难，因为当热贡献减弱时，传统的谱学半径估计变得高度依赖模型。
 
-**数据方法**: 本研究利用MeerKAT射电望远镜和Swift X射线卫星在MJD 60777-60883期间的观测数据，并结合MAXI对该源过去四次爆发的X射线数据，通过构建硬度-强度图及射电-X射线光度演化平面进行分析。
+**数据方法**: 本文系统分析了RXTE/PCA对26个黑洞X射线双星的观测数据，创新性地采用热吸盘光度亏损作为吸盘退行的经验示踪剂，并结合时变分析中的功率密度谱特征频率进行验证。
 
-**核心结论**: 2025年爆发具有较硬的能谱且射电辐射异常明亮、变率大，其射电与X射线光度相关性较浅。由于缺乏向典型软态的清晰转变，该事件被推测为一次“失败的爆发”，暗示了独特的喷流-环境相互作用。
-
----
-
-### [10] | [Compact Accretion Disks in the Aftermath of Tidal Disruption Events: Parameter Inference from Joint X-ray Spectra and UV/Optical Photometry Fitting](https://arxiv.org/abs/2510.26774v3)
-**Authors**: M. Guolo, A. Mummery, S. van Velzen et al.
-
-> *利用X射线光谱和紫外/光学光变联合拟合研究潮汐撕裂事件中的致密吸积盘，精确推断黑洞质量。*
-
-**研究背景**: 潮汐瓦解事件（TDE）早期紫外/光学辐射模型推导出的黑洞质量常无法符合星系定标关系，其可靠性存疑，亟需更精准的物理模型来揭示TDE晚期中央吸积盘的性质。
-
-**数据方法**: 本研究对16个在晚期紫外/光学平台期具有热X射线光谱的TDE（含一个超致密矮星系中的核外事件）展开多波段分析，采用全相对论吸积盘模型对多达三个时期的源进行联合光谱与光度拟合。
-
-**核心结论**: 证实全波段光谱源于致密标准吸积盘，成功推导出高精度的黑洞质量（典型误差约0.2 dex）。首次将经典吸积定标及黑洞-宿主星系关联自洽扩展至中等质量黑洞（IMBH）区间，并指出早期光学模型不可靠。
+**核心结论**: 研究发现24次爆发中吸盘光度均出现显著亏损，表明光学厚吸盘向外退行导致辐射效率降低。推断出的特征截断半径随软硬态转变迅速增大，且时变分析证实其特征频率随截断半径增大而降低，支持了热内流膨胀的物理图像。
 
 ---
 
-### [9] | [Revisiting $\Gamma - L/L_{\text{Edd}}$ correlation in Seyfert 1 galaxies: Implications for magnetically heated corona](https://arxiv.org/abs/2612.02777v1)
-**Authors**: Kishor Chaudhury, Meghamani Haldar, Shubhrangshu Ghosh et al.
+### [9] | [Millimeter Synchrotron Emission from Radially Structured AGN Coronae: a Magnetic-Field Profile for IC 4329A](https://arxiv.org/abs/2612.05249v1)
+**Authors**: Momoka Hamamoto, Yoshiyuki Inoue, Akihiro Doi et al. | **Targets**: IC 4329A
 
-> *利用AstroSat对12个赛弗特1型星系进行宽带X射线光谱研究，探讨了光子指数与爱丁顿比的关系及磁加热日冕机制。*
+> *该论文提出了活动星系核日冕的毫米波同步辐射模型，成功解释了IC 4329A的射电至毫米波段光谱与磁场结构。*
 
-**研究背景**: 塞弗特1型星系的X射线光子指数（$\Gamma$）与爱丁顿比（$L/L_{\text{Edd}}$）之间的关联长期备受关注，旨在揭示超大质量黑洞周围热日冕的物理性质与吸积机制。
+**研究背景**: 射电宁静活动星系核（AGN）冕区的毫米波辐射机制及其物理结构长期存在争议，尤其是观测到的多样化毫米波谱斜率难以用单一非热电子指数合理解释。
 
-**数据方法**: 本研究利用AstroSat卫星的SXT（0.3-8 keV）和LAXPC（3-80 keV）在2016-2019年间的观测数据，对包含4个窄线塞弗特1型和8个宽线塞弗特1型的12个样本进行了系统性的0.3-20 keV宽带X-ray光谱拟合分析。
+**数据方法**: 本文提出了一个径向结构化的同步辐射模型，假设磁场强度、电子温度和密度随半径呈幂律分布，并将该模型成功应用并拟合了赛弗特星系IC 4329A从射电到毫米波段的多波段观测数据。
 
-**核心结论**: 统计分析未发现$\Gamma$与$L/L_{\text{Edd}}$存在显著正相关。特别是高爱丁顿比的窄线星系仍表现出较平的能谱，暗示除吸积率外，可能存在磁能耗散与输运等附加的日冕加热机制。
-
----
-
-### [9] | [A Stable Super-Orbital Clock in NGC 5907 ULX-1](https://arxiv.org/abs/2612.02837v1)
-**Authors**: Nabil Brice, Dominic J. Walton, Felix F\"{u}rst et al. | **Targets**: NGC 5907 ULX-1
-
-> *本文对超亮X射线脉冲星NGC 5907 ULX-1进行了长达数年的X射线时变分析，发现其超轨道调制具有高度的相位稳定性，这对吸积盘进动模型提出了新约束。*
-
-**研究背景**: 超亮X射线脉冲星中超轨道调制物理机制长期存争议。理论区分依赖观测：爱因斯坦-蒂林致动随吸积率敏感变化，中子星自由进动取决于自旋与扁率，而外盘潮汐强迫进动则主要取决于双星几何。NGC 5907 ULX-1经历了高流强期、螺旋桨态低流强期及复苏，提供了直接检验的机会。
-
-**数据方法**: 本文利用Swift XRT对NGC 5907 ULX-1在2014至2023年多个活跃高流强期及中间态的监测数据，进行了精细的X射线计时分析，并联合两高流强时段对超轨道周期及其相位进行了严格的约束与模型比较。
-
-**核心结论**: 研究测得高度稳定的超轨道周期为78.06天，且两高流强 epoch 间无显著相位跳变。这一相位高度相干性挑战了吸积盘爱因斯坦-蒂林进动模型，也约束了自由进动，而对吸积率和自旋演化免疫的双星潮汐强迫进动模型成为更具潜力的合理解释。
+**核心结论**: 研究表明IC 4329A的毫米波发射区延伸至约260倍引力半径，远大于X射线发光区；其内区磁场远低于离子 equipartition，暗示等离子体beta值高达500，磁场并非加热冕区的主要能量源。
 
 ---
 
-### [9] | [A new candidate for repeating partial tidal disruption events in AT2021mhg](https://arxiv.org/abs/2612.03286v1)
-**Authors**: Zhang XueGuang (GXU) et al. | **Targets**: AT2021mhg
+### [9] | [Bondi-Hoyle-Lyttleton Magnetically Arrested Flow: Example of a strongly magnetized black hole accretion flow with reduced variability](https://arxiv.org/abs/2612.05560v1)
+**Authors**: M. Moscibrodzka, G. N. Wong et al. | **Targets**: Sagittarius A*, Sgr A*
 
-> *该论文将AT2021mhg报道为重复部分潮汐撕裂事件（rpTDEs）的新候选体，对其多波段光学光变曲线及时标进行了详细分析。*
+> *本文利用GRMHD模拟研究了磁阻滞吸积流（MAD）在Bondi-Hoyle-Lyttleton吸积场景下的时变特性，发现其光变显著降低，对理解Sgr A*具有重要意义。*
 
-**研究背景**: 寻找和研究重复部分潮汐瓦解事件（rpTDEs）对于理解超大质量黑洞周围的恒星动力学及吸积过程至关重要。本研究旨在探讨瞬变源 AT2021mhg 是否为 rpTDE 的新候选体。
+**研究背景**: 磁阻尼吸积盘（MAD）是黑洞周围由强磁场主导并驱动喷流的重要系统。以往多通过大尺度圆环面模型研究，而本研究旨在探究更具普适性的磁化邦迪-霍伊尔-莱特顿（BHL）吸积场景下，MAD系统的电磁辐射变率是否与传统模型存在差异。
 
-**数据方法**: 研究团队分析了 AT2021mhg 的光学波段数据，重点关注其在首次爆发 695 天后检测到的再次变亮耀发。通过将其 ZTF $r$ 波段的上升与下降时标与理论后落率模板进行对比，并应用考虑与未考虑同一恒星重复瓦解的 TDE 模型进行数据拟合。
+**数据方法**: 本研究利用广义相对磁流体力学代码 AthenaK 对 BHL 吸积过程进行了数值模拟，并通过广义相对射线追踪代码 ipole 进行后处理，生成了黑洞视界尺度上的合成图像与光变曲线。
 
-**核心结论**: AT2021mhg 的时标特征支持其为中心 TDE 引起。拟合得到的黑洞质量与 M-sigma 关系一致，撞击参数小于部分 TDE 临界值。综合表明该事件倾向于同一恒星的重复部分潮汐瓦解，预计 2027 年 2 月左右的下一次爆发将提供决定性检验。
-
----
-
-### [9] | [Radiation Pressure Instability as a Possible Driver of Variability in the "turn-on" Changing-Look AGN SDSS J1430+2303](https://arxiv.org/abs/2606.06802v3)
-**Authors**: Han He, Bei You, Marzena \'Sniegowska et al. | **Targets**: SDSS J1430+2303
-
-> *该论文对“变脸”活动星系核SDSS J1430+2303进行了多波段能谱与时变分析，探讨了辐射压力不稳定性的物理机制。*
-
-**研究背景**: 变脸活动星系核（CL AGN）SDSS J1430+2303展现出独特的长短期多波段变率，其背后的物理驱动机制和光变起源尚不明确，本研究旨在探索其复杂的时变与光谱特性。
-
-**数据方法**: 本研究结合了多波段的光学、紫外及X射线观测数据，系统分析了长期光学色指数变化、X射线光谱演化及计时性质，并运用辐射压不稳定模型对奇特的光学振荡起源进行了理论探讨。
-
-**核心结论**: 该源在5年内光学亮度上升约1星等并伴随光谱型转变。高态时光学光变表现出振幅与周期衰减的特征，X射线与紫外变率剧烈。玩具模型表明辐射压不稳定性能定性解释该光学振荡，为理解CL AGN变率提供了新线索。
+**核心结论**: 结果表明，BHL驱动的MAD系统表现出比传统圆环面模型更低的变率，其分数均方根变率最低可降至 0.04，约为后者的四分之一。这种低变率源于整体几何构型的综合效应，该成果对解释和建模银心黑洞人马座 A* 具有重要意义。
 
 ---
 
-### [9] | [Two Peas in a Pod: The First Confirmed Dual Active Galactic Nucleus within a Green Pea Galaxy System](https://arxiv.org/abs/2607.17729v2)
-**Authors**: Konstantinos Kouroumpatzakis, Peter G. Boorman, Ji\v{r}\'i Svoboda et al. | **Targets**: SDSS J162209.41+352107.5
+### [9] | [Delving into the depths of NGC 3783 with XRISM: VII. Probing the Inner Broad-Line Region with Fe K$\alpha$ Reverberation](https://arxiv.org/abs/2612.06095v1)
+**Authors**: Keqin Zhao, Jelle S. Kaastra, Liyi Gu et al. | **Targets**: NGC 3783
 
-> *本论文报道了首个在绿豌豆星系中证实的双活动星系核系统，通过钱德拉X射线和凯克光学观测揭示了早宇宙星系中多重超大质量黑洞的共同生长。*
+> *利用XRISM高分辨率X射线观测研究活动星系核NGC 3783的铁Kα发射线混响效应，探测内宽线区结构。*
 
-**研究背景**: 早期宇宙中星系和超大质量黑洞的共同生长机制尚不明确。作为早期快速组装星系的近邻类似物，绿豆星系具有致密形态和极端电离条件，但此前缺乏这类系统中存在多黑洞同时吸积的直接观测证据。
+**研究背景**: 深入探测活动银河核中宽线区（BLR）的结构与动力学是理解黑洞吸积与外流机制的关键。本研究旨在利用新型X射线高分辨率观测，精确探测活动星系 NGC 3783 中铁 K$\alpha$ 发射线的混响效应，以揭示其最内层 BLR 的物理性质。
 
-**数据方法**: 本研究利用钱德拉X射线天文台（Chandra）的高分辨率成像解析X射线源，结合凯克望远镜（Keck）的光学光谱观测，分析了宽发射线、窄线比及高电离发射线（如[Fe VII]和[Ne V]），并研究了其紫外至光学的连续谱能量分布。
+**数据方法**: 研究团队分析了 2024 年 7 月进行的为期 10 天的 XRISM 卫星观测数据。借助 Resolve 仪器的高光谱分辨率，将 Fe K$\alpha$ 复合线分解为不同宽度成分；同时结合 XRISM/Xtend 以及 SWIFT 的光变曲线，通过时间分辨光谱分析和 PYCCF、JAVELIN 互相关方法测量了光变时滞。
 
-**核心结论**: 首次在绿豆星系SDSS J162209.41+352107.5中证认出双活动星系核（AGN），证实了致密环境中多重超大质量黑洞的高效生长。该系统在表型上与高红移“小红点”等宽线AGN高度相似，为研究早期星系相互作用、恒星形成与黑洞生长的关联提供了近邻天然实验室。
-
----
-
-### [8] | [Gaia Data Release 4: Dormant black holes discovered in binaries](https://arxiv.org/abs/2612.04279v1)
-**Authors**: Gaia Collaboration, T. Mazeh, P. Panuzzo et al. | **Targets**: Gaia BH3
-
-> *利用盖亚DR4数据发现了26个包含恒星级黑洞的高置信度双星系统，其中包括23个新天体。*
-
-**研究背景**: 证认双星系统中的恒星级黑洞对约束大质量恒星演化及超新星机制至关重要。利用天体测量手段搜寻缺乏电磁辐射的“休眠”黑洞，是当前天文观测的前沿热点。
-
-**数据方法**: 本工作基于 Gaia DR4 的多个双星星表，通过搜寻具有高显著性轨道、且暗伴星质量大于 5 倍太阳质量且超过发光主星两倍以上的系统，排除了主序星干扰。
-
-**核心结论**: 研究筛选出 26 个高置信度黑洞双星（含 23 个新发现），使同类样本量级提升。结果表明银河系可能孕育超 $10^5$ 个休眠黑洞双星，其中包括已知的 Gaia BH3 及一个质量达 37 倍太阳质量的新黑洞。
+**核心结论**: 研究测得 BLR 铁 K$\alpha$ 成分的时间滞后约为 1.8-1.9 光日（对应约 $1150\text{ r}_\text{g}$），其半径与高电离 HeII 宽线区相当且小于巴耳末线区。该结果证实了可变 Fe K$\alpha$ 发射源自最内层高电离 BLR，彰显了 X 射线混响映射探测星系中心极近邻区域的巨大潜力。
 
 ---
 
-### [6] | [Energy bookkeeping in black-hole growth](https://arxiv.org/abs/2612.03518v1)
-**Authors**: S. -R. Zhang, Jose F. Rodriguez-Ruiz et al.
+### [9] | [A broad-band outburst of the compact steep-spectrum quasar 3C 138 in 2024-2026](https://arxiv.org/abs/2608.05852v2)
+**Authors**: T. V. Mufakharov (State Key Laboratory of Radio Astronomy and Technology, Xinjiang Astronomical Observatory, CAS et al. | **Targets**: 3C 138
 
-> *本文系统研究了黑洞通过吸积与并合增长时的能量分配，发现大部分参数下增长积累的旋转能量超过直接辐射能量。*
+> *本文研究了致密陡谱类星体3C 138在2024-2026年的宽带爆发，结合多波段观测分析了其吸积与喷流物理。*
 
-**研究背景**: 黑洞通过吸积和并合实现增长，期间会释放能量并改变其自转状态。厘清黑洞增长过程中质能的分配去向，对于理解极端环境下的能量传输及黑洞能量提取机制至关重要。
+**研究背景**: 致密陡谱类星体3C 138在经历数十年的平静期后，于2022年开始射电增亮，并在2024至2026年进入光学至伽马射线波段的活跃期，旨在揭示其宽波段爆发机制。
 
-**数据方法**: 该研究通过系统性的理论推导与能量衡算，追踪了质量-能量在无限远辐射能、黑洞可提取自转能及不可逆的不可约质量这三大渠道中的分配比例，并结合数值相对论并合拟合模型及LIGO-Virgo-KAGRA（GWTC-1至GWTC-5.0）的引力波观测数据进行了验证。
+**数据方法**: 研究团队利用RATAN-600和RT-32进行1-22 GHz射电监测，结合Zeiss-1000等光学观测、Swift与SRG的X射线测量及Fermi-LAT伽马射线光变曲线，并采用单区同步辐射自康普顿（SSC）模型进行能谱能量分布拟合。
 
-**核心结论**: 研究发现，在绝大多数天体物理相关参数下，黑洞增长构建的自转能量储库大于其直接辐射的能量。这一结论深化了对黑洞力学与热力学的理解，为评估黑洞能量提取的现实意义提供了重要理论支撑。
-
----
-
-### [6] | [Radiated versus stored energy in black hole growth](https://arxiv.org/abs/2612.03533v1)
-**Authors**: S. -R. Zhang et al.
-
-> *该论文研究了黑洞吸积与合并过程中辐射能量与可转化旋转能量的演化关系，指出黑洞增长构建的旋转储能通常大于辐射能量。*
-
-**研究背景**: 黑洞通过吸积与并合不断增长并驱动宇宙中最高能的天体物理现象，然而其释放的辐射能量与保留的可转化旋转能量（即不可约质量之外的能量）之间究竟遵循何种定量关系，此前尚不明确。
-
-**数据方法**: 该研究基于克尔黑洞的不可约质量概念，将黑洞划分为不可约部分与可转化旋转储能库，追踪了不同黑洞增长过程中的能量演化通道，对比了辐射能量与存储能量，并利用LIGO-Virgo-KAGRA（GWTC-1至GWTC-5.0）中具有良好约束源参数的273个双黑洞并合事件进行了观测检验。
-
-**核心结论**: 研究发现了一个普遍的能量普适关系：在绝大多数天体物理相关参数空间内，黑洞增长所构建的旋转储能库均大于其直接辐射的能量，且该关系完美契合所有现有的引力波观测数据，为极端环境下的能量提取奠定了坚实的理论与观测基础。
+**核心结论**: 发现射电随频率依赖且逐渐增强，而高能与光学峰值在12天内同步出现，表明存在共同活动。主峰处电子与磁场能量密度比增大，支持核心主导的活跃期及新兴同步辐射成分演化模型。
 
 ---
 
-### [6] | [The relation between active galaxy nucleus jet, X-ray cavity and radio powers in a self-regulating cool-core cluster](https://arxiv.org/abs/2612.02569v1)
-**Authors**: L\'ena Jlassi, Rainer Weinberger, Christoph Pfrommer et al.
+### [8] | [A potential massive black hole in AS 386](https://arxiv.org/abs/2612.04725v1)
+**Authors**: Shangyu Wen, Shilong Liao et al. | **Targets**: AS 386
 
-> *利用磁流体力学模拟研究冷却核心星系团中活动星系核喷流、X射线空洞与射电功率的关系及时间平滑效应。*
+> *利用盖亚天体测量学与视向速度联合求解AS 386双星系统轨道，证认其暗伴星为质量约22-24太阳质量的大质量黑洞。*
 
-**研究背景**: 在冷却核心星系团中，X射线空洞常被用于探测活动星系核（AGN）喷流的能量学，但观测显示空洞功率与射电光度之间存在次线性的关联，其物理本质和空洞测量方法的准确性仍需检验。
+**研究背景**: AS 386 的不可见伴星长期被怀疑为黑洞候选体，但由于轨道倾角的不确定性，此前光谱学方法限制了其质量的精确估计，本研究旨在测定轨道倾角并严格约束伴星质量。
 
-**数据方法**: 本文利用一个包含吸积驱动AGN喷流的自调节冷却核心星系团磁流体动力学模拟，结合Fokker-Planck程序Crest计算了宇宙线电子的合成射电发射，并通过模仿观测方法提取了X射线空洞、喷流以及射电功率。
+**数据方法**: 研究团队将 Gaia DR4 历元天体测量数据与已发布的视向速度数据相结合来确定双星轨道，在假设伴星光通量可忽略的前提下推导了天体测量质量函数，并利用轨道距离结合 Geneva 和 MIST 演化模型重新评估了可见星的质量。
 
-**核心结论**: 模拟表明空洞能反映平均喷流与射电功率，但因时间平滑效应导致空洞功率的时间变率极低。喷流-射电功率的内在对数斜率为1.19，而空洞估算值则呈现0.44的次线性斜率，这是由于两者对底层喷流功率的时间尺度平滑程度不同所致。
-
----
-
-### [6] | [A Chandra-selected, dust-reddened broad-line AGN at $z=5.919$ in COSMOS-Web](https://arxiv.org/abs/2612.02625v1)
-**Authors**: Nico Cappelluti, Hollis B. Akins, Naomi F. Carl et al. | **Targets**: C25-241284, ADRIANO
-
-> *利用Chandra和JWST发现了高红移z=5.919处的尘埃消光宽线活动星系核ADRIANO，并分析了其X射线与光学光谱特性及黑洞质量。*
-
-**研究背景**: X射线选择虽不受遮挡限制，但在 $z\gtrsim6$ 确认的X射线选活动星系核（AGN）仍极少。探究高红移被尘埃遮挡的AGN性质，对理解超大质量黑洞及其宿主星系的早期共同演化至关重要。
-
-**数据方法**: 本文结合了Chandra X射线天文台与COSMOS-Web巡天数据，利用JWST的NIRSpec PRISM光谱观测，并对其进行了联合光谱和光度拟合，以分析该源的物理属性。
-
-**核心结论**: 确认C25-241284（ADRIANO）为 $z=5.919$ 的宽线AGN，具强尘埃消光（$A_V\approx2.8$）。其X射线与辐射光度比正常，黑洞质量约为 $10^{8.8} M_\odot$，宿主星系已解析。该发现契合现有X射线光度函数，为早期黑洞与星系质量增长提供了关键约束。
+**核心结论**: 天体测量数据支持一个周期约 131.26 天的近圆轨道，给出保守的伴星 95% 置信度质量下限为 $6.62\,\mathrm{M}_{\odot}$。结合演化模型推导出的伴星质量高达约 $22-24\,\mathrm{M}_{\odot}$，有力支持了该伴星为大质量黑洞的解释。
 
 ---
 
-### [6] | [Gaia Data Release 4: The second Gaia catalogue of variable active galactic nuclei](https://arxiv.org/abs/2612.02681v1)
-**Authors**: Maria I. Carnerero, Claudia M. Raiteri, Elisa Distefano et al. | **Targets**: GLEAN2, CANOE2
+### [6] | [Unveiling the Extreme Radio Variability of Neutron Star X-ray Binary Hercules X-1](https://arxiv.org/abs/2612.04513v1)
+**Authors**: Teresa Panurach, Chin-Ping Hu, Walter W. Golay et al. | **Targets**: Hercules X-1, Her X-1
 
-> *利用盖亚卫星第四次数据发布（Gaia DR4）构建了包含近两百万个变源活动星系核的大规模星表。*
+> *本文利用VLA对中子星X射线双星Hercules X-1进行射电监测，发现其射电流量变化剧烈且与X射线流无强相关性。*
 
-**研究背景**: 寻找和证认活动星系核（AGN）对研究超大质量黑洞演化至关重要。利用高精度天体测量和多历元观测大规模筛选变源，是当前引力天体物理学的重要前沿方向。
+**研究背景**: 中子星X射线双星大力神X-1（Hercules X-1）因其进动且扭曲的吸积盘，在X射线波段表现出超轨道周期。继2018年首次在射电波段被探测到后，探明其射电辐射性质与喷流特征成为理解该系统吸积-外流机制的关键动机。
 
-**数据方法**: 本研究基于盖亚卫星第四次数据释放（Gaia DR4）长达66个月的全天球观测数据。通过对超八百万个变星候选体设定观测历元与特征参数阈值，并结合天球参考框架（Gaia-CRF4）进行环境、变率及天体测量过滤。
+**数据方法**: 本研究基于2024至2026年间利用美国国家射电天文台（NRAO）卡尔·央斯基甚大阵（VLA）对Her X-1进行的射电监测活动，并结合MAXI卫星的X-线通量监测数据进行综合分析。
 
-**核心结论**: 最终构建了包含1,966,371个变源AGN的GLEAN2星表，完整度约89%，纯度约90%。其中包含71,686个新候选体，并提供了20个适用于机器学习的变率参数，极大地丰富了高红移和暗弱活动星系核样本库。
-
----
-
-### [6] | [Eccentric Extreme-Mass-Ratio-Inspirals in Gaseous Disks](https://arxiv.org/abs/2612.02809v1)
-**Authors**: Abhishek Hegade K. R., Alexander J. Dittmann, Callum W. Fairbairn et al.
-
-> *研究了气体盘中偏心极端质量比inspiral (EMRI) 的相对论性相互作用及其对引力波形的影响。*
-
-**研究背景**: 许多天体物理形成通道预测了偏心极端质量比旋近（EMRIs）的存在。探究这些系统与宿主气体盘的相互作用，对于理解其演化及探测活动星系核极内区性质具有重要动机。
-
-**数据方法**: 本文首次开展了相对论框架下的偏心盘-EMRI相互作用研究，通过理论模型分析了超声速EMRI在气体盘中的动力学行为及其对旋近速率的影响。
-
-**核心结论**: 研究发现，当EMRI偏心率超过盘标高比时，其旋近速率通常比纯引力波辐射预测的更慢。这表明晚期旋近过程中的小偏心率会在引力波形中留下依赖于吸积盘特征的印记，为未来空间引力波探测器测量AGN吸积盘内区性质开辟了新途径。
+**核心结论**: 观测发现该源射电流量在未探测到（小于17微央）至约170微央之间剧烈变化，比2018年亮4倍。其射电谱指数证实辐射来自致密喷流，但射电行为与X射线状态无强相关性。研究推测，进动且扭曲的吸积盘掩盖了吸积流与喷流之间的直接关联。
 
 ---
 
-### [6] | [Gaia Data Release 4. Microlensing events from all over the sky with photometry, astrometry, and lens masses](https://arxiv.org/abs/2612.04044v1)
-**Authors**: {\L}. Wyrzykowski, Z. Kaczmarek, K. Kruszy{\'n}ska et al. | **Targets**: GaiaDR4-ULENS-0826
+### [6] | [Dynamics of Mass Transfer in Vela X-1](https://arxiv.org/abs/2612.04562v1)
+**Authors**: John M. Blondin, Anna Ruth Taylor et al. | **Targets**: Vela X-1
 
-> *本论文发布了Gaia DR4全天微引力透镜事件星表，包含多个黑洞和中子星候选体，涉及致密天体搜寻。*
+> *利用3D流体动力学模拟研究高质量X射线双星Vela X-1中恒星风的吸积动力学与吸积盘形成机制。*
 
-**研究背景**: 银河系中致密天体（如黑洞、中子星和褐矮星）的探测与质量测定对理解恒星演化至关重要。利用引力微透镜效应能够不依赖致密天体的发光特性直接称量其质量，但长期缺乏大样本的高精度全天区联合观测。
+**研究背景**: 帆船座 X-1（Vela X-1）作为典型的高质量X射线双星，其超巨星风的引力捕获与中子星伴星的吸积动力学机制尚待深入探究。
 
-**数据方法**: 本研究基于欧洲空间局盖亚空间望远镜（Gaia）历时5.5年的全天区连续监测数据（Gaia DR4），首次大规模结合了光度学与天体测量学数据，通过引力微透镜模型拟合与严格的可靠性筛选，系统搜寻并分析了全天区的微透镜候选体。
+**数据方法**: 本研究采用三维流体力学模拟，创新性地构建了双球坐标网格计算模型，分别以双星为中心，针对不同星风终端速度与超巨星半径共进行了六组模拟。
 
-**核心结论**: 研究共识别出1360个微透镜候选体（含482个新发现），给出192个透镜质量后验估计（含8颗褐矮星、17颗中子星和11个黑洞候选体）。其中最佳黑洞候选体GaiaDR4-ULENS-0826质量约为 $5.81 M_\odot$。透镜空间分布不仅指向银核，还延伸至船底-人马臂及本地猎户臂，极大拓展了银河系暗天体普查的边界。
-
----
-
-### [6] | [Radiative GRMHD simulations of super-Eddington accretion on neutron stars, ultra-compact stars, and black holes](https://arxiv.org/abs/2611.35953v2)
-**Authors**: Fatemeh Kayanikhoo, Debora Lan\v{c}ov\'a, Maciek Wielgus et al.
-
-> *通过广义相对论辐射磁流体模拟研究超爱丁顿吸积中致密星与黑洞的辐射效率及观测光度差异。*
-
-**研究背景**: 该研究旨在探讨X射线双星中致密星的紧凑度如何影响超爱丁顿吸积 regime 下的吸积流、辐射效率及表观光度，特别关注致密星表面与磁场对解释超亮X射线源（ULX）极端光度的潜在作用。
-
-**数据方法**: 研究采用广义相对论辐射磁流体动力学（GRMHD）模拟，对质量均为 $2.2\,M_{\odot}$ 的典型中子星、超致密星及黑洞周围的超爱丁顿吸积过程进行了建模。
-
-**核心结论**: 结果表明，具有硬表面和磁场的致密星能产生显著高于同质量黑洞的辐射光度，表观光度可超爱丁顿极限100倍以上，成功进入ULX区间。这表明带内禀磁场的超致密星是ULX的潜在吸积体。
+**核心结论**: 模拟揭示了三种不同吸积模式：快星风下的湍流激波吸积、洛希瓣填满时的潮汐流盘吸积，以及慢星风下的激波内包围吸积盘，显著推进了对复杂双星系统中质量传输物理图像的理解。
 
 ---
 
-## 其他相关 (53篇)
+### [6] | [Gaia DR4: Astrometric Binary Processing](https://arxiv.org/abs/2612.04623v1)
+**Authors**: F. Arenou, P. Panuzzo, N. Leclerc et al. | **Targets**: Gaia DR3, Gaia DR4
 
-- **[4]** [Gaia Data Release 4: Spectroscopic characterisation of astrometric binaries via a line integral analysis of Gaia RVS spectra](https://arxiv.org/abs/2612.02782v1)
-  - *利用盖亚DR4数据通过线积分分析法获取海量天测双星的光谱参数，并能识别出含有致密暗天体的双星系统。*
-- **[4]** [Supermassive Black Hole Accretion Rates and Mass Growth During Galaxy Mergers](https://arxiv.org/abs/2612.02588v1)
-  - *利用SDSS数据研究星系并合中超大质量黑洞的吸积率和质量增长，发现并合触发了更高的爱丁顿比。*
-- **[3]** [Dual-Band Detection: Leveraging LISA to Predict Galactic Gravitational-Wave Sources with Decihertz Detectors](https://arxiv.org/abs/2612.02627v1)
-  - *该论文利用模型预测了银河系内致密双星在LISA和DECIGO等空间引力波探测器上的多波段探测前景。*
-- **[3]** [Black hole formation from failed supernovae: theory and observations](https://arxiv.org/abs/2612.02774v1)
-  - *本文综述了通过大质量恒星核心坍缩失败形成恒星级黑洞的理论与观测证据。*
-- **[3]** [Gaia Data Release 4: Statistical parameters for radial velocity, line broadening, and RVS magnitude time series](https://arxiv.org/abs/2612.02866v1)
-  - *本文介绍了盖亚数据发布4 (Gaia DR4) 中关于视向速度、谱线致宽和星等时间序列的统计参数，用于变星筛选和双星表征。*
-- **[3]** [The TRAPUM Small Magellanic Cloud pulsar survey with MeerKAT: III. The underlying neutron star population of the SMC](https://arxiv.org/abs/2612.03122v1)
-  - *本文利用COMPAS代码和MeerKAT巡天数据模拟了小麦哲伦星系的中子星与脉冲星布居，探讨了低金属丰度环境对中子星演化的影响。*
-- **[3]** [Neutral K-shell Lines from Galactic Center Molecular Gas Observed with XRISM/Resolve](https://arxiv.org/abs/2612.03147v1)
-  - *利用XRISM/Resolve卫星对银心分子云的高分辨率X射线光谱观测，测量了重元素丰度并探讨了超新星核合成贡献。*
-- **[3]** [XRISM and Chandra X-ray spectroscopy of the unresolved stellar emission in the Galactic nucleus](https://arxiv.org/abs/2612.03590v1)
-  - *利用XRISM和Chandra X射线光谱研究银河系中心未解析的恒星发射，主要涉及激变变星和活动双星。*
-- **[3]** [Dark Companions of Extremely Low-mass White Dwarfs Must Be Compact Objects](https://arxiv.org/abs/2612.03980v1)
-  - *本文利用双星演化能量预算分析了极低质量白矮星暗伴星的性质，证明其必然是致密天体。*
-- **[3]** [Gaia Data Release 4: Epoch Radial Velocity Spectrometer spectra and radial velocities](https://arxiv.org/abs/2612.04042v1)
-  - *Gaia数据发布4（DR4）首次提供了历元径向速度光谱仪的光谱和径向速度数据。*
-- **[3]** [The black hole impostor HD 96670 has a variable radio counterpart: evidence for colliding winds in a O + stripped helium star binary](https://arxiv.org/abs/2612.04200v1)
-  - *论文研究了曾被误认为黑洞X射线双星的大质量恒星双星系统HD 96670的射电变星对应体及恒星风碰撞机制。*
-- **[3]** [Untangling binary star systems with single-epoch APOGEE spectra](https://arxiv.org/abs/2612.04310v1)
-  - *利用单历元APOGEE光谱解析盖亚双星系统的恒星参数，对课题组核心黑洞吸积与暂现源研究契合度较低。*
-- **[3]** [Conservative dark-companion mass limits from partial astrometric orbits: a calibrated search strategy for Gaia DR4](https://arxiv.org/abs/2612.02630v1)
-  - *提出了一种利用Gaia DR4部分天体测量轨道推导暗伴星保守质量下限的方法。*
-- **[3]** [DIFFLIRT: a real-time fast imaging pipeline for low-latency transient searches with LOFAR/EuroFlash](https://arxiv.org/abs/2612.02756v1)
-  - *本文介绍了DIFFLIRT：一个用于LOFAR/EuroFlash的实时快速射电成像暂现源搜索流水线。*
-- **[3]** [Evidence of cluster-dynamical effects in the formation of Gaia DR4 black holes](https://arxiv.org/abs/2612.04307v1)
-  - *利用Gaia DR4的黑洞候选体样本，通过贝叶斯推断研究其形成通道，指出团块动力学在休眠黑洞形成中发挥重要作用。*
-- **[3]** [Beyond what's observed: hierarchical inference of Gaia astrometric compact-object binaries](https://arxiv.org/abs/2609.35999v2)
-  - *利用分层贝叶斯推断方法研究Gaia天体测量双星中的致密星双星（如白矮星双星、黑洞及中子星双星）的内在属性与演化历史。*
-- **[3]** [Gammapy v2.0: An upgrade of the Python package for gamma-ray astronomy](https://arxiv.org/abs/2611.40885v2)
-  - *本文介绍了伽马射线天文学开源Python分析软件包Gammapy v2.0的重大更新与新功能。*
-- **[3]** [The Dance of the Little Red Dots: Spectroscopy of Two Blue Companions at z = 3.9 and 5.5 Reveals Young, Metal-Poor Starbursts Merging with Their LRDs within a Few Hundred Myr](https://arxiv.org/abs/2610.18968v2)
-  - *通过光谱观测研究了高红移小红点（LRD）与其蓝色伴星的物理性质及并合演化。*
-- **[2]** [Polarization Lifetime Reversals for Massive Vector Fields near Extremal Kerr Black Holes](https://arxiv.org/abs/2612.04341v1)
-  - *本文研究了极端Kerr黑洞附近大质量Proca场的偏振寿命反转与超辐射束缚态。*
-- **[2]** [GW-FALCON: A Novel Feature-Driven Deep Learning Approach for Early Warning Alerts of BNS and NSBH Inspirals in Next-Generation GW Observatories](https://arxiv.org/abs/2602.15073v2)
-  - *该论文提出了一种基于深度学习的引力波早期预警框架，用于下一代引力波观测站的双中子星和中子星-黑洞并合探测。*
-- **[1]** [Gaia Data Release 4: The bottom of the main sequence](https://arxiv.org/abs/2612.03434v1)
-  - *本文利用Gaia DR4数据研究了主序星底部的恒星特性、光度函数、活动性及双星系统。*
-- **[1]** [Gaia Data Release 4: Characterising the variability of young stellar objects](https://arxiv.org/abs/2612.03491v1)
-  - *本文介绍了盖亚数据发布4（Gaia DR4）中年轻恒星体（YSOs）的光变分析及特性表征。*
-- **[1]** [Gaia Data Release 4 : Mass-luminosity relation](https://arxiv.org/abs/2612.03650v1)
-  - *利用盖亚数据释放4（Gaia DR4）的多重星系统数据构建并研究太阳邻域恒星的质量-光度关系。*
-- **[1]** [Morphological classification of eclipsing binaries from the GAIA survey using a computer vision method](https://arxiv.org/abs/2612.03684v1)
-  - *利用计算机视觉方法对盖亚巡天中的食双星进行形态分类与黑子信号检测。*
-- **[1]** [A Two-Station Search for Extragalactic Sub-Minute Optical Bursts](https://arxiv.org/abs/2612.04041v1)
-  - *本文利用两站联合观测搜索河外亚分钟光学暴，虽未发现目标但排除了空间碎片等假信号。*
-- **[1]** [Gaia Data Release 4: Scientific validation of the astrophysical parameters](https://arxiv.org/abs/2612.04247v1)
-  - *本文介绍了Gaia第四次数据释放中天体物理参数的科学验证与质量评估结果。*
-- **[1]** [A gravitational polarization drift in curved-spacetime guiding-center theory](https://arxiv.org/abs/2611.41008v1)
-  - *本文推导了弯曲时空中的导心运动方程，发现了一种由引力引起的新的一阶极化漂移机制。*
-- **[1]** [No horizon frequencies in linear Kerr ringdown](https://arxiv.org/abs/2612.02615v1)
-  - *该论文研究克尔黑洞下落粒子线性振铃阶段的红移与视界模，证明其在完整波形中相互抵消。*
-- **[1]** [Gravitational-to-electromagnetic conversion by near-extremal Kerr--Newman black holes](https://arxiv.org/abs/2612.02618v1)
-  - *该论文研究了近极端Kerr-Newman黑洞对引力波向电磁辐射的转化效率，属于理论引力物理范畴。*
-- **[1]** [Dynamic growth and formation of massive scalar hair in scalar Gauss-Bonnet gravity](https://arxiv.org/abs/2612.02885v1)
-  - *本文利用数值相对论模拟研究了标量高斯-博内引力中旋转黑洞周围大质量标量场的动态增长与形成机制。*
-- **[1]** [Breaking the $H_0$-$\omega_{\rm b}f_d$ Degeneracy of Fast Radio Bursts with a Calibrated Energy Distribution](https://arxiv.org/abs/2612.03079v1)
-  - *该论文提出利用快速射电暴的特征能量分布来打破哈勃常数与重子密度的简并性，属于宇宙学与快速射电暴研究领域。*
-- **[1]** [A catalogue of insights from the fourth LIGO-Virgo-KAGRA observing run](https://arxiv.org/abs/2609.03859v3)
-  - *本文总结了LIGO-Virgo-KAGRA第四次观测运行（O4）中的引力波探测成果与致密双星合并的星族分析。*
-- **[1]** [The JADES Transient Survey III: Linking Core-Collapse Supernova Rates to Cosmic Star Formation](https://arxiv.org/abs/2607.12028v2)
-  - *利用JWST JADES暂现源巡天研究红移0到5之间的核心坍缩超新星率及其与宇宙恒星形成率密度的关系。*
-- **[0]** [A LOFAR/EuroFlash View of the 41-s PSR J0311+1402](https://arxiv.org/abs/2612.02717v1)
-  - *本文利用LOFAR数据发现了已知最近的射电脉冲星PSR J0311+1402，并对其进行了多波段性质研究。*
-- **[0]** [Gaia Data Release 4: A galactic census of stellar magnetic activity](https://arxiv.org/abs/2612.02744v1)
-  - *本文介绍了盖亚DR4的恒星磁活动星系普查星表，主要关注恒星自转、耀发和磁活动周期的统计研究。*
-- **[0]** [Discovery of phase-locked intermittent brightenings (PLIBs) in PSR B1919+21](https://arxiv.org/abs/2612.03098v1)
-  - *本文在脉冲星PSR B1919+21的单脉冲观测中发现了一种锁相间歇性增亮现象，并探讨了其磁层物理机制。*
-- **[0]** [Gaia Data Release 4: Specific processing and validation of all-sky RR Lyrae and Cepheid stars - The RR Lyrae sample](https://arxiv.org/abs/2612.03525v1)
-  - *本文介绍了盖亚数据发布4（Gaia DR4）中全天RR Lyrae造父变星样本的处理、表征与验证工作。*
-- **[0]** [Gaia Data Release 4: The General Stellar Parametriser from Spectroscopy (GSP-Spec)](https://arxiv.org/abs/2612.03724v1)
-  - *本文介绍了盖亚数据发布4（Gaia DR4）中利用光谱测定3500万颗恒星的大气参数和化学丰度的方法与结果。*
-- **[0]** [Identifying a large asteroseismic sample of new slowly pulsating B stars from Gaia Data Release 4 and TESS](https://arxiv.org/abs/2612.04329v1)
-  - *本文利用Gaia DR4和TESS数据识别并研究了一个包含597颗慢脉动B型星的大型星震学样本。*
-- **[0]** [Signals of Muonphilic Pseudo-Scalar "Ash Cloud" after a Core Collapse Supernova](https://arxiv.org/abs/2612.02577v1)
-  - *该论文研究核心坍缩超新星产生的奇异粒子云及其对中子星的影响，与本课题组的吸积物理、暂现源及多波段观测等研究领域完全无关。*
-- **[0]** [UV escape fraction of young massive star clusters and implications for the high-redshift universe](https://arxiv.org/abs/2612.02619v1)
-  - *本文通过模拟年轻大质量星团的形成与演化，研究了莱曼连续统光子的逃逸分数及其对高红移宇宙再电离的影响。*
-- **[0]** [How constant is solar radiation over the millennia](https://arxiv.org/abs/2612.02812v1)
-  - *该论文研究了太阳轨道运动对总太阳辐照度及全新世地球环境与温度变化的影响。*
-- **[0]** [Exact chiral nuclear waffle phase in dense QCD](https://arxiv.org/abs/2612.02882v1)
-  - *本文在手征微扰理论下研究了致密QCD中的手征核waffle相及相关解析解。*
-- **[0]** [Multichannel ringdown spectroscopy with greybody factors](https://arxiv.org/abs/2612.03836v1)
-  - *该论文研究了克尔黑洞并合振铃阶段的灰体因子与多通道频谱分析。*
-- **[0]** [Potential detection of embedded planets with circumplanetary disks in the near- to mid-infrared, from VLT/ERIS to ELT/METIS](https://arxiv.org/abs/2612.04001v1)
-  - *本文利用辐射转移模拟研究了使用VLT/ERIS和ELT/METIS在近至中红外波段直接探测原行星盘中嵌入的原行星及其周行星盘的可行性。*
-- **[0]** [Linking multi-scale magnetic field morphology and fragmentation properties in the G11.11-0.12 infrared dark cloud](https://arxiv.org/abs/2612.04122v1)
-  - *该论文研究了G11.11-0.12红外暗云中多尺度磁场形态与碎块化性质，属于恒星形成领域。*
-- **[0]** [Homogeneous Analysis of the Most Distant Old Open Cluster Berkeley 29](https://arxiv.org/abs/2612.04173v1)
-  - *本文利用Gaia DR3数据对遥远疏散星团Berkeley 29进行了同质化分析和运动学研究。*
-- **[0]** [Gravitational-wave reconstruction of quark-matter equation of state](https://arxiv.org/abs/2612.04193v1)
-  - *利用引力波探测重建夸克星物态方程的研究。*
-- **[0]** [X-ray emission of F-type stars and its analogy with G-type stars](https://arxiv.org/abs/2509.18677v2)
-  - *本文对F型主序星的X射线光谱和日冕属性进行了系统研究，发现其与G型恒星具有相似性。*
-- **[0]** [Native-Opacity Sensitivity of a Fixed Delta Cephei MESA-RSP Pulsation Model](https://arxiv.org/abs/2607.02439v2)
-  - *本文利用MESA-RSP模型研究了不同高温辐射不透明度对Delta Cephei造父变星脉冲模型的影响。*
-- **[0]** [Gravitational filtering, magnetic-field inhomogeneity and Coulomb collisions in a kinetic model of a plasma atmosphere with stochastic heating at its base](https://arxiv.org/abs/2610.24678v2)
-  - *本文建立了一个动力学模型，研究日冕环中随机加热、磁场非均匀性和库仑碰撞对等离子体大气的影响。*
-- **[0]** [The JADES Transient Survey II: Volumetric Supernova Rates out to z~5](https://arxiv.org/abs/2607.12018v2)
-  - *本文利用JWST/NIRCam观测数据研究了红移z高达5的超新星演化速率。*
-- **[0]** [Phase-Twist Instability in a Coprecessing Neutrino Plasma](https://arxiv.org/abs/2610.36101v2)
-  - *本文研究了致密中微子等离子体中协同味运动的相扭曲不稳定性。*
+> *Gaia DR4发布了包含数百万双星轨道解的天体测量双星目录，有望用于搜寻黑洞等暗弱伴星。*
+
+**研究背景**: 天体物理学中解析未解析的双星或多星系统至关重要。盖亚（Gaia）数据发布3虽已推进双星研究，但海量源的运动偏离单星模型，需系统性证认非单星候选体并确定其参数，以约束双星形成与演化。
+
+**数据方法**: 本研究基于盖亚第四次数据发布（Gaia DR4）的高质量天体测量数据及历元天体测量数据，针对光度恒定或变星源构建理论模型，通过严密的处理流程与异常值过滤，追求样本完整性以实现无偏统计分析。
+
+**核心结论**: 相比Gaia DR3，该处理流程大幅扩展了天体测量双星数量，提供超360万个轨道解、50万个候选解及330万个加速/急动度解，并有望探测数千个亚恒星及数十个黑洞/中子星候选体。
+
+---
+
+### [6] | [Disentangling the Galactic Center X-ray Emission with XRISM](https://arxiv.org/abs/2612.05006v1)
+**Authors**: Anje Yoshimoto, Masayoshi Nobukawa, Katsuji Koyama et al. | **Targets**: Sagittarius A*, Sgr A*
+
+> *利用XRISM高分辨率X射线光谱对银心X射线发射进行了量化分解，区分了激变变星、活动双星及弥散等离子体成分。*
+
+**研究背景**: 银心X射线发射（GCXE）的成分解析长期存在争议。本研究旨在利用高分辨率X射线光谱，区分点源（如恒星）与弥散热等离子体对GCXE的贡献，并揭示其物理起源。
+
+**数据方法**: 本文首次利用XRISM卫星的Resolve和Xtend仪器，对距离人马座A*（Sgr A*）以西9.6角分且无明亮X射线双星污染的区域进行了观测，并结合精细的光谱与多普勒频移/致宽（精度达50 km s⁻¹）拟合模型进行定量分解。
+
+**核心结论**: 结果表明，2-10 keV的GCXE表面亮度主要由磁性/非磁性激变变星及活动双星等X射线活跃恒星（XASs）主导（占约90%），同时必须引入贡献约10%、表现为复合等离子体的弥散成分。该弥散成分暗示其源于多次超新星爆发或Sgr A*历史活动的能量注入，证明了高分辨率X射线光谱解析银心复杂环境的强大能力。
+
+---
+
+### [6] | [Shock Breakout from Compact Circumstellar Material in EP260321a/SN 2026gzf: A Unified Modeling of the X-ray and Early Optical Emission](https://arxiv.org/abs/2612.05918v1)
+**Authors**: Guang-Lei Wu, Ji-an Jiang, Yun-Wei Yu et al. | **Targets**: EP260321a, SN 2026gzf
+
+> *本文利用激波突破模型联合拟合了暂现源EP260321a/SN 2026gzf的X射线与早期光学辐射。*
+
+**研究背景**: 瞬变源 EP260321a 表现出持续约千秒的热X射线辐射并伴随超新星 SN 2026gzf，暗示其源自超新星激波突破（SBO）。然而，X射线与超新星上升之间首日出现的显著蓝端光学过剩尚缺乏合理解释。
+
+**数据方法**: 本工作构建了一个精致的半解析模型，追踪致密星周介质壳层中正向激波与喷出物中反向激波的动力学演化，并结合受激物质的冷却及光子热化过程，对X射线光变曲线、色温及早期光学数据进行了联合拟合。
+
+**核心结论**: 模型成功重现了双阶段辐射。拟合给出星周介质质量约为 $4\times10^{-5}\,M_\odot$，突破半径约为 $100\,R_\odot$。该结果证实 EP260321a 是真实的 SBO 事件，并表明核心坍缩前数日存在增强的质量流失。
+
+---
+
+### [6] | [Polarimetric VLBI constraints on the magnetic field in the inner jet of the Seyfert galaxy 3C 120](https://arxiv.org/abs/2612.06140v1)
+**Authors**: Sergio A. Dzib, Jack D. Livingston, Aleksei S. Nikonov et al. | **Targets**: 3C 120
+
+> *利用多频偏振VLBI观测研究活动星系核3C 120内核喷流的磁场结构与吸积喷流物理。*
+
+**研究背景**: 塞弗特星系3C 120的中心喷流磁场结构与动力学演化机制尚不明确，本研究旨在通过多频偏振观测揭示其内部喷流的磁场强度及空间分布特征。
+
+**数据方法**: 研究团队联合利用VLBA和埃菲尔斯贝格望远镜在12至43 GHz的多频观测数据，以及GMVA在86 GHz的高分辨率数据，通过光学薄特征对齐图像，并进行了空间分辨的同步辐射自吸收（SSA）及法拉第旋转分析。
+
+**核心结论**: 测得核心位移符合同温 equipartition 的圆锥形喷流模型，推导得出距顶点1秒差距处的磁场强度约为0.17-0.25高斯。磁场强度随距离呈幂律衰减，在极内部区域出现陡峭的斜率变化，揭示了喷流内区复杂的磁流体动力学环境。
+
+---
+
+### [6] | [Realistic Lightcurves and Observability of Quasars and Supermassive Black Hole Binaries in LSST](https://arxiv.org/abs/2612.04495v1)
+**Authors**: Edyn Davies, Maria Charisi, Daniel D'Orazio et al.
+
+> *本文利用模拟研究了LSST中超大质量黑洞双星和类星体的真实光变曲线与可观测性，评估了周期性信号的探测潜力。*
+
+**研究背景**: 寻找超大质量黑洞双星是当前引力波与天体物理领域的前沿热点。本研究旨在评估即将到来的时空遗迹巡天对探测这类具周期性光变类星体的观测能力与局限性。
+
+**数据方法**: 研究团队构建了大规模模拟超大质量黑洞双星光变曲线库，综合了吸积率调制、相对论多普勒增强及自引力透镜效应，并叠加了受阻随机游走与谐振子描述的类星体本底噪声及LSST观测误差。
+
+**核心结论**: 高质量系统（总质量超10亿太阳质量）在红移5至7仍可观测，而低质量双星局限于低红移。r波段和i波段最利于周期搜索。双星光变方差比单黑洞类星体高出35%至45%，但信号较弱，对周期搜寻算法提出了巨大挑战。
+
+---
+
+## 其他相关 (47篇)
+
+- **[4]** [A magnetic white dwarf merger product orbiting the nearest known black hole](https://arxiv.org/abs/2612.05617v1)
+  - *发现了距离地球最近的黑洞Gaia BH27，其伴星为一个由白矮星并合产物构成的磁白矮星。*
+- **[4]** [Are Long Gamma-Ray Burst Jets Launched by MADs?](https://arxiv.org/abs/2612.06119v1)
+  - *论文用半解析模型研究长伽马暴中MAD驱动喷流，并联系黑洞质量、自旋与吸积演化。*
+- **[3]** [Could all long-period radio transients be white dwarf binaries?](https://arxiv.org/abs/2612.04510v1)
+  - *探讨所有长周期射电瞬变源（LPTs）是否均可解释为白矮星双星系统的可行性。*
+- **[3]** [Revisiting the Orbit and Companion Mass of LB-1 with Gaia DR4 Epoch Astrometry](https://arxiv.org/abs/2612.04724v1)
+  - *利用Gaia DR4历元天体测量学数据重新分析了LB-1的轨道与伴星质量。*
+- **[3]** [Microlensing black holes from Gaia Data Release 4](https://arxiv.org/abs/2612.06217v1)
+  - *利用盖亚DR4数据对微引力透暗天体候选体进行联合拟合与分析，发现并测定了一个孤立恒星级黑洞的质量。*
+- **[3]** [Numerical simulations of black hole-neutron star mergers with equal and near-equal mass ratios](https://arxiv.org/abs/2601.19405v2)
+  - *本文通过数值相对论模拟研究了等质量及近等质量比的黑洞-中子星并合，分析了引力波形、遗迹盘动力学及千新星辐射。*
+- **[3]** [Reevaluating thermal instability in a uniform plasma: an extended analysis of instability domains](https://arxiv.org/abs/2602.10902v3)
+  - *本文对均匀等离子体中的热不稳定性进行了扩展的线性分析，重新评估了不同环境下的热与声模不稳定区域。*
+- **[3]** [Resonances as Signatures of Scalar Clouds in Eccentric Extreme-Mass-Ratio Inspirals](https://arxiv.org/abs/2605.03756v3)
+  - *该论文研究了偏心极端质量比旋进中黑洞超辐射标量云引起的共振效应对引力波形的影响。*
+- **[2]** [Gaia Data Release 4: Processing of emission-line stars by the RVS and Apsis pipelines](https://arxiv.org/abs/2612.06096v1)
+  - *本文介绍了盖亚卫星第四次数据发布(Gaia DR4)中发射线恒星的光谱与时变处理管道及统计结果。*
+- **[1]** [Among the few: Shock cooling and indications of central-engine power in the Type Ib supernova 2025few](https://arxiv.org/abs/2612.04509v1)
+  - *本文对Ib型超新星SN 2025few进行了多波段观测与分析，探讨了其激波冷却及中心磁星能源机制。*
+- **[1]** [Quasi-normal modes, gravitational-wave response, and tidal deformability of neutron stars with a piecewise van der Waals-polytropic equation of state](https://arxiv.org/abs/2612.04617v1)
+  - *本文研究了采用分段van der Waals-多方状态方程的中子星准简正模、引力波响应及潮汐形变能力。*
+- **[1]** [The Evolution of Magnetic Fields in Low-Mass Young Stars: from $<1$ Myr to $\sim$130 Myr](https://arxiv.org/abs/2612.04669v1)
+  - *本文利用高分辨率光谱观测研究了低质量年轻恒星表面磁场随年龄的演化规律。*
+- **[1]** [QCD Magnetars as the Engines of Fast Radio Bursts: A Confrontation with CHIME and FAST Data](https://arxiv.org/abs/2612.04749v1)
+  - *该论文提出了将QCD磁星作为快速射电暴（FRB）引擎的模型，并与CHIME和FAST数据进行了对比。*
+- **[1]** [Relativistic electron acceleration at the bow shock of Jupiter and beyond](https://arxiv.org/abs/2612.04898v1)
+  - *利用朱诺号数据研究木星弓形激波处的相对论电子加速，并提出普遍的希拉斯极限标度律。*
+- **[1]** [Gaia Data Release 4: Synthetic photometry from Gaia BP/RP spectra and the Gaia-DR4 Synthetic Photometry Catalogue](https://arxiv.org/abs/2612.05304v1)
+  - *本文介绍了盖亚数据发布4（Gaia DR4）中的合成光度测定技术及相关星表，对大天区测光定标具有重要价值。*
+- **[1]** [On the Position of Radio Pulsars with High-Energy Emission in the $\dot{P}$--$P$ Diagram and Their Evolution](https://arxiv.org/abs/2612.05387v1)
+  - *本文分析了具有高能辐射的射电脉冲星在P-P点图中的位置及其演化规律。*
+- **[1]** [Gaia DR4: Astrometric processing of resolved pairs](https://arxiv.org/abs/2612.05719v1)
+  - *Gaia DR4发布了解析恒星对的天体测量处理方法与星表，包含数千万物理双星及候选三合星。*
+- **[1]** [From the flash to the wind. Following up the environmental response to the S255IR NIRS 3 accretion burst](https://arxiv.org/abs/2612.06144v1)
+  - *本文研究了年轻恒星天体S255IR NIRS 3的吸积爆发及多波段近红外光谱演化。*
+- **[1]** [Gravitational ringdown of slowly rotating black holes in matter halos: Fluid response, redshift and parity splitting](https://arxiv.org/abs/2612.04500v1)
+  - *研究了物质晕中缓慢旋转黑洞的引力铃宕模式，探讨了流体响应、红移及宇称劈裂。*
+- **[1]** [Ultralight Vector Boson Constraints from Supermassive Black Hole Binary OJ 287](https://arxiv.org/abs/2612.04512v1)
+  - *利用超大质量黑洞双星OJ 287的轨道衰减对超轻矢量玻色子云进行了动力学摩擦约束。*
+- **[1]** [The distribution of mass-density-gradients in compressible magnetohydrodynamic turbulence: implications for refraction in laboratory and astrophysical plasmas](https://arxiv.org/abs/2612.04732v1)
+  - *该论文研究了可压缩磁流体动力学湍流中的质量密度梯度分布，主要应用于实验室和天体等离子体中的折射效应。*
+- **[1]** [Toward an Efficient Separation of Individual Signals and Stochastic Backgrounds in Future Pulsar Timing Arrays](https://arxiv.org/abs/2612.05433v1)
+  - *该论文研究了未来脉冲星测年阵列中超大质量黑洞双星引力波背景与连续引力波的高效分离方法。*
+- **[1]** [Elastic energy and torsional oscillations in strongly magnetized neutron star crusts with superheavy nuclei](https://arxiv.org/abs/2612.05690v1)
+  - *该论文计算了具强磁场中子星超重核壳层的弹性能量及扭转振荡频率。*
+- **[1]** [White Dwarf Natal Kicks as Velocity-Space Random Walks. II. Binary Stellar Evolution and Observational Kick Constraints](https://arxiv.org/abs/2609.20941v2)
+  - *利用双星族合成与Gaia数据约束白矮星诞生踢速度及TP-AGB非对称质量损失。*
+- **[1]** [Taking the long view: Rossby-number transition and Rieger-type stellar cycles for 15,000 Kepler stars](https://arxiv.org/abs/2611.39352v2)
+  - *利用Kepler光变数据构建了包含15,000多颗恒星的Rieger型周期的最大星表，研究了恒星磁活动周期与罗斯比数的关系。*
+- **[1]** [Relativistic effects in extreme-mass-ratio inspirals within scalar clouds: Eccentric and inclined orbits](https://arxiv.org/abs/2606.21439v2)
+  - *本文研究了标量云环境中极端质量比吸入（EMRIs）的相对论效应，重点关注偏心和倾斜轨道。*
+- **[0]** [A Real-time Simulation of Active Region Heating and Emission with Implications for the Coronal Heating Event Distribution](https://arxiv.org/abs/2612.04699v1)
+  - *本文利用三维模拟研究了太阳日冕活动区的加热机制与纳米耀斑分布。*
+- **[0]** [Statistical Analysis of Solar Wind Density Enhancements in Parker Solar Probe/WISPR-I Observations using Machine Learning](https://arxiv.org/abs/2612.04703v1)
+  - *利用机器学习对帕克太阳探测器WISPR观测的太阳风密度增强进行统计分析。*
+- **[0]** [Nuclear pasta in neutron stars: 3D quantum simulations at large scale](https://arxiv.org/abs/2612.04765v1)
+  - *本文利用大规模三维量子力学模拟研究中子星壳层下的核面条物态。*
+- **[0]** [Cross-Instrument Stereoscopic Disambiguation of Vector Magnetograms with Noise-Validated Reliability Criteria](https://arxiv.org/abs/2612.05352v1)
+  - *该论文提出了一种改进的太阳光球层矢量磁图立体解模糊方法与噪声验证可靠性准则。*
+- **[0]** [Development of a Catalog and Statistical Analysis of the Parameters of Decaying Kink Oscillations in Near-Limb Solar Coronal Loops for 2020-2024 Using ResNet-18](https://arxiv.org/abs/2612.05383v1)
+  - *本文利用ResNet-18神经网络对太阳日冕环衰减扭曲振荡进行自动化识别与统计分析。*
+- **[0]** [Modelling the multitransition periodic flaring in G323.46-0.08 using the Maxwell-Bloch framework](https://arxiv.org/abs/2612.05913v1)
+  - *本文利用Maxwell-Bloch框架对大质量年轻恒星G323.46-0.08中甲醇和羟基脉泽的周期性耀发进行了建模分析。*
+- **[0]** [Cepheid Metallicity in the Leavitt Law (C--MetaLL) survey - XI. Metallicity dependence of period-Wesenheit relations based on Gaia DR4 parallaxes](https://arxiv.org/abs/2612.06011v1)
+  - *本文利用Gaia DR4视差数据研究了造父变星周光关系与金属丰度的依赖性及其对哈勃常数的影响。*
+- **[0]** [The Challenges in Investigating Coronal Mass Ejections and Stream Interaction Regions from Multiple Sub-L1 Monitors: Example of 2023 November 24-December 21 Period](https://arxiv.org/abs/2612.06018v1)
+  - *本文研究了多台太阳空间探测器对日冕物质抛射和高速太阳风流相互作用区的多点观测与空间天气预报挑战。*
+- **[0]** [GRB 110213A: Connecting Prompt Pulses and Chromatic Afterglow Evolution through the Two-Jet Model](https://arxiv.org/abs/2612.06027v1)
+  - *本文利用双喷流模型研究了伽马射线暴GRB 110213A的瞬时辐射与多波段余辉演化。*
+- **[0]** [Real-time Identification of Space Weather Important Events](https://arxiv.org/abs/2612.06211v1)
+  - *该论文研究太阳物理学中的空间天气预测及太阳爆发事件，与本课题组研究方向无关。*
+- **[0]** [Refractory solid condensation detected in an embedded protoplanetary disk](https://arxiv.org/abs/2612.04543v1)
+  - *使用JWST和ALMA探测到年轻原恒星HOPS-315内盘中难熔固体凝结现象，揭示了行星系统形成的初始阶段。*
+- **[0]** [On the smoothness of three-dimensional spherically polarized Alfv\'en waves](https://arxiv.org/abs/2612.04881v1)
+  - *该论文研究了太阳风与日冕中三维球对称极化阿尔芬波的光滑性及磁场结构。*
+- **[0]** [Gaia Data Release 4 : Exploring the brown-dwarf desert and the architectures of multiple systems from stellar companions down to giant planets](https://arxiv.org/abs/2612.06171v1)
+  - *该论文基于盖亚DR4数据探讨了褐矮星沙漠及多星系统架构，与课题组研究的吸积物理、暂现源及黑洞X射线双星等领域无关。*
+- **[0]** [Fast Population Leakage in Astronomical Masers: Maser Amplification and Transient Superradiance](https://arxiv.org/abs/2608.00332v2)
+  - *论文探讨了天体脉泽中快粒子数泄漏对脉泽放大和瞬态超辐射的影响。*
+- **[0]** [Solar-Cycle Modulation of Turbulence in the Young Solar Wind and the Influence of Source Regions](https://arxiv.org/abs/2608.11438v2)
+  - *本文利用帕克太阳探测器数据研究了年轻太阳风中湍流性质的太阳周期调制及其与源区的关系。*
+- **[0]** [Insights on the mass composition of ultrahigh-energy cosmic rays from small-scale anisotropy with large-scale structure simulations](https://arxiv.org/abs/2611.05783v2)
+  - *本文利用大尺度结构模拟研究超高能宇宙线的小尺度各向异性及其质量成分约束。*
+- **[0]** [Substantial hot Jupiter formation through galactic perturbations of old wide binary stars](https://arxiv.org/abs/2512.13773v2)
+  - *该论文研究了银河系潮汐扰动宽双星系统形成热木星的动力学机制，与课题组的吸积与暂现源研究兴趣无关。*
+- **[0]** [Compact stars with the same mass, tidal deformability and $f$-mode frequency](https://arxiv.org/abs/2601.21911v3)
+  - *该论文研究了具有相同质量、潮汐形变能力和f模频率的致密星简并性问题，属于中子星与夸克星理论研究。*
+- **[0]** [Describing the swdatatoolkit: A Space Weather Data Analysis Library](https://arxiv.org/abs/2604.22741v2)
+  - *本文介绍了swdatatoolkit，一个用于太阳与空间天气数据处理的Python科学软件库。*
+- **[0]** [Carbon Abundances in Metal-Poor Stars Reveal Distinct Galaxy and Star Formation Pathways in the Early Universe](https://arxiv.org/abs/2606.12617v2)
+  - *本文通过对贫金属星碳丰度的研究揭示了早期宇宙中星系和恒星的形成路径，与课题组黑洞、吸积和暂现源研究无关。*
+- **[0]** [How constant is solar radiation over the millennia](https://arxiv.org/abs/2612.02812v2)
+  - *本文研究了太阳轨道运动对总太阳辐照度及全新世地球环境的影响。*
 
 [查看历史目录](./posts/index.md)
