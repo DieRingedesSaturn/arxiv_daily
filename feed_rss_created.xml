@@ -13,8 +13,8 @@
     <language>zh</language>
 
     
-    <pubDate>Fri, 04 Dec 2026 15:09:38 -0000</pubDate>
-    <lastBuildDate>Fri, 04 Dec 2026 15:09:38 -0000</lastBuildDate>
+    <pubDate>Sat, 05 Dec 2026 15:40:28 -0000</pubDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:40:28 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -540,6 +540,26 @@
       
       <description>&lt;h1 id=&#34;atel-weekly-2026-w49&#34;&gt;ATel Weekly: 2026-W49&lt;/h1&gt;
 &lt;p&gt;&lt;em&gt;Tags: #ATel&lt;/em&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;6-atel-18180-mace-detection-of-vhe-gamma-ray-flare-from-1es-2344514&#34;&gt;[6] | ATel 18180: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18180&#34;&gt;MACE detection of VHE gamma-ray flare from 1ES 2344+514&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 5 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;1ES 2344+514&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: MACE望远镜于2026年12月1日观测到了活动星系核（blazar）1ES 2344+514的一次甚高能伽马射线耀发，并在约52分钟内探测到约5.2倍标准差的过剩信号，通量约为0.75蟹状星云单位。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标为高频峰值BL Lac天体，处于多波段联合观测期，但属于VHE伽马射线耀发，超出我方1米光学望远镜的直接观测波段。虽然具备多波段联合观测价值，但无需我方小望远镜跟进，也暂无直接申请大型空间X射线/伽马射线设备的紧急必要性。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;3-atel-18179-1es-2344514-upper-limits-from-a-neutrino-search-with-icecube&#34;&gt;[3] | ATel 18179: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18179&#34;&gt;1ES 2344+514: Upper limits from a neutrino search with IceCube&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 5 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;1ES 2344+514&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: IceCube合作组针对BL Lac天体1ES 2344+514在TeV伽马射线耀发期间开展了缪子中微子搜寻，未探测到显著的中微子信号并给出了流通量上限。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该源为活动星系核，不属于我们的核心黑洞X射线双星研究方向，且其TeV耀发主要依赖高能伽马射线和中微子设备监测，缺乏对我们1米光学望远镜或常用X射线/多波段设备的直接后随观测需求。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;6-atel-18178-astri-detection-of-very-high-energy-gamma-ray-emission-from-1es-2344514-at-tev-energies&#34;&gt;[6] | ATel 18178: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18178&#34;&gt;ASTRI detection of very high-energy gamma-ray emission from 1ES 2344+514 at TeV energies&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 4 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;1ES 2344+514&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: ASTRI Mini-Array阵列利用甚高能伽马射线探测设备，于2026年12月3日对BL Lac型活动星系核1ES 2344+514进行了观测，在TeV能段探测到约4倍标准差的伽马射线过量，通量呈现出较LHAASO前期报道有所减弱的趋势。&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标为高能活跃期的活动星系核，鼓励多波段联合观测。鉴于其属于AGN且处于高能伽马波段，光学后随对理解其非热辐射机制有一定价值，但由于本课题组无大型空间高能或甚高能地面伽马设备，主要依赖地面1米光学望远镜进行光学监测可能超出其最佳科学产出比，暂无紧急申请其他大型设备观测的必要。&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;2-atel-18177-fermi-lat-gamma-ray-observations-of-icecube-261123a&#34;&gt;[2] | ATel 18177: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18177&#34;&gt;Fermi-LAT Gamma-ray Observations of IceCube-261123A&lt;/a&gt;&lt;/h3&gt;
 &lt;ul&gt;
