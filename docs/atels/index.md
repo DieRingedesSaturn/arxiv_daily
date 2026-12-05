@@ -148,7 +148,7 @@
 - [AX_Per](./sources/AX_Per.md) | *最新动态: ATel 17725 (19 Mar 2026)*
 
 ### AGN
-- [1ES_2344+514](./sources/1ES_2344+514.md) | *最新动态: ATel 18176 (3 Dec 2026)*
+- [1ES_2344+514](./sources/1ES_2344+514.md) | *最新动态: ATel 18180 (5 Dec 2026)*
 - [PMN_J0533-7216](./sources/PMN_J0533-7216.md) | *最新动态: ATel 18170 (29 Nov 2026)*
 - [PKS_2232-488](./sources/PKS_2232-488.md) | *最新动态: ATel 18167 (24 Nov 2026)*
 - [M87](./sources/M87.md) | *最新动态: ATel 18165 (23 Nov 2026)*
