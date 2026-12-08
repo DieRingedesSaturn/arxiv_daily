@@ -9,23 +9,23 @@
 - **ATel 范围**: 17680 之后
 ## 最新天文简报 (ATel)
 
-### [1] | ATel 18183: [AT 2026wjw = PNV J00430615+4122082 = Vend87 is Likely Not a Nova in M31](https://www.astronomerstelegram.org/?read=18183)
-- **日期**: 6 Dec 2026 UT | **源**: `AT 2026wjw`
+### [8] | ATel 18186: [MAXI J1803-451 : Discovery of a new X-ray transient exhibiting a possible long-duration type-I X-ray burst](https://www.astronomerstelegram.org/?read=18186)
+- **日期**: 8 Dec 2026 UT | **源**: `MAXI J1803-451`
 
-**爆发速递**: 研究人员利用昂德热约夫0.65米望远镜对仙女座星系(M31)中心区域进行观测，指出先前发现的暂现源AT 2026wjw在随后的长期监测中并未被探测到，推测其可能是一颗暗弱的前景变星而非M31的经典新星。
-**观测短评**: 该目标表现为可能的前景变星，且多日深度观测未探测到有效信号，不属于本课题组核心研究的吸积暂现源范畴，且1米望远镜跟进价值极低，无需申请任何设备进行观测。
-
----
-
-### [3] | ATel 18182: [XRISM/Xtend Transient Search (XTS) detected an X-ray flare from XRISM J1045-5935](https://www.astronomerstelegram.org/?read=18182)
-- **日期**: 6 Dec 2026 UT | **源**: `XRISM J1045-5935`
-
-**爆发速递**: XRISM/Xtend Transient Search (XTS) 团队利用 XRISM 卫星在 2026 年 12 月 5 日探测到来自新 X 射线源 XRISM J1045-5935 的一次 X 射线耀发，持续时间较短并呈指数衰减。**观测短评**: 该目标距离约为 330 pc，光度较低，且对应候选体可能为恒星或低光度 X 射线源，与本组核心的黑洞 X 射线双星或活动星系核研究关联较弱，缺乏光学后随跟进和申请其他大型设备观测的必要性。
+**爆发速递**: MAXI/GSC发现了一颗新的X射线暂现源MAXI J1803-451，其光谱表现为持续数小时冷却的黑体辐射，疑似为一例长持续时间I型X射线暴。
+**观测短评**: 该目标为中子星X射线双星事件，作者鼓励多波段后随观测。若该源伴随光学对应体且亮度在我们1m望远镜极限内，则具备光学跟进与多波段联合研究价值，建议关注后续的射电及光学暂现源通告。
 
 ---
 
+### [6] | ATel 18185: [Addendum to ATel #18184 on EP J0022.3-1317](https://www.astronomerstelegram.org/?read=18185)
+- **日期**: 8 Dec 2026 UT | **源**: `EP J0022.3-1317`
 
-[查看本周完整 ATel](./atels/2026-W49.md)
+**爆发速递**: 本文补充了Einstein Probe对EP J0022.3-1317的WXT与FXT定位精度及X射线光谱拟合结果，并给出了ATLAS光学对应体的测光星等。观测显示其具较陡的幂律能谱。
+**观测短评**: 目标已获得X射线及约19.8-19.9星等的光学对应体测光数据。考虑到测光星等接近我们1m望远镜的极限（21等），且对象可能偏向AGN或特殊暂现源，具备光学后随观测价值，可评估是否利用现有设备进行跟进监测。
+
+---
+
+[查看本周完整 ATel](./atels/2026-W50.md)
 
 [查看所有 ATel 索引](./atels/index.md)
 

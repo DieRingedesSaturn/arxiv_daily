@@ -1,6 +1,7 @@
 # ATel 索引
 
 ## 按周汇总
+- [2026-W50](2026-W50.md)
 - [2026-W49](2026-W49.md)
 - [2026-W48](2026-W48.md)
 - [2026-W47](2026-W47.md)
@@ -66,6 +67,7 @@
 - [AT2019wey](./sources/AT2019wey.md) | *最新动态: ATel 17686 (17 Feb 2026)*
 
 ### NSXRB
+- [MAXI_J1803-451](./sources/MAXI_J1803-451.md) | *最新动态: ATel 18186 (8 Dec 2026)*
 - [H_1145-619](./sources/H_1145-619.md) | *最新动态: ATel 18181 (6 Dec 2026)*
 - [M82_X-2](./sources/M82_X-2.md) | *最新动态: ATel 18175 (2 Dec 2026)*
 - [LS_V_+44_17](./sources/LS_V_+44_17.md) | *最新动态: ATel 18164 (22 Nov 2026)*
@@ -149,6 +151,7 @@
 - [AX_Per](./sources/AX_Per.md) | *最新动态: ATel 17725 (19 Mar 2026)*
 
 ### AGN
+- [EP_J0022.3-1317](./sources/EP_J0022.3-1317.md) | *最新动态: ATel 18185 (8 Dec 2026)*
 - [1ES_2344+514](./sources/1ES_2344+514.md) | *最新动态: ATel 18180 (5 Dec 2026)*
 - [PMN_J0533-7216](./sources/PMN_J0533-7216.md) | *最新动态: ATel 18170 (29 Nov 2026)*
 - [PKS_2232-488](./sources/PKS_2232-488.md) | *最新动态: ATel 18167 (24 Nov 2026)*
