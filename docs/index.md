@@ -9,21 +9,21 @@
 - **ATel 范围**: 17680 之后
 ## 最新天文简报 (ATel)
 
-### [8] | ATel 18186: [MAXI J1803-451 : Discovery of a new X-ray transient exhibiting a possible long-duration type-I X-ray burst](https://www.astronomerstelegram.org/?read=18186)
-- **日期**: 8 Dec 2026 UT | **源**: `MAXI J1803-451`
+### [3] | ATel 18189: [Fermi/GBM is currently detecting pulsations from the Be/X-ray binary 4u 1145-619](https://www.astronomerstelegram.org/?read=18189)
+- **日期**: 8 Dec 2026 UT | **源**: `4U 1145-619`
 
-**爆发速递**: MAXI/GSC发现了一颗新的X射线暂现源MAXI J1803-451，其光谱表现为持续数小时冷却的黑体辐射，疑似为一例长持续时间I型X射线暴。
-**观测短评**: 该目标为中子星X射线双星事件，作者鼓励多波段后随观测。若该源伴随光学对应体且亮度在我们1m望远镜极限内，则具备光学跟进与多波段联合研究价值，建议关注后续的射电及光学暂现源通告。
+**爆发速递**: Fermi/GBM通过GAPP项目在2026年12月2日探测到了Be/X射线双星4U 1145-619的脉冲辐射和新一轮X射线爆发，此前该爆发由MAXI/GSC首次报告。
+**观测短评**: 该目标为中子星X射线双星，主要在X射线波段活动，不在我们课题组重点关注的黑洞X射线双星或活动星系核范围内，且作为高能X射线源，缺乏光学后随跟进的急迫价值，暂无使用本组1m望远镜观测的必要。
+
+---
+
+### [1] | ATel 18188: [Spectroscopic Classification of Astrophysical Transients with KCWI on the Keck II Telescope](https://www.astronomerstelegram.org/?read=18188)
+- **日期**: 8 Dec 2026 UT | **源**: `Multiple`
+
+**爆发速递**: 本ATel简报报道了使用Keck II望远镜上的KCWI对多个暂现源（包括ZTF26abshbdu、GOTO26mwu等超新星候选体）进行的光谱分类与红移测量。**观测短评**: 报道的目标主要为不同类型的超新星（SN Ia, SN Ib, SN II），红移较高且多处于爆发后较晚位相，不属于本组重点关注的吸积与喷流物理范畴，且部分目标超出1米望远镜跟进能力，暂无申请跟进观测的必要。
 
 ---
 
-### [6] | ATel 18185: [Addendum to ATel #18184 on EP J0022.3-1317](https://www.astronomerstelegram.org/?read=18185)
-- **日期**: 8 Dec 2026 UT | **源**: `EP J0022.3-1317`
-
-**爆发速递**: 本文补充了Einstein Probe对EP J0022.3-1317的WXT与FXT定位精度及X射线光谱拟合结果，并给出了ATLAS光学对应体的测光星等。观测显示其具较陡的幂律能谱。
-**观测短评**: 目标已获得X射线及约19.8-19.9星等的光学对应体测光数据。考虑到测光星等接近我们1m望远镜的极限（21等），且对象可能偏向AGN或特殊暂现源，具备光学后随观测价值，可评估是否利用现有设备进行跟进监测。
-
----
 
 [查看本周完整 ATel](./atels/2026-W50.md)
 
