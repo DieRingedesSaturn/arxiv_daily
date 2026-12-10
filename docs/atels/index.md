@@ -102,7 +102,8 @@
 - [4U_0513-40](./sources/4U_0513-40.md) | *最新动态: ATel 17682 (16 Feb 2026)*
 
 ### CV
-- [TCP_J00191270+2207325](./sources/TCP_J00191270+2207325.md) | *最新动态: ATel 18174 (1 Dec 2026)*
+- [TCP_J00191270+2207325](./sources/TCP_J00191270+2207325.md) | *最新动态: ATel 18190 (10 Dec 2026)*
+- [M31N_2008-12a](./sources/M31N_2008-12a.md) | *最新动态: ATel 18191 (10 Dec 2026)*
 - [AT_2026aikp](./sources/AT_2026aikp.md) | *最新动态: ATel 18171 (29 Nov 2026)*
 - [ER_CVn](./sources/ER_CVn.md) | *最新动态: ATel 18163 (20 Nov 2026)*
 - [Nova_V488_Sge](./sources/Nova_V488_Sge.md) | *最新动态: ATel 18160 (19 Nov 2026)*

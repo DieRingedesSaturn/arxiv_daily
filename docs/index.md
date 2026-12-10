@@ -9,18 +9,18 @@
 - **ATel 范围**: 17680 之后
 ## 最新天文简报 (ATel)
 
-### [3] | ATel 18189: [Fermi/GBM is currently detecting pulsations from the Be/X-ray binary 4u 1145-619](https://www.astronomerstelegram.org/?read=18189)
-- **日期**: 8 Dec 2026 UT | **源**: `4U 1145-619`
+### [6] | ATel 18191: [Recurrent Nova M31N 2008-12a: discovery of the 2026 eruption at Xingming Observatory](https://www.astronomerstelegram.org/?read=18191)
+- **日期**: 10 Dec 2026 UT | **源**: `M31N 2008-12a`
 
-**爆发速递**: Fermi/GBM通过GAPP项目在2026年12月2日探测到了Be/X射线双星4U 1145-619的脉冲辐射和新一轮X射线爆发，此前该爆发由MAXI/GSC首次报告。
-**观测短评**: 该目标为中子星X射线双星，主要在X射线波段活动，不在我们课题组重点关注的黑洞X射线双星或活动星系核范围内，且作为高能X射线源，缺乏光学后随跟进的急迫价值，暂无使用本组1m望远镜观测的必要。
+**爆发速递**: 星鸣天文台0.6米望远镜于2026年12月10.58 UT发现了M31星系中的复发新星M31N 2008-12a的2026年预测爆发，测得CV星等约为18.83。**观测短评**: 该目标为经典复发新星，具有极高的光学后随观测价值。虽然其亮度（约18.8等）在我们1m望远镜的测光极限范围内，但考虑到其位于仙女座星系（M31）且星等较暗，对于光谱观测挑战较大，需评估是否申请更大口径设备或空间望远镜联合跟进。
 
 ---
 
-### [1] | ATel 18188: [Spectroscopic Classification of Astrophysical Transients with KCWI on the Keck II Telescope](https://www.astronomerstelegram.org/?read=18188)
-- **日期**: 8 Dec 2026 UT | **源**: `Multiple`
+### [6] | ATel 18190: [Optical and Near-infrared TIRSPEC/HCT photometry and early superhumps in TCP J00191270+2207325](https://www.astronomerstelegram.org/?read=18190)
+- **日期**: 10 Dec 2026 UT | **源**: `TCP J00191270+2207325`
 
-**爆发速递**: 本ATel简报报道了使用Keck II望远镜上的KCWI对多个暂现源（包括ZTF26abshbdu、GOTO26mwu等超新星候选体）进行的光谱分类与红移测量。**观测短评**: 报道的目标主要为不同类型的超新星（SN Ia, SN Ib, SN II），红移较高且多处于爆发后较晚位相，不属于本组重点关注的吸积与喷流物理范畴，且部分目标超出1米望远镜跟进能力，暂无申请跟进观测的必要。
+**爆发速递**: 研究团队使用Himalayan Chandra Telescope (HCT)对WZ Sge型矮新星TCP J00191270+2207325进行了光学与近红外测光及光谱观测，探测到了早期超驼峰调制信号。
+**观测短评**: 该目标为激变变星，亮度约为12.6等，处于我们1m望远镜的测光极限范围内，具备良好的光学跟进价值，但考虑到属于已发现并持续监测的目标，自主申请其他大型设备或使用本台望远镜的必要性一般。
 
 ---
 
