@@ -9,21 +9,21 @@
 - **ATel 范围**: 17680 之后
 ## 最新天文简报 (ATel)
 
-### [6] | ATel 18191: [Recurrent Nova M31N 2008-12a: discovery of the 2026 eruption at Xingming Observatory](https://www.astronomerstelegram.org/?read=18191)
-- **日期**: 10 Dec 2026 UT | **源**: `M31N 2008-12a`
+### [3] | ATel 18200: [Photometric follow-up of the recurrent nova M31N 2008-12a](https://www.astronomerstelegram.org/?read=18200)
+- **日期**: 12 Dec 2026 UT | **源**: `M31N 2008-12a`
 
-**爆发速递**: 星鸣天文台0.6米望远镜于2026年12月10.58 UT发现了M31星系中的复发新星M31N 2008-12a的2026年预测爆发，测得CV星等约为18.83。**观测短评**: 该目标为经典复发新星，具有极高的光学后随观测价值。虽然其亮度（约18.8等）在我们1m望远镜的测光极限范围内，但考虑到其位于仙女座星系（M31）且星等较暗，对于光谱观测挑战较大，需评估是否申请更大口径设备或空间望远镜联合跟进。
-
----
-
-### [6] | ATel 18190: [Optical and Near-infrared TIRSPEC/HCT photometry and early superhumps in TCP J00191270+2207325](https://www.astronomerstelegram.org/?read=18190)
-- **日期**: 10 Dec 2026 UT | **源**: `TCP J00191270+2207325`
-
-**爆发速递**: 研究团队使用Himalayan Chandra Telescope (HCT)对WZ Sge型矮新星TCP J00191270+2207325进行了光学与近红外测光及光谱观测，探测到了早期超驼峰调制信号。
-**观测短评**: 该目标为激变变星，亮度约为12.6等，处于我们1m望远镜的测光极限范围内，具备良好的光学跟进价值，但考虑到属于已发现并持续监测的目标，自主申请其他大型设备或使用本台望远镜的必要性一般。
+**爆发速递**: 印度IERCOO天文台的0.6米VASISTHA望远镜对复发新星M31N 2008-12a当前的爆发进行了光学测光后随观测，在爆发后约1.03天测得Rc波段星等为18.34。
+**观测短评**: 该目标属于激变变星（新星），位于M31星系。虽然属于我们关注的CV范畴，但其光学亮度（18.34等）接近甚至超出了我们1m望远镜（测光极限21等，光谱极限16等）的舒适跟进区间，且处于仙女座星系，观测价值有限，暂无需使用我们的设备进行跟进。
 
 ---
 
+### [3] | ATel 18199: [Recurrent Nova M31N 2008-12a: ATLAS forced photometry of the 2026 eruption and pre-discovery limits](https://www.astronomerstelegram.org/?read=18199)
+- **日期**: 12 Dec 2026 UT | **源**: `M31N 2008-12a`
+
+**爆发速递**: ATLAS望远镜对M31再发新星M31N 2008-12a在2026年爆发进行了强制光度测量，锁定了爆发时间窗口。
+**观测短评**: 该目标为M31星系内的再发新星，虽然属于激变变星相关范畴，但距离遥远且星等偏暗，超出我方1m光学望远镜的有效跟进能力，暂无申请其他设备观测的必要。
+
+---
 
 [查看本周完整 ATel](./atels/2026-W50.md)
 
