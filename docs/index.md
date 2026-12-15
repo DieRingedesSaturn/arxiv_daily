@@ -9,23 +9,23 @@
 - **ATel 范围**: 17680 之后
 ## 最新天文简报 (ATel)
 
-### [3] | ATel 18200: [Photometric follow-up of the recurrent nova M31N 2008-12a](https://www.astronomerstelegram.org/?read=18200)
-- **日期**: 12 Dec 2026 UT | **源**: `M31N 2008-12a`
+### [3] | ATel 18206: [Optical BVR photometry of the 2026 eruption of the recurrent nova M31N 2008-12a](https://www.astronomerstelegram.org/?read=18206)
+- **日期**: 15 Dec 2026 UT | **源**: `M31N 2008-12a`
 
-**爆发速递**: 印度IERCOO天文台的0.6米VASISTHA望远镜对复发新星M31N 2008-12a当前的爆发进行了光学测光后随观测，在爆发后约1.03天测得Rc波段星等为18.34。
-**观测短评**: 该目标属于激变变星（新星），位于M31星系。虽然属于我们关注的CV范畴，但其光学亮度（18.34等）接近甚至超出了我们1m望远镜（测光极限21等，光谱极限16等）的舒适跟进区间，且处于仙女座星系，观测价值有限，暂无需使用我们的设备进行跟进。
-
----
-
-### [3] | ATel 18199: [Recurrent Nova M31N 2008-12a: ATLAS forced photometry of the 2026 eruption and pre-discovery limits](https://www.astronomerstelegram.org/?read=18199)
-- **日期**: 12 Dec 2026 UT | **源**: `M31N 2008-12a`
-
-**爆发速递**: ATLAS望远镜对M31再发新星M31N 2008-12a在2026年爆发进行了强制光度测量，锁定了爆发时间窗口。
-**观测短评**: 该目标为M31星系内的再发新星，虽然属于激变变星相关范畴，但距离遥远且星等偏暗，超出我方1m光学望远镜的有效跟进能力，暂无申请其他设备观测的必要。
+**爆发速递**: 观测者利用Mount Laguna天文台的1.25米望远镜，对重复新星M31N 2008-12a的2026年爆发进行了光学BVR波段测光，记录了爆发后两天的快速变暗及颜色变化。
+**观测短评**: 该目标为仙女座星系内的再发新星，视星等在18.5至20.8等之间，位于本课题组1米望远镜的极限星等边缘或之外，且由于位于M31，缺乏高时空分辨率跟进价值，暂无使用本设备观测的必要。
 
 ---
 
-[查看本周完整 ATel](./atels/2026-W50.md)
+### [6] | ATel 18205: [VERITAS Discovery of VHE Emission from the BL Lac Object RGB J0110+418](https://www.astronomerstelegram.org/?read=18205)
+- **日期**: 14 Dec 2026 UT | **源**: `RGB J0110+418`
+
+**爆发速递**: VERITAS合作组利用甚高能伽马射线望远镜阵列，首次探测到了高频峰值BL Lac天体RGB J0110+418的极高能伽马射线辐射。数据分析显示其显著性达到了6.3倍标准差。
+**观测短评**: 该目标属于活动星系核（AGN）范畴，多波段观测受到鼓励。虽然文章提及没有强烈的VHE通量变率，但鉴于其高能活动和多波段联合观测需求，可关注是否有光学跟进价值，不过由于该源主要在伽马波段活跃且暂无明显光学爆发剧变，我方1m光学望远镜跟进优先级一般，暂无需急于申请其他设备观测。
+
+---
+
+[查看本周完整 ATel](./atels/2026-W51.md)
 
 [查看所有 ATel 索引](./atels/index.md)
 
