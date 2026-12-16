@@ -67,7 +67,10 @@ def list_bot_chats(token: str) -> list[dict]:
             headers={"Authorization": f"Bearer {token}"},
             timeout=20,
         )
-        resp.raise_for_status()
+        if resp.status_code >= 400:
+            raise RuntimeError(
+                f"获取群列表失败 HTTP {resp.status_code}: {resp.text}"
+            )
         data = resp.json()
         if data.get("code", -1) != 0:
             raise RuntimeError(f"获取群列表失败: {data}")
