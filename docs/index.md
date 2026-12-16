@@ -9,18 +9,18 @@
 - **ATel 范围**: 17680 之后
 ## 最新天文简报 (ATel)
 
+### [3] | ATel 18208: [No superhumps in the recent long outburst of Gaia20bca: a likely SS Cyg-type dwarf nova](https://www.astronomerstelegram.org/?read=18208)
+- **日期**: 16 Dec 2026 UT | **源**: `Gaia20bca`
+
+**爆发速递**: OASys系统及多台小望远镜监测并跟进了矮新星Gaia20bca的近期爆发，发现其未表现出预期的超峰（superhumps），结合历史数据推测其更可能是SS Cyg型矮新星。
+**观测短评**: 该目标是一颗激变变星（CV），虽然属于我们1米望远镜潜在可跟进的范畴，但作者指出该爆发已处于变暗阶段并主要鼓励光谱观测，对于1米测光及转入黑洞/活动星系核核心研究领域的优先级较低，暂无申请其他大型设备观测的必要。
+
+---
+
 ### [6] | ATel 18207: [ASASSN-18kg: strong evidence for a long-period SU UMa-type dwarf nova from its 2026 superoutburst](https://www.astronomerstelegram.org/?read=18207)
 - **日期**: 15 Dec 2026 UT | **源**: `ASASSN-18kg`
 
 **爆发速递**: BHTOM监测显示矮新星ASASSN-18kg于2026年11月15日开始超级爆发，ATLAS记录增亮至o=15.33；12月7–13日多台望远镜获得时间分辨测光，发现稳定周期0.14722 d（3.53 h）的superhump，平台约27天后于12月13日快速下降。**观测短评**: 该源为长周期SU UMa型CV，V约16–18等、superhump振幅0.1–0.2 mag，适合1m光学望远镜做时序测光；已有LCOGT等后随，无需紧急申请空间/射电设备，可考虑补充分光或长期监测。
-
----
-
-### [3] | ATel 18206: [Optical BVR photometry of the 2026 eruption of the recurrent nova M31N 2008-12a](https://www.astronomerstelegram.org/?read=18206)
-- **日期**: 15 Dec 2026 UT | **源**: `M31N 2008-12a`
-
-**爆发速递**: 观测者利用Mount Laguna天文台的1.25米望远镜，对重复新星M31N 2008-12a的2026年爆发进行了光学BVR波段测光，记录了爆发后两天的快速变暗及颜色变化。
-**观测短评**: 该目标为仙女座星系内的再发新星，视星等在18.5至20.8等之间，位于本课题组1米望远镜的极限星等边缘或之外，且由于位于M31，缺乏高时空分辨率跟进价值，暂无使用本设备观测的必要。
 
 ---
 
