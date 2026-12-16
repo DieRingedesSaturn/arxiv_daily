@@ -4,7 +4,8 @@
 环境变量：
     FEISHU_APP_ID
     FEISHU_APP_SECRET
-    FEISHU_CHAT_ID
+    FEISHU_CHAT_ID（可选；不填时按机器人所在群自动查找）
+    FEISHU_CHAT_NAME（可选；机器人在多个群时用于匹配群名称）
     SITE_URL（可选）
     ATEL_NOTIFY_FILE（可选，默认 .cache/atel_notify.json）
 """
@@ -50,6 +51,58 @@ def send_card(token: str, chat_id: str, card: dict) -> None:
     data = resp.json()
     if data.get("code", -1) != 0:
         raise RuntimeError(f"飞书发送失败: {data}")
+
+
+def list_bot_chats(token: str) -> list[dict]:
+    """获取机器人所在的群聊列表。"""
+    chats = []
+    page_token = None
+    while True:
+        params = {"page_size": 100}
+        if page_token:
+            params["page_token"] = page_token
+        resp = requests.get(
+            "https://open.feishu.cn/open-apis/im/v1/chats",
+            params=params,
+            headers={"Authorization": f"Bearer {token}"},
+            timeout=20,
+        )
+        resp.raise_for_status()
+        data = resp.json()
+        if data.get("code", -1) != 0:
+            raise RuntimeError(f"获取群列表失败: {data}")
+        payload = data.get("data", {})
+        chats.extend(payload.get("items", []))
+        if not payload.get("has_more"):
+            break
+        page_token = payload.get("page_token")
+        if not page_token:
+            break
+    return chats
+
+
+def resolve_chat_id(token: str, chat_name: str = "") -> str:
+    """未显式配置 chat_id 时，从机器人所在群中解析目标群。"""
+    chats = list_bot_chats(token)
+    if not chats:
+        raise RuntimeError("机器人尚未加入任何群，请先将应用机器人拉入目标群。")
+
+    if chat_name:
+        matched = [chat for chat in chats if chat.get("name") == chat_name]
+        if not matched:
+            names = ", ".join(str(chat.get("name", "")) for chat in chats)
+            raise RuntimeError(f"未找到名称为 '{chat_name}' 的群，当前群列表: {names}")
+        if len(matched) > 1:
+            raise RuntimeError(f"存在多个名称为 '{chat_name}' 的群，请改用 FEISHU_CHAT_ID。")
+        return matched[0]["chat_id"]
+
+    if len(chats) == 1:
+        return chats[0]["chat_id"]
+
+    names = ", ".join(str(chat.get("name", "")) for chat in chats)
+    raise RuntimeError(
+        f"机器人加入了多个群，请配置 FEISHU_CHAT_NAME 或 FEISHU_CHAT_ID。当前群列表: {names}"
+    )
 
 
 def build_card(atels: list[dict], site_url: str = DEFAULT_SITE_URL) -> dict:
@@ -109,15 +162,19 @@ def main(argv=None) -> int:
     )
     args = parser.parse_args(argv)
 
-    credentials = {
-        "FEISHU_APP_ID": os.environ.get("FEISHU_APP_ID", "").strip(),
-        "FEISHU_APP_SECRET": os.environ.get("FEISHU_APP_SECRET", "").strip(),
-        "FEISHU_CHAT_ID": os.environ.get("FEISHU_CHAT_ID", "").strip(),
-    }
-    if not any(credentials.values()):
+    app_id = os.environ.get("FEISHU_APP_ID", "").strip()
+    app_secret = os.environ.get("FEISHU_APP_SECRET", "").strip()
+    chat_id = os.environ.get("FEISHU_CHAT_ID", "").strip()
+    chat_name = os.environ.get("FEISHU_CHAT_NAME", "").strip()
+
+    if not app_id and not app_secret and not chat_id and not chat_name:
         print("飞书机器人未配置，跳过推送。")
         return 0
 
+    credentials = {
+        "FEISHU_APP_ID": app_id,
+        "FEISHU_APP_SECRET": app_secret,
+    }
     missing = [name for name, value in credentials.items() if not value]
     if missing:
         raise RuntimeError("飞书机器人配置不完整，缺少: " + ", ".join(missing))
@@ -128,13 +185,11 @@ def main(argv=None) -> int:
         return 0
 
     site_url = os.environ.get("SITE_URL", DEFAULT_SITE_URL)
-    token = get_tenant_access_token(
-        credentials["FEISHU_APP_ID"],
-        credentials["FEISHU_APP_SECRET"],
-    )
+    token = get_tenant_access_token(app_id, app_secret)
+    target_chat_id = chat_id or resolve_chat_id(token, chat_name)
     batches = chunk_atels(sorted(atels, key=lambda x: x.get("score", 0), reverse=True))
     for batch in batches:
-        send_card(token, credentials["FEISHU_CHAT_ID"], build_card(batch, site_url))
+        send_card(token, target_chat_id, build_card(batch, site_url))
 
     print(f"已推送 {len(atels)} 条 ATel 到飞书群。")
     return 0

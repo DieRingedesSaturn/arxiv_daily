@@ -110,6 +110,7 @@ jobs:
           FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
           FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
           FEISHU_CHAT_ID: ${{ secrets.FEISHU_CHAT_ID }}
+          FEISHU_CHAT_NAME: ${{ secrets.FEISHU_CHAT_NAME }}
           ATEL_NOTIFY_FILE: .cache/atel_notify.json
         run: |
           python scripts/feishu_notify.py

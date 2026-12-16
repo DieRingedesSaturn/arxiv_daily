@@ -45,7 +45,7 @@ class FeishuNotifyTests(unittest.TestCase):
         with patch.dict(os.environ, {}, clear=True):
             self.assertEqual(feishu_notify.main([]), 0)
 
-    def test_main_sends_chunked_cards(self):
+    def test_main_sends_chunked_cards_with_auto_chat_id(self):
         with TemporaryDirectory() as tmp:
             notify_file = Path(tmp) / "notify.json"
             notify_file.write_text(
@@ -55,17 +55,37 @@ class FeishuNotifyTests(unittest.TestCase):
             env = {
                 "FEISHU_APP_ID": "app-id",
                 "FEISHU_APP_SECRET": "app-secret",
-                "FEISHU_CHAT_ID": "chat-id",
             }
             with (
                 patch.dict(os.environ, env, clear=True),
                 patch.object(feishu_notify, "get_tenant_access_token", return_value="token") as token,
+                patch.object(feishu_notify, "resolve_chat_id", return_value="auto-chat-id") as resolve,
                 patch.object(feishu_notify, "send_card") as send_card,
             ):
                 self.assertEqual(feishu_notify.main(["--file", str(notify_file)]), 0)
 
             token.assert_called_once_with("app-id", "app-secret")
+            resolve.assert_called_once_with("token", "")
             self.assertEqual(send_card.call_count, 2)
+            self.assertEqual(send_card.call_args_list[0].args[1], "auto-chat-id")
+
+    def test_resolve_chat_id_uses_only_chat(self):
+        with patch.object(
+            feishu_notify,
+            "list_bot_chats",
+            return_value=[{"chat_id": "oc_1", "name": "group"}],
+        ):
+            self.assertEqual(feishu_notify.resolve_chat_id("token"), "oc_1")
+
+    def test_resolve_chat_id_matches_chat_name(self):
+        chats = [
+            {"chat_id": "oc_1", "name": "group-a"},
+            {"chat_id": "oc_2", "name": "group-b"},
+        ]
+        with patch.object(feishu_notify, "list_bot_chats", return_value=chats):
+            self.assertEqual(feishu_notify.resolve_chat_id("token", "group-b"), "oc_2")
+            with self.assertRaisesRegex(RuntimeError, "多个群"):
+                feishu_notify.resolve_chat_id("token")
 
     def test_main_rejects_incomplete_configuration(self):
         with TemporaryDirectory() as tmp:
