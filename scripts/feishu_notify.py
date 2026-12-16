@@ -12,6 +12,8 @@
 import argparse
 import json
 import os
+import re
+from pathlib import Path
 
 import requests
 
@@ -164,6 +166,35 @@ def _test_atels() -> list[dict]:
     ]
 
 
+def _latest_processed_atel(atels_dir: str = "./docs/atels") -> list[dict]:
+    """从已生成的周报中取最近一条已处理 ATel。"""
+    weekly_files = sorted(Path(atels_dir).glob("*-W*.md"), reverse=True)
+    pattern = re.compile(
+        r"### \[(\d+)\] \| ATel (\d+): \[(.*?)\]\((.*?)\)\s*\n"
+        r"- \*\*日期\*\*: (.*?) \| \*\*源\*\*: `([^`]*)`\s*\n\n"
+        r"(.*?)\n\n---",
+        re.S,
+    )
+    for path in weekly_files:
+        text = path.read_text(encoding="utf-8")
+        match = pattern.search(text)
+        if match:
+            score, atel_id, title, link, date, source, summary = match.groups()
+            return [
+                {
+                    "id": int(atel_id),
+                    "title": title.strip(),
+                    "link": link.strip(),
+                    "date": date.strip(),
+                    "score": int(score),
+                    "object_name": source.strip(),
+                    "classification": "Other",
+                    "summary_md": summary.strip(),
+                }
+            ]
+    raise RuntimeError(f"在 {atels_dir} 中没有找到已处理的 ATel。")
+
+
 def _load_atels(path: str) -> list[dict]:
     if not os.path.exists(path):
         return []
@@ -186,6 +217,11 @@ def main(argv=None) -> int:
         action="store_true",
         help="发送测试卡片，不读取 ATel 数据",
     )
+    parser.add_argument(
+        "--latest",
+        action="store_true",
+        help="发送已处理的最新一条 ATel",
+    )
     args = parser.parse_args(argv)
 
     app_id = os.environ.get("FEISHU_APP_ID", "").strip()
@@ -205,7 +241,12 @@ def main(argv=None) -> int:
     if missing:
         raise RuntimeError("飞书机器人配置不完整，缺少: " + ", ".join(missing))
 
-    atels = _test_atels() if args.test else _load_atels(args.file)
+    if args.test:
+        atels = _test_atels()
+    elif args.latest:
+        atels = _latest_processed_atel()
+    else:
+        atels = _load_atels(args.file)
     if not atels:
         print("没有新增 ATel，跳过推送。")
         return 0
