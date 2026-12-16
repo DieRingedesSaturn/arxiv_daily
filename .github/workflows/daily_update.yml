@@ -54,6 +54,7 @@ jobs:
           GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL }}
+          ATEL_NOTIFY_FILE: .cache/atel_notify.json
         run: |
           python scripts/main.py --task atel
 
@@ -102,6 +103,16 @@ jobs:
            steps.arxiv.outcome == 'success')
         run: |
           mkdocs gh-deploy --force
+
+      - name: Notify Feishu ATel Summary
+        if: steps.atel.outcome == 'success'
+        env:
+          FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
+          FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
+          FEISHU_CHAT_ID: ${{ secrets.FEISHU_CHAT_ID }}
+          ATEL_NOTIFY_FILE: .cache/atel_notify.json
+        run: |
+          python scripts/feishu_notify.py
 
       - name: Report Task Failure
         if: >-

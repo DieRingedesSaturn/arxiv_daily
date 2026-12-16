@@ -28,9 +28,35 @@ from site_generator import (
 )
 
 
+def _save_atel_notify_payload(new_atels):
+    """保存本次新增 ATel 供飞书推送步骤读取。"""
+    notify_file = os.environ.get("ATEL_NOTIFY_FILE", ".cache/atel_notify.json")
+    notify_dir = os.path.dirname(notify_file)
+    if notify_dir:
+        os.makedirs(notify_dir, exist_ok=True)
+
+    payload = [
+        {
+            "id": item["obj"]["id"],
+            "title": item["obj"]["title"],
+            "link": item["obj"]["link"],
+            "date": item["obj"]["date"],
+            "score": item["analysis"]["score"],
+            "object_name": item["analysis"].get("object_name", "Unknown"),
+            "classification": item["analysis"].get("classification", "Other"),
+            "summary_md": item["analysis"]["summary_md"],
+        }
+        for item in new_atels
+    ]
+
+    with open(notify_file, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=2)
+
+
 def run_atel_task():
     """执行 ATel 同步、分析与存储任务。"""
     os.makedirs(ATELS_DIR, exist_ok=True)
+    _save_atel_notify_payload([])
 
     if os.path.exists(STATE_FILE):
         with open(STATE_FILE, 'r', encoding='utf-8') as f:
@@ -81,6 +107,7 @@ def run_atel_task():
     if new_atels:
         update_weekly_atel(new_atels)
         update_source_atel(new_atels)
+        _save_atel_notify_payload(new_atels)
 
     if ids_to_process:
         state['last_id'] = max(last_id, max(ids_to_process))

@@ -2,3 +2,4 @@ __pycache__/
 *.pyc
 hotfix_summary.py
 .antigravitycli/
+.cache/
