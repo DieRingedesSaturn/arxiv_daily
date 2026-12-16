@@ -143,6 +143,24 @@ def chunk_atels(atels: list[dict], size: int = MAX_ITEMS_PER_CARD) -> list[list[
     return [atels[i:i + size] for i in range(0, len(atels), size)]
 
 
+def _test_atels() -> list[dict]:
+    return [
+        {
+            "id": "TEST",
+            "title": "飞书机器人推送测试",
+            "link": "https://www.astronomerstelegram.org/",
+            "date": "",
+            "score": 10,
+            "object_name": "TEST",
+            "classification": "Other",
+            "summary_md": (
+                "**爆发速递**: 这是一条来自 GitHub Actions 的测试消息。\n\n"
+                "**观测短评**: 收到此消息说明飞书机器人推送链路正常。"
+            ),
+        }
+    ]
+
+
 def _load_atels(path: str) -> list[dict]:
     if not os.path.exists(path):
         return []
@@ -159,6 +177,11 @@ def main(argv=None) -> int:
         "--file",
         default=os.environ.get("ATEL_NOTIFY_FILE", DEFAULT_NOTIFY_FILE),
         help="ATel 待推送 JSON 文件路径",
+    )
+    parser.add_argument(
+        "--test",
+        action="store_true",
+        help="发送测试卡片，不读取 ATel 数据",
     )
     args = parser.parse_args(argv)
 
@@ -179,7 +202,7 @@ def main(argv=None) -> int:
     if missing:
         raise RuntimeError("飞书机器人配置不完整，缺少: " + ", ".join(missing))
 
-    atels = _load_atels(args.file)
+    atels = _test_atels() if args.test else _load_atels(args.file)
     if not atels:
         print("没有新增 ATel，跳过推送。")
         return 0

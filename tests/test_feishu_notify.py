@@ -87,6 +87,22 @@ class FeishuNotifyTests(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, "多个群"):
                 feishu_notify.resolve_chat_id("token")
 
+    def test_main_test_mode_does_not_need_notify_file(self):
+        env = {
+            "FEISHU_APP_ID": "app-id",
+            "FEISHU_APP_SECRET": "app-secret",
+            "FEISHU_CHAT_ID": "chat-id",
+        }
+        with (
+            patch.dict(os.environ, env, clear=True),
+            patch.object(feishu_notify, "get_tenant_access_token", return_value="token"),
+            patch.object(feishu_notify, "send_card") as send_card,
+        ):
+            self.assertEqual(feishu_notify.main(["--test"]), 0)
+
+        send_card.assert_called_once()
+        self.assertIn("飞书机器人推送测试", str(send_card.call_args.args[2]))
+
     def test_main_rejects_incomplete_configuration(self):
         with TemporaryDirectory() as tmp:
             notify_file = Path(tmp) / "notify.json"

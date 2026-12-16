@@ -10,6 +10,14 @@ on:
     paths-ignore:
       - 'docs/**'  # 忽略所有生成的文档变动，防止推送触发无限循环
   workflow_dispatch: # 允许手动点按钮触发
+    inputs:
+      mode:
+        description: 'run=正常抓取；notify_test=仅发送飞书测试消息'
+        type: choice
+        options:
+          - run
+          - notify_test
+        default: run
 
 permissions:
   contents: write
@@ -49,7 +57,7 @@ jobs:
       - name: Run ATel Task
         id: atel
         continue-on-error: true
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && github.event.inputs.mode != 'notify_test'
         env:
           GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -74,7 +82,7 @@ jobs:
       - name: Run arXiv Task
         id: arxiv
         continue-on-error: true
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        if: (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') && github.event.inputs.mode != 'notify_test'
         env:
           GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -105,7 +113,7 @@ jobs:
           mkdocs gh-deploy --force
 
       - name: Notify Feishu ATel Summary
-        if: steps.atel.outcome == 'success'
+        if: steps.atel.outcome == 'success' || (github.event_name == 'workflow_dispatch' && github.event.inputs.mode == 'notify_test')
         env:
           FEISHU_APP_ID: ${{ secrets.FEISHU_APP_ID }}
           FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
@@ -113,7 +121,11 @@ jobs:
           FEISHU_CHAT_NAME: ${{ secrets.FEISHU_CHAT_NAME }}
           ATEL_NOTIFY_FILE: .cache/atel_notify.json
         run: |
-          python scripts/feishu_notify.py
+          if [ "${{ github.event.inputs.mode }}" = "notify_test" ]; then
+            python scripts/feishu_notify.py --test
+          else
+            python scripts/feishu_notify.py
+          fi
 
       - name: Report Task Failure
         if: >-
