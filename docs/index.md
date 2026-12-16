@@ -9,6 +9,13 @@
 - **ATel 范围**: 17680 之后
 ## 最新天文简报 (ATel)
 
+### [6] | ATel 18207: [ASASSN-18kg: strong evidence for a long-period SU UMa-type dwarf nova from its 2026 superoutburst](https://www.astronomerstelegram.org/?read=18207)
+- **日期**: 15 Dec 2026 UT | **源**: `ASASSN-18kg`
+
+**爆发速递**: BHTOM监测显示矮新星ASASSN-18kg于2026年11月15日开始超级爆发，ATLAS记录增亮至o=15.33；12月7–13日多台望远镜获得时间分辨测光，发现稳定周期0.14722 d（3.53 h）的superhump，平台约27天后于12月13日快速下降。**观测短评**: 该源为长周期SU UMa型CV，V约16–18等、superhump振幅0.1–0.2 mag，适合1m光学望远镜做时序测光；已有LCOGT等后随，无需紧急申请空间/射电设备，可考虑补充分光或长期监测。
+
+---
+
 ### [3] | ATel 18206: [Optical BVR photometry of the 2026 eruption of the recurrent nova M31N 2008-12a](https://www.astronomerstelegram.org/?read=18206)
 - **日期**: 15 Dec 2026 UT | **源**: `M31N 2008-12a`
 
@@ -17,13 +24,6 @@
 
 ---
 
-### [6] | ATel 18205: [VERITAS Discovery of VHE Emission from the BL Lac Object RGB J0110+418](https://www.astronomerstelegram.org/?read=18205)
-- **日期**: 14 Dec 2026 UT | **源**: `RGB J0110+418`
-
-**爆发速递**: VERITAS合作组利用甚高能伽马射线望远镜阵列，首次探测到了高频峰值BL Lac天体RGB J0110+418的极高能伽马射线辐射。数据分析显示其显著性达到了6.3倍标准差。
-**观测短评**: 该目标属于活动星系核（AGN）范畴，多波段观测受到鼓励。虽然文章提及没有强烈的VHE通量变率，但鉴于其高能活动和多波段联合观测需求，可关注是否有光学跟进价值，不过由于该源主要在伽马波段活跃且暂无明显光学爆发剧变，我方1m光学望远镜跟进优先级一般，暂无需急于申请其他设备观测。
-
----
 
 [查看本周完整 ATel](./atels/2026-W51.md)
 
