@@ -104,8 +104,8 @@
 
 ### CV
 - [Gaia20bca](./sources/Gaia20bca.md) | *最新动态: ATel 18208 (16 Dec 2026)*
-- [ASASSN-18kg](./sources/ASASSN-18kg.md) | *最新动态: ATel 18207 (15 Dec 2026)*
 - [M31N_2008-12a](./sources/M31N_2008-12a.md) | *最新动态: ATel 18206 (15 Dec 2026)*
+- [ASASSN-18kg](./sources/ASASSN-18kg.md) | *最新动态: ATel 18207 (15 Dec 2026)*
 - [M31N-2008-12a](./sources/M31N-2008-12a.md) | *最新动态: ATel 18202 (13 Dec 2026)*
 - [TCP_J00191270+2207325](./sources/TCP_J00191270+2207325.md) | *最新动态: ATel 18190 (10 Dec 2026)*
 - [AT_2026aikp](./sources/AT_2026aikp.md) | *最新动态: ATel 18171 (29 Nov 2026)*
@@ -118,8 +118,8 @@
 - [V572_Vel](./sources/V572_Vel.md) | *最新动态: ATel 18121 (28 Oct 2026)*
 - [TCP_J05210763+2338194](./sources/TCP_J05210763+2338194.md) | *最新动态: ATel 18120 (27 Oct 2026)*
 - [UX_Ari](./sources/UX_Ari.md) | *最新动态: ATel 18111 (19 Oct 2026)*
-- [M81N_2026-10a](./sources/M81N_2026-10a.md) | *最新动态: ATel 18107 (16 Oct 2026)*
 - [Gaia19bnd](./sources/Gaia19bnd.md) | *最新动态: ATel 18106 (16 Oct 2026)*
+- [M81N_2026-10a](./sources/M81N_2026-10a.md) | *最新动态: ATel 18107 (16 Oct 2026)*
 - [Gaia20dsz](./sources/Gaia20dsz.md) | *最新动态: ATel 18102 (12 Oct 2026)*
 - [AT_2026aabo](./sources/AT_2026aabo.md) | *最新动态: ATel 18096 (8 Oct 2026)*
 - [ASASSN-26dt](./sources/ASASSN-26dt.md) | *最新动态: ATel 18087 (3 Oct 2026)*
@@ -133,18 +133,18 @@
 - [V0488_Sge](./sources/V0488_Sge.md) | *最新动态: ATel 18022 (31 Aug 2026)*
 - [Gaia16amd](./sources/Gaia16amd.md) | *最新动态: ATel 18005 (25 Aug 2026)*
 - [TCP_J18251276-2225293](./sources/TCP_J18251276-2225293.md) | *最新动态: ATel 17995 (20 Aug 2026)*
-- [GK_Per](./sources/GK_Per.md) | *最新动态: ATel 17980 (17 Aug 2026)*
 - [Gaia22dbc](./sources/Gaia22dbc.md) | *最新动态: ATel 17981 (17 Aug 2026)*
+- [GK_Per](./sources/GK_Per.md) | *最新动态: ATel 17980 (17 Aug 2026)*
 - [M31N_2026-08b](./sources/M31N_2026-08b.md) | *最新动态: ATel 17976 (16 Aug 2026)*
 - [TCP_J22571796+4707418](./sources/TCP_J22571796+4707418.md) | *最新动态: ATel 17973 (16 Aug 2026)*
 - [Gaia24aeg](./sources/Gaia24aeg.md) | *最新动态: ATel 17962 (12 Aug 2026)*
 - [TCP_J02191736+2857158](./sources/TCP_J02191736+2857158.md) | *最新动态: ATel 17954 (10 Aug 2026)*
 - [Gaia20ffw](./sources/Gaia20ffw.md) | *最新动态: ATel 17951 (9 Aug 2026)*
 - [EP_J194531.8-612009](./sources/EP_J194531.8-612009.md) | *最新动态: ATel 17948 (7 Aug 2026)*
-- [PRIME26ahygn](./sources/PRIME26ahygn.md) | *最新动态: ATel 17945 (6 Aug 2026)*
 - [AT_2026rdg](./sources/AT_2026rdg.md) | *最新动态: ATel 17944 (6 Aug 2026)*
-- [TCP_J00560713+4301406](./sources/TCP_J00560713+4301406.md) | *最新动态: ATel 17939 (4 Aug 2026)*
+- [PRIME26ahygn](./sources/PRIME26ahygn.md) | *最新动态: ATel 17945 (6 Aug 2026)*
 - [M31N_2026-08a](./sources/M31N_2026-08a.md) | *最新动态: ATel 17941 (4 Aug 2026)*
+- [TCP_J00560713+4301406](./sources/TCP_J00560713+4301406.md) | *最新动态: ATel 17939 (4 Aug 2026)*
 - [Gaia20eud](./sources/Gaia20eud.md) | *最新动态: ATel 17932 (31 Jul 2026)*
 - [TCP_J20354364+6131329](./sources/TCP_J20354364+6131329.md) | *最新动态: ATel 17912 (20 Jul 2026)*
 - [Gaia24amv](./sources/Gaia24amv.md) | *最新动态: ATel 17906 (19 Jul 2026)*
@@ -160,12 +160,12 @@
 - [RGB_J0110+418](./sources/RGB_J0110+418.md) | *最新动态: ATel 18205 (14 Dec 2026)*
 - [PKS_0227-369](./sources/PKS_0227-369.md) | *最新动态: ATel 18203 (13 Dec 2026)*
 - [1ES_2344+514](./sources/1ES_2344+514.md) | *最新动态: ATel 18195 (11 Dec 2026)*
-- [PKS_2208-137](./sources/PKS_2208-137.md) | *最新动态: ATel 18187 (8 Dec 2026)*
 - [EP_J0022.3-1317](./sources/EP_J0022.3-1317.md) | *最新动态: ATel 18185 (8 Dec 2026)*
+- [PKS_2208-137](./sources/PKS_2208-137.md) | *最新动态: ATel 18187 (8 Dec 2026)*
 - [PMN_J0533-7216](./sources/PMN_J0533-7216.md) | *最新动态: ATel 18170 (29 Nov 2026)*
 - [PKS_2232-488](./sources/PKS_2232-488.md) | *最新动态: ATel 18167 (24 Nov 2026)*
-- [PKS_1958-179](./sources/PKS_1958-179.md) | *最新动态: ATel 18166 (23 Nov 2026)*
 - [M87](./sources/M87.md) | *最新动态: ATel 18165 (23 Nov 2026)*
+- [PKS_1958-179](./sources/PKS_1958-179.md) | *最新动态: ATel 18166 (23 Nov 2026)*
 - [3C_138](./sources/3C_138.md) | *最新动态: ATel 18159 (18 Nov 2026)*
 - [PKS_0521-36](./sources/PKS_0521-36.md) | *最新动态: ATel 18157 (17 Nov 2026)*
 - [AT2022aamy](./sources/AT2022aamy.md) | *最新动态: ATel 18145 (7 Nov 2026)*
@@ -204,8 +204,8 @@
 - [PKS_0537-441](./sources/PKS_0537-441.md) | *最新动态: ATel 17755 (16 Apr 2026)*
 - [S3_0458-02](./sources/S3_0458-02.md) | *最新动态: ATel 17753 (14 Apr 2026)*
 - [NRAO_512](./sources/NRAO_512.md) | *最新动态: ATel 17752 (13 Apr 2026)*
-- [3C345](./sources/3C345.md) | *最新动态: ATel 17738 (4 Apr 2026)*
 - [PKS0748+126](./sources/PKS0748+126.md) | *最新动态: ATel 17739 (4 Apr 2026)*
+- [3C345](./sources/3C345.md) | *最新动态: ATel 17738 (4 Apr 2026)*
 - [Fermi_J0207.4+6720](./sources/Fermi_J0207.4+6720.md) | *最新动态: ATel 17732 (30 Mar 2026)*
 - [EP260324a](./sources/EP260324a.md) | *最新动态: ATel 17728 (26 Mar 2026)*
 - [GB6_J0742+5444](./sources/GB6_J0742+5444.md) | *最新动态: ATel 17718 (11 Mar 2026)*
@@ -251,8 +251,8 @@
 - [LGGS_J013416.07+303642.1](./sources/LGGS_J013416.07+303642.1.md) | *最新动态: ATel 18204 (13 Dec 2026)*
 - [NSV_30](./sources/NSV_30.md) | *最新动态: ATel 18198 (12 Dec 2026)*
 - [XRISM_J2327+0845](./sources/XRISM_J2327+0845.md) | *最新动态: ATel 18196 (12 Dec 2026)*
-- [XRISM_J1045-5935](./sources/XRISM_J1045-5935.md) | *最新动态: ATel 18182 (6 Dec 2026)*
 - [AT_2026wjw](./sources/AT_2026wjw.md) | *最新动态: ATel 18183 (6 Dec 2026)*
+- [XRISM_J1045-5935](./sources/XRISM_J1045-5935.md) | *最新动态: ATel 18182 (6 Dec 2026)*
 - [IceCube-261123A](./sources/IceCube-261123A.md) | *最新动态: ATel 18177 (4 Dec 2026)*
 - [HD_224228](./sources/HD_224228.md) | *最新动态: ATel 18172 (1 Dec 2026)*
 - [10P_Tempel](./sources/10P_Tempel.md) | *最新动态: ATel 18169 (26 Nov 2026)*
@@ -296,8 +296,8 @@
 - [ASASSN-26no](./sources/ASASSN-26no.md) | *最新动态: ATel 17813 (26 May 2026)*
 - [XRISM_J2326+5843](./sources/XRISM_J2326+5843.md) | *最新动态: ATel 17811 (25 May 2026)*
 - [M31N_2022-10c](./sources/M31N_2022-10c.md) | *最新动态: ATel 17810 (22 May 2026)*
-- [AT2026lck](./sources/AT2026lck.md) | *最新动态: ATel 17806 (19 May 2026)*
 - [M81N_2026-05a](./sources/M81N_2026-05a.md) | *最新动态: ATel 17807 (19 May 2026)*
+- [AT2026lck](./sources/AT2026lck.md) | *最新动态: ATel 17806 (19 May 2026)*
 - [AT2026clk](./sources/AT2026clk.md) | *最新动态: ATel 17805 (18 May 2026)*
 - [AT2026ldc](./sources/AT2026ldc.md) | *最新动态: ATel 17804 (15 May 2026)*
 - [24P_Schaumasse](./sources/24P_Schaumasse.md) | *最新动态: ATel 17799 (13 May 2026)*
@@ -322,8 +322,8 @@
 - [Fermi_J1820-1648](./sources/Fermi_J1820-1648.md) | *最新动态: ATel 17707 (3 Mar 2026)*
 - [V838_Mon](./sources/V838_Mon.md) | *最新动态: ATel 17702 (27 Feb 2026)*
 - [AT_2026epw](./sources/AT_2026epw.md) | *最新动态: ATel 17703 (27 Feb 2026)*
-- [M81N_2026-02a](./sources/M81N_2026-02a.md) | *最新动态: ATel 17694 (23 Feb 2026)*
 - [XRISM_J0453+0259](./sources/XRISM_J0453+0259.md) | *最新动态: ATel 17695 (23 Feb 2026)*
-- [M31N_2026-02a](./sources/M31N_2026-02a.md) | *最新动态: ATel 17692 (20 Feb 2026)*
+- [M81N_2026-02a](./sources/M81N_2026-02a.md) | *最新动态: ATel 17694 (23 Feb 2026)*
 - [AT2026dbl](./sources/AT2026dbl.md) | *最新动态: ATel 17691 (20 Feb 2026)*
+- [M31N_2026-02a](./sources/M31N_2026-02a.md) | *最新动态: ATel 17692 (20 Feb 2026)*
 - [M31N_2025-12f](./sources/M31N_2025-12f.md) | *最新动态: ATel 17683 (16 Feb 2026)*
