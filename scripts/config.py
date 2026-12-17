@@ -17,7 +17,7 @@ GEMINI_MODEL_FLASH = "gemini-3.5-flash-lite"
 GEMINI_MODEL_LITE = "gemini-3.5-flash-lite"
 
 # OpenAI-compatible 付费渠道；更换模型时只需修改这里。
-PAID_MODEL = "deepseek-v4-flash"
+PAID_MODEL = "tencent:deepseek/deepseek-v4.1-flash-1214"
 
 # ================= 天文检索配置 =================
 ARXIV_CATEGORIES = ["astro-ph.HE", "astro-ph.SR"]
