@@ -23,8 +23,8 @@ def generate_obsidian_note(high_score_papers: list, low_score_papers: list, targ
     if not high_score_papers and not low_score_papers:
         return None
 
-    high_score_papers.sort(key=lambda x: x['analysis']['score'], reverse=True)
-    low_score_papers.sort(key=lambda x: x['analysis']['score'], reverse=True)
+    high_score_papers.sort(key=lambda x: x['analysis'].get('score', 0), reverse=True)
+    low_score_papers.sort(key=lambda x: x['analysis'].get('score', 0), reverse=True)
     date_str = target_date.strftime("%Y-%m-%d")
     file_path = os.path.join(POSTS_DIR, f"Arxiv_Summary_{date_str}.md")
     os.makedirs(POSTS_DIR, exist_ok=True)
@@ -40,20 +40,23 @@ def generate_obsidian_note(high_score_papers: list, low_score_papers: list, targ
 
         for item in high_score_papers:
             p, ans, summ = item['paper'], item['analysis'], item['summary']
+            score = ans.get('score', 0)
+            one_sentence = ans.get('one_sentence_summary', '')
             targets = ", ".join(ans.get('target_objects', []))
             td = f" | **Targets**: {targets}" if targets else ""
             f.write(
-                f"### [{ans['score']}] | [{p.title}]({p.entry_id})\n"
+                f"### [{score}] | [{p.title}]({p.entry_id})\n"
                 f"**Authors**: {', '.join([a.name for a in p.authors[:3]])} et al.{td}\n\n"
-                f"> *{ans['one_sentence_summary']}*\n\n"
+                f"> *{one_sentence}*\n\n"
                 f"{summ}\n\n---\n\n"
             )
 
         f.write(f"## 其他相关 ({len(low_score_papers)}篇)\n\n")
         for item in low_score_papers:
+            ans = item['analysis']
             f.write(
-                f"- **[{item['analysis']['score']}]** [{item['paper'].title}]({item['paper'].entry_id})\n"
-                f"  - *{item['analysis']['one_sentence_summary']}*\n"
+                f"- **[{ans.get('score', 0)}]** [{item['paper'].title}]({item['paper'].entry_id})\n"
+                f"  - *{ans.get('one_sentence_summary', '')}*\n"
             )
 
     return file_path
@@ -87,10 +90,10 @@ def update_weekly_atel(new_items: list):
                 )
                 continue
             new_block += (
-                f"### [{i['analysis']['score']}] | ATel {i['obj']['id']}: "
+                f"### [{i['analysis'].get('score', 0)}] | ATel {i['obj']['id']}: "
                 f"[{i['obj']['title']}]({i['obj']['link']})\n"
                 f"- **日期**: {i['obj']['date']} | **源**: `{i['analysis'].get('object_name', 'Unknown')}`\n\n"
-                f"{i['analysis']['summary_md']}\n\n---\n\n"
+                f"{i['analysis'].get('summary_md', '')}\n\n---\n\n"
             )
 
         with open(file_path, 'w', encoding='utf-8') as f:
@@ -121,7 +124,7 @@ def update_source_atel(new_items: list):
         entry = (
             f"### ATel {obj['id']}: [{obj['title']}]({obj['link']})\n"
             f"- **日期**: {obj['date']}\n\n"
-            f"{ans['summary_md']}\n\n---\n\n"
+            f"{ans.get('summary_md', '')}\n\n---\n\n"
         )
 
         old_content = ""

@@ -25,6 +25,7 @@ _RETRYABLE_ERRORS = [
     "TIMEOUT", "TIMED OUT", "CONNECTION",               # 网络瞬态
     "SSL", "EOF", "UNEXPECTED_EOF",                     # 网络中断 (常见于 SSL 握手或长连接断开)
     "JSONDECODEERROR", "EXPECTING VALUE",               # JSON 解析失败 (模型偶发空响应)
+    "VALIDATIONERROR",                                  # Pydantic schema 校验失败 (缺字段/类型错误)
     "INTERNAL", "SERVER_ERROR",                         # 服务端内部错误
 ]
 
@@ -105,8 +106,10 @@ def generate_content_with_retry(model, contents, schema=None, temperature=0.2, m
             
             if schema:
                 parsed_json = json.loads(result)
-                if isinstance(parsed_json, str): 
+                if isinstance(parsed_json, str):
                     parsed_json = json.loads(parsed_json)
+                if hasattr(schema, "model_validate"):
+                    return schema.model_validate(parsed_json).model_dump()
                 return parsed_json
             return result
             
