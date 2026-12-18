@@ -9,18 +9,18 @@
 - **ATel 范围**: 17680 之后
 ## 最新天文简报 (ATel)
 
-### [3] | ATel 18208: [No superhumps in the recent long outburst of Gaia20bca: a likely SS Cyg-type dwarf nova](https://www.astronomerstelegram.org/?read=18208)
-- **日期**: 16 Dec 2026 UT | **源**: `Gaia20bca`
+### [7] | ATel 18210: [Significant increasing trend in the optical brightness of the blazar BL Lacertae](https://www.astronomerstelegram.org/?read=18210)
+- **日期**: 18 Dec 2026 UT | **源**: `BL Lacertae`
 
-**爆发速递**: OASys系统及多台小望远镜监测并跟进了矮新星Gaia20bca的近期爆发，发现其未表现出预期的超峰（superhumps），结合历史数据推测其更可能是SS Cyg型矮新星。
-**观测短评**: 该目标是一颗激变变星（CV），虽然属于我们1米望远镜潜在可跟进的范畴，但作者指出该爆发已处于变暗阶段并主要鼓励光谱观测，对于1米测光及转入黑洞/活动星系核核心研究领域的优先级较低，暂无申请其他大型设备观测的必要。
+**爆发速递**: 意大利锡耶纳大学等天文台通过0.3米和0.4米望远镜观测发现，活动星系核BL Lacertae的光学R波段亮度自2026年11月下旬起显着增加，在22天内提升了约0.9星等，目前正处于显著活跃阶段。**观测短评**: 该目标属于活动星系核（AGN），且当前亮度（R约为12.5-13.4等）完全在我们的1米光学望远镜测光极限（21等）之内，具备极高的光学后随观测价值。考虑到作者强烈鼓励多波段联合观测，建议申请Swift等空间设备进行联合跟进。
 
 ---
 
-### [6] | ATel 18207: [ASASSN-18kg: strong evidence for a long-period SU UMa-type dwarf nova from its 2026 superoutburst](https://www.astronomerstelegram.org/?read=18207)
-- **日期**: 15 Dec 2026 UT | **源**: `ASASSN-18kg`
+### [6] | ATel 18209: [LHAASO-WCDA detection of a very high energy flare from the blazar 1ES 1959+650](https://www.astronomerstelegram.org/?read=18209)
+- **日期**: 18 Dec 2026 UT | **源**: `1ES 1959+650`
 
-**爆发速递**: BHTOM监测显示矮新星ASASSN-18kg于2026年11月15日开始超级爆发，ATLAS记录增亮至o=15.33；12月7–13日多台望远镜获得时间分辨测光，发现稳定周期0.14722 d（3.53 h）的superhump，平台约27天后于12月13日快速下降。**观测短评**: 该源为长周期SU UMa型CV，V约16–18等、superhump振幅0.1–0.2 mag，适合1m光学望远镜做时序测光；已有LCOGT等后随，无需紧急申请空间/射电设备，可考虑补充分光或长期监测。
+**爆发速递**: LHAASO-WCDA实时监测系统于2026年12月17日探测到高频峰值BL Lac型天体1ES 1959+650发生甚高能TeV耀发，显著性约为8.4σ。
+**观测短评**: 该目标为活跃的活动星系核（AGN），具有较高的多波段联合观测价值。由于其处于光学波段可观测范围，且耀发期间适合安排光学后随跟进，建议申请Swift或地面光学望远镜进行多波段监测。
 
 ---
 

@@ -157,6 +157,8 @@
 - [AX_Per](./sources/AX_Per.md) | *最新动态: ATel 17725 (19 Mar 2026)*
 
 ### AGN
+- [1ES_1959+650](./sources/1ES_1959+650.md) | *最新动态: ATel 18209 (18 Dec 2026)*
+- [BL_Lacertae](./sources/BL_Lacertae.md) | *最新动态: ATel 18210 (18 Dec 2026)*
 - [RGB_J0110+418](./sources/RGB_J0110+418.md) | *最新动态: ATel 18205 (14 Dec 2026)*
 - [PKS_0227-369](./sources/PKS_0227-369.md) | *最新动态: ATel 18203 (13 Dec 2026)*
 - [1ES_2344+514](./sources/1ES_2344+514.md) | *最新动态: ATel 18195 (11 Dec 2026)*
@@ -175,7 +177,6 @@
 - [CGRaBS_J1751+0939](./sources/CGRaBS_J1751+0939.md) | *最新动态: ATel 18095 (8 Oct 2026)*
 - [NGC_1275](./sources/NGC_1275.md) | *最新动态: ATel 18085 (1 Oct 2026)*
 - [PKS_1743+173](./sources/PKS_1743+173.md) | *最新动态: ATel 18081 (24 Sep 2026)*
-- [1ES_1959+650](./sources/1ES_1959+650.md) | *最新动态: ATel 18077 (23 Sep 2026)*
 - [Fermi_J1026+0359](./sources/Fermi_J1026+0359.md) | *最新动态: ATel 18078 (23 Sep 2026)*
 - [IVS_B0125+487](./sources/IVS_B0125+487.md) | *最新动态: ATel 18066 (21 Sep 2026)*
 - [S5_1044+71](./sources/S5_1044+71.md) | *最新动态: ATel 18052 (17 Sep 2026)*
