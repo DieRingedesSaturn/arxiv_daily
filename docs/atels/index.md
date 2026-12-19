@@ -103,6 +103,7 @@
 - [4U_0513-40](./sources/4U_0513-40.md) | *最新动态: ATel 17682 (16 Feb 2026)*
 
 ### CV
+- [CSS_130205:044904+050321](./sources/CSS_130205:044904+050321.md) | *最新动态: ATel 18211 (18 Dec 2026)*
 - [Gaia20bca](./sources/Gaia20bca.md) | *最新动态: ATel 18208 (16 Dec 2026)*
 - [ASASSN-18kg](./sources/ASASSN-18kg.md) | *最新动态: ATel 18207 (15 Dec 2026)*
 - [M31N_2008-12a](./sources/M31N_2008-12a.md) | *最新动态: ATel 18206 (15 Dec 2026)*
@@ -157,7 +158,8 @@
 - [AX_Per](./sources/AX_Per.md) | *最新动态: ATel 17725 (19 Mar 2026)*
 
 ### AGN
-- [1ES_1959+650](./sources/1ES_1959+650.md) | *最新动态: ATel 18209 (18 Dec 2026)*
+- [1ES_1959+650](./sources/1ES_1959+650.md) | *最新动态: ATel 18213 (19 Dec 2026)*
+- [PMN_J0948+0022](./sources/PMN_J0948+0022.md) | *最新动态: ATel 18212 (18 Dec 2026)*
 - [BL_Lacertae](./sources/BL_Lacertae.md) | *最新动态: ATel 18210 (18 Dec 2026)*
 - [RGB_J0110+418](./sources/RGB_J0110+418.md) | *最新动态: ATel 18205 (14 Dec 2026)*
 - [PKS_0227-369](./sources/PKS_0227-369.md) | *最新动态: ATel 18203 (13 Dec 2026)*

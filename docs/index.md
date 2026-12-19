@@ -9,18 +9,18 @@
 - **ATel 范围**: 17680 之后
 ## 最新天文简报 (ATel)
 
-### [7] | ATel 18210: [Significant increasing trend in the optical brightness of the blazar BL Lacertae](https://www.astronomerstelegram.org/?read=18210)
-- **日期**: 18 Dec 2026 UT | **源**: `BL Lacertae`
+### [6] | ATel 18213: [SVOM/ECLAIRs detection of the high-synchrotron-peaked BL Lac object 1ES 1959+650](https://www.astronomerstelegram.org/?read=18213)
+- **日期**: 19 Dec 2026 UT | **源**: `1ES 1959+650`
 
-**爆发速递**: 意大利锡耶纳大学等天文台通过0.3米和0.4米望远镜观测发现，活动星系核BL Lacertae的光学R波段亮度自2026年11月下旬起显着增加，在22天内提升了约0.9星等，目前正处于显著活跃阶段。**观测短评**: 该目标属于活动星系核（AGN），且当前亮度（R约为12.5-13.4等）完全在我们的1米光学望远镜测光极限（21等）之内，具备极高的光学后随观测价值。考虑到作者强烈鼓励多波段联合观测，建议申请Swift等空间设备进行联合跟进。
+**爆发速递**: SVOM卫星上的ECLAIRs望远镜在2026年12月15日至17日期间探测到高同步峰值BL Lac天体1ES 1959+650的X射线高能爆发，4-10 keV能段计数率显著，并与LHAASO-WCDA的TeV观测具有同步性。
+**观测短评**: 该目标是一类具有显著光学和X射线变率的活动星系核。鉴于其目前处于高能活跃期且具有光学变率，适合利用我们的1m光学望远镜进行光学波段的后随跟进观测与多波段联合研究，具备较高的申请及跟进价值。
 
 ---
 
-### [6] | ATel 18209: [LHAASO-WCDA detection of a very high energy flare from the blazar 1ES 1959+650](https://www.astronomerstelegram.org/?read=18209)
-- **日期**: 18 Dec 2026 UT | **源**: `1ES 1959+650`
+### [8] | ATel 18212: [Fermi-LAT detection of renewed gamma-ray activity from the Narrow-line Seyfert 1 galaxy PMN J0948+0022](https://www.astronomerstelegram.org/?read=18212)
+- **日期**: 18 Dec 2026 UT | **源**: `PMN J0948+0022`
 
-**爆发速递**: LHAASO-WCDA实时监测系统于2026年12月17日探测到高频峰值BL Lac型天体1ES 1959+650发生甚高能TeV耀发，显著性约为8.4σ。
-**观测短评**: 该目标为活跃的活动星系核（AGN），具有较高的多波段联合观测价值。由于其处于光学波段可观测范围，且耀发期间适合安排光学后随跟进，建议申请Swift或地面光学望远镜进行多波段监测。
+**爆发速递**: Fermi-LAT望远镜观测到窄线西弗1星系(NLS1) PMN J0948+0022再次发生伽马射线辐射增强活动，日均通量较4FGL平均水平上升了约10倍，并呈现出更硬的光子指数。**观测短评**: 该目标属于活跃星系核喷流活动，吻合团队的多波段联合观测兴趣。鉴于其处于高能活跃状态，建议申请Swift或地面光学望远镜进行多波段跟进观测以研究其喷流与吸积状态。
 
 ---
 
