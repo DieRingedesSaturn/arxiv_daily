@@ -13,8 +13,8 @@
     <language>zh</language>
 
     
-    <pubDate>Fri, 18 Dec 2026 12:57:47 -0000</pubDate>
-    <lastBuildDate>Fri, 18 Dec 2026 12:57:47 -0000</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 12:12:57 -0000</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:12:57 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -818,6 +818,26 @@
       
       <description>&lt;h1 id=&#34;atel-weekly-2026-w51&#34;&gt;ATel Weekly: 2026-W51&lt;/h1&gt;
 &lt;p&gt;&lt;em&gt;Tags: #ATel&lt;/em&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;6-atel-18213-svomeclairs-detection-of-the-high-synchrotron-peaked-bl-lac-object-1es-1959650&#34;&gt;[6] | ATel 18213: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18213&#34;&gt;SVOM/ECLAIRs detection of the high-synchrotron-peaked BL Lac object 1ES 1959+650&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 19 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;1ES 1959+650&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: SVOM卫星上的ECLAIRs望远镜在2026年12月15日至17日期间探测到高同步峰值BL Lac天体1ES 1959+650的X射线高能爆发，4-10 keV能段计数率显著，并与LHAASO-WCDA的TeV观测具有同步性。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标是一类具有显著光学和X射线变率的活动星系核。鉴于其目前处于高能活跃期且具有光学变率，适合利用我们的1m光学望远镜进行光学波段的后随跟进观测与多波段联合研究，具备较高的申请及跟进价值。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;8-atel-18212-fermi-lat-detection-of-renewed-gamma-ray-activity-from-the-narrow-line-seyfert-1-galaxy-pmn-j09480022&#34;&gt;[8] | ATel 18212: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18212&#34;&gt;Fermi-LAT detection of renewed gamma-ray activity from the Narrow-line Seyfert 1 galaxy PMN J0948+0022&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 18 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;PMN J0948+0022&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: Fermi-LAT望远镜观测到窄线西弗1星系(NLS1) PMN J0948+0022再次发生伽马射线辐射增强活动，日均通量较4FGL平均水平上升了约10倍，并呈现出更硬的光子指数。&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标属于活跃星系核喷流活动，吻合团队的多波段联合观测兴趣。鉴于其处于高能活跃状态，建议申请Swift或地面光学望远镜进行多波段跟进观测以研究其喷流与吸积状态。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;6-atel-18211-css-130205044904050321-superhumps-detected-in-a-newly-identified-su-uma-type-dwarf-nova&#34;&gt;[6] | ATel 18211: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18211&#34;&gt;CSS 130205:044904+050321: superhumps detected in a newly identified SU UMa-type dwarf nova&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 18 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;CSS 130205:044904+050321&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 本文基于BHTOM的光变曲线和多台望远镜（包括LCOGT 1米望远镜）的后随观测，确认了激变变星候选体CSS 130205:044904+050321为SU UMa型矮新星，并探测到了明显的超驼峰（superhumps）信号，证实现正处于超爆发阶段。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标是一颗CV，正处於爆发期且亮度较亮（峰值约15.5等，当前可能已暗于我们1m望远镜的测光极限21等需具体评估），虽适合用1m光学望远镜跟进，但该事件已经过详细观测并确认了周期，目前暂无申请其他设备或进行紧急后随观测的必要性。&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;7-atel-18210-significant-increasing-trend-in-the-optical-brightness-of-the-blazar-bl-lacertae&#34;&gt;[7] | ATel 18210: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18210&#34;&gt;Significant increasing trend in the optical brightness of the blazar BL Lacertae&lt;/a&gt;&lt;/h3&gt;
 &lt;ul&gt;

@@ -13,8 +13,8 @@
     <language>zh</language>
 
     
-    <pubDate>Fri, 18 Dec 2026 12:57:47 -0000</pubDate>
-    <lastBuildDate>Fri, 18 Dec 2026 12:57:47 -0000</lastBuildDate>
+    <pubDate>Sat, 19 Dec 2026 12:12:57 -0000</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:12:57 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -30,6 +30,83 @@
     
 
     
+    
+    <item>
+      <title>ATel Weekly: 2026-W51</title>
+      
+      
+      
+      
+      <description>&lt;h1 id=&#34;atel-weekly-2026-w51&#34;&gt;ATel Weekly: 2026-W51&lt;/h1&gt;
+&lt;p&gt;&lt;em&gt;Tags: #ATel&lt;/em&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;6-atel-18213-svomeclairs-detection-of-the-high-synchrotron-peaked-bl-lac-object-1es-1959650&#34;&gt;[6] | ATel 18213: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18213&#34;&gt;SVOM/ECLAIRs detection of the high-synchrotron-peaked BL Lac object 1ES 1959+650&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 19 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;1ES 1959+650&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: SVOM卫星上的ECLAIRs望远镜在2026年12月15日至17日期间探测到高同步峰值BL Lac天体1ES 1959+650的X射线高能爆发，4-10 keV能段计数率显著，并与LHAASO-WCDA的TeV观测具有同步性。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标是一类具有显著光学和X射线变率的活动星系核。鉴于其目前处于高能活跃期且具有光学变率，适合利用我们的1m光学望远镜进行光学波段的后随跟进观测与多波段联合研究，具备较高的申请及跟进价值。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;8-atel-18212-fermi-lat-detection-of-renewed-gamma-ray-activity-from-the-narrow-line-seyfert-1-galaxy-pmn-j09480022&#34;&gt;[8] | ATel 18212: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18212&#34;&gt;Fermi-LAT detection of renewed gamma-ray activity from the Narrow-line Seyfert 1 galaxy PMN J0948+0022&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 18 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;PMN J0948+0022&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: Fermi-LAT望远镜观测到窄线西弗1星系(NLS1) PMN J0948+0022再次发生伽马射线辐射增强活动，日均通量较4FGL平均水平上升了约10倍，并呈现出更硬的光子指数。&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标属于活跃星系核喷流活动，吻合团队的多波段联合观测兴趣。鉴于其处于高能活跃状态，建议申请Swift或地面光学望远镜进行多波段跟进观测以研究其喷流与吸积状态。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;6-atel-18211-css-130205044904050321-superhumps-detected-in-a-newly-identified-su-uma-type-dwarf-nova&#34;&gt;[6] | ATel 18211: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18211&#34;&gt;CSS 130205:044904+050321: superhumps detected in a newly identified SU UMa-type dwarf nova&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 18 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;CSS 130205:044904+050321&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 本文基于BHTOM的光变曲线和多台望远镜（包括LCOGT 1米望远镜）的后随观测，确认了激变变星候选体CSS 130205:044904+050321为SU UMa型矮新星，并探测到了明显的超驼峰（superhumps）信号，证实现正处于超爆发阶段。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标是一颗CV，正处於爆发期且亮度较亮（峰值约15.5等，当前可能已暗于我们1m望远镜的测光极限21等需具体评估），虽适合用1m光学望远镜跟进，但该事件已经过详细观测并确认了周期，目前暂无申请其他设备或进行紧急后随观测的必要性。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;7-atel-18210-significant-increasing-trend-in-the-optical-brightness-of-the-blazar-bl-lacertae&#34;&gt;[7] | ATel 18210: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18210&#34;&gt;Significant increasing trend in the optical brightness of the blazar BL Lacertae&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 18 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;BL Lacertae&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 意大利锡耶纳大学等天文台通过0.3米和0.4米望远镜观测发现，活动星系核BL Lacertae的光学R波段亮度自2026年11月下旬起显着增加，在22天内提升了约0.9星等，目前正处于显著活跃阶段。&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标属于活动星系核（AGN），且当前亮度（R约为12.5-13.4等）完全在我们的1米光学望远镜测光极限（21等）之内，具备极高的光学后随观测价值。考虑到作者强烈鼓励多波段联合观测，建议申请Swift等空间设备进行联合跟进。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;6-atel-18209-lhaaso-wcda-detection-of-a-very-high-energy-flare-from-the-blazar-1es-1959650&#34;&gt;[6] | ATel 18209: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18209&#34;&gt;LHAASO-WCDA detection of a very high energy flare from the blazar 1ES 1959+650&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 18 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;1ES 1959+650&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: LHAASO-WCDA实时监测系统于2026年12月17日探测到高频峰值BL Lac型天体1ES 1959+650发生甚高能TeV耀发，显著性约为8.4σ。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标为活跃的活动星系核（AGN），具有较高的多波段联合观测价值。由于其处于光学波段可观测范围，且耀发期间适合安排光学后随跟进，建议申请Swift或地面光学望远镜进行多波段监测。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;3-atel-18208-no-superhumps-in-the-recent-long-outburst-of-gaia20bca-a-likely-ss-cyg-type-dwarf-nova&#34;&gt;[3] | ATel 18208: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18208&#34;&gt;No superhumps in the recent long outburst of Gaia20bca: a likely SS Cyg-type dwarf nova&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 16 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;Gaia20bca&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: OASys系统及多台小望远镜监测并跟进了矮新星Gaia20bca的近期爆发，发现其未表现出预期的超峰（superhumps），结合历史数据推测其更可能是SS Cyg型矮新星。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标是一颗激变变星（CV），虽然属于我们1米望远镜潜在可跟进的范畴，但作者指出该爆发已处于变暗阶段并主要鼓励光谱观测，对于1米测光及转入黑洞/活动星系核核心研究领域的优先级较低，暂无申请其他大型设备观测的必要。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;6-atel-18207-asassn-18kg-strong-evidence-for-a-long-period-su-uma-type-dwarf-nova-from-its-2026-superoutburst&#34;&gt;[6] | ATel 18207: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18207&#34;&gt;ASASSN-18kg: strong evidence for a long-period SU UMa-type dwarf nova from its 2026 superoutburst&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 15 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;ASASSN-18kg&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: BHTOM监测显示矮新星ASASSN-18kg于2026年11月15日开始超级爆发，ATLAS记录增亮至o=15.33；12月7–13日多台望远镜获得时间分辨测光，发现稳定周期0.14722 d（3.53 h）的superhump，平台约27天后于12月13日快速下降。&lt;strong&gt;观测短评&lt;/strong&gt;: 该源为长周期SU UMa型CV，V约16–18等、superhump振幅0.1–0.2 mag，适合1m光学望远镜做时序测光；已有LCOGT等后随，无需紧急申请空间/射电设备，可考虑补充分光或长期监测。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;3-atel-18206-optical-bvr-photometry-of-the-2026-eruption-of-the-recurrent-nova-m31n-2008-12a&#34;&gt;[3] | ATel 18206: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18206&#34;&gt;Optical BVR photometry of the 2026 eruption of the recurrent nova M31N 2008-12a&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 15 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;M31N 2008-12a&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 观测者利用Mount Laguna天文台的1.25米望远镜，对重复新星M31N 2008-12a的2026年爆发进行了光学BVR波段测光，记录了爆发后两天的快速变暗及颜色变化。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标为仙女座星系内的再发新星，视星等在18.5至20.8等之间，位于本课题组1米望远镜的极限星等边缘或之外，且由于位于M31，缺乏高时空分辨率跟进价值，暂无使用本设备观测的必要。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;6-atel-18205-veritas-discovery-of-vhe-emission-from-the-bl-lac-object-rgb-j0110418&#34;&gt;[6] | ATel 18205: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18205&#34;&gt;VERITAS Discovery of VHE Emission from the BL Lac Object RGB J0110+418&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 14 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;RGB J0110+418&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: VERITAS合作组利用甚高能伽马射线望远镜阵列，首次探测到了高频峰值BL Lac天体RGB J0110+418的极高能伽马射线辐射。数据分析显示其显著性达到了6.3倍标准差。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标属于活动星系核（AGN）范畴，多波段观测受到鼓励。虽然文章提及没有强烈的VHE通量变率，但鉴于其高能活动和多波段联合观测需求，可关注是否有光学跟进价值，不过由于该源主要在伽马波段活跃且暂无明显光学爆发剧变，我方1m光学望远镜跟进优先级一般，暂无需急于申请其他设备观测。&lt;/p&gt;
+&lt;hr /&gt;</description>
+      <link>https://DieRingedesSaturn.github.io/arxiv_daily/atels/2026-W51/</link>
+      <pubDate>Sat, 19 Dec 2026 12:12:54 +0000</pubDate>
+      <source url="https://DieRingedesSaturn.github.io/arxiv_daily/feed_rss_updated.xml">ArXiv Daily Tracker</source>
+      
+      <guid isPermaLink="true">https://DieRingedesSaturn.github.io/arxiv_daily/atels/2026-W51/</guid>
+      
+    </item>
     
     <item>
       <title>arXiv Daily: 2026-12-18</title>
@@ -298,63 +375,6 @@
       <source url="https://DieRingedesSaturn.github.io/arxiv_daily/feed_rss_updated.xml">ArXiv Daily Tracker</source>
       
       <guid isPermaLink="true">https://DieRingedesSaturn.github.io/arxiv_daily/posts/Arxiv_Summary_2026-12-18/</guid>
-      
-    </item>
-    
-    <item>
-      <title>ATel Weekly: 2026-W51</title>
-      
-      
-      
-      
-      <description>&lt;h1 id=&#34;atel-weekly-2026-w51&#34;&gt;ATel Weekly: 2026-W51&lt;/h1&gt;
-&lt;p&gt;&lt;em&gt;Tags: #ATel&lt;/em&gt;&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;7-atel-18210-significant-increasing-trend-in-the-optical-brightness-of-the-blazar-bl-lacertae&#34;&gt;[7] | ATel 18210: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18210&#34;&gt;Significant increasing trend in the optical brightness of the blazar BL Lacertae&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 18 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;BL Lacertae&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 意大利锡耶纳大学等天文台通过0.3米和0.4米望远镜观测发现，活动星系核BL Lacertae的光学R波段亮度自2026年11月下旬起显着增加，在22天内提升了约0.9星等，目前正处于显著活跃阶段。&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标属于活动星系核（AGN），且当前亮度（R约为12.5-13.4等）完全在我们的1米光学望远镜测光极限（21等）之内，具备极高的光学后随观测价值。考虑到作者强烈鼓励多波段联合观测，建议申请Swift等空间设备进行联合跟进。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;6-atel-18209-lhaaso-wcda-detection-of-a-very-high-energy-flare-from-the-blazar-1es-1959650&#34;&gt;[6] | ATel 18209: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18209&#34;&gt;LHAASO-WCDA detection of a very high energy flare from the blazar 1ES 1959+650&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 18 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;1ES 1959+650&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: LHAASO-WCDA实时监测系统于2026年12月17日探测到高频峰值BL Lac型天体1ES 1959+650发生甚高能TeV耀发，显著性约为8.4σ。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标为活跃的活动星系核（AGN），具有较高的多波段联合观测价值。由于其处于光学波段可观测范围，且耀发期间适合安排光学后随跟进，建议申请Swift或地面光学望远镜进行多波段监测。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;3-atel-18208-no-superhumps-in-the-recent-long-outburst-of-gaia20bca-a-likely-ss-cyg-type-dwarf-nova&#34;&gt;[3] | ATel 18208: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18208&#34;&gt;No superhumps in the recent long outburst of Gaia20bca: a likely SS Cyg-type dwarf nova&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 16 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;Gaia20bca&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: OASys系统及多台小望远镜监测并跟进了矮新星Gaia20bca的近期爆发，发现其未表现出预期的超峰（superhumps），结合历史数据推测其更可能是SS Cyg型矮新星。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标是一颗激变变星（CV），虽然属于我们1米望远镜潜在可跟进的范畴，但作者指出该爆发已处于变暗阶段并主要鼓励光谱观测，对于1米测光及转入黑洞/活动星系核核心研究领域的优先级较低，暂无申请其他大型设备观测的必要。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;6-atel-18207-asassn-18kg-strong-evidence-for-a-long-period-su-uma-type-dwarf-nova-from-its-2026-superoutburst&#34;&gt;[6] | ATel 18207: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18207&#34;&gt;ASASSN-18kg: strong evidence for a long-period SU UMa-type dwarf nova from its 2026 superoutburst&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 15 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;ASASSN-18kg&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: BHTOM监测显示矮新星ASASSN-18kg于2026年11月15日开始超级爆发，ATLAS记录增亮至o=15.33；12月7–13日多台望远镜获得时间分辨测光，发现稳定周期0.14722 d（3.53 h）的superhump，平台约27天后于12月13日快速下降。&lt;strong&gt;观测短评&lt;/strong&gt;: 该源为长周期SU UMa型CV，V约16–18等、superhump振幅0.1–0.2 mag，适合1m光学望远镜做时序测光；已有LCOGT等后随，无需紧急申请空间/射电设备，可考虑补充分光或长期监测。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;3-atel-18206-optical-bvr-photometry-of-the-2026-eruption-of-the-recurrent-nova-m31n-2008-12a&#34;&gt;[3] | ATel 18206: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18206&#34;&gt;Optical BVR photometry of the 2026 eruption of the recurrent nova M31N 2008-12a&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 15 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;M31N 2008-12a&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 观测者利用Mount Laguna天文台的1.25米望远镜，对重复新星M31N 2008-12a的2026年爆发进行了光学BVR波段测光，记录了爆发后两天的快速变暗及颜色变化。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标为仙女座星系内的再发新星，视星等在18.5至20.8等之间，位于本课题组1米望远镜的极限星等边缘或之外，且由于位于M31，缺乏高时空分辨率跟进价值，暂无使用本设备观测的必要。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;6-atel-18205-veritas-discovery-of-vhe-emission-from-the-bl-lac-object-rgb-j0110418&#34;&gt;[6] | ATel 18205: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18205&#34;&gt;VERITAS Discovery of VHE Emission from the BL Lac Object RGB J0110+418&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 14 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;RGB J0110+418&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: VERITAS合作组利用甚高能伽马射线望远镜阵列，首次探测到了高频峰值BL Lac天体RGB J0110+418的极高能伽马射线辐射。数据分析显示其显著性达到了6.3倍标准差。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标属于活动星系核（AGN）范畴，多波段观测受到鼓励。虽然文章提及没有强烈的VHE通量变率，但鉴于其高能活动和多波段联合观测需求，可关注是否有光学跟进价值，不过由于该源主要在伽马波段活跃且暂无明显光学爆发剧变，我方1m光学望远镜跟进优先级一般，暂无需急于申请其他设备观测。&lt;/p&gt;
-&lt;hr /&gt;</description>
-      <link>https://DieRingedesSaturn.github.io/arxiv_daily/atels/2026-W51/</link>
-      <pubDate>Fri, 18 Dec 2026 12:49:43 +0000</pubDate>
-      <source url="https://DieRingedesSaturn.github.io/arxiv_daily/feed_rss_updated.xml">ArXiv Daily Tracker</source>
-      
-      <guid isPermaLink="true">https://DieRingedesSaturn.github.io/arxiv_daily/atels/2026-W51/</guid>
       
     </item>
     
