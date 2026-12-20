@@ -9,18 +9,18 @@
 - **ATel 范围**: 17680 之后
 ## 最新天文简报 (ATel)
 
-### [6] | ATel 18213: [SVOM/ECLAIRs detection of the high-synchrotron-peaked BL Lac object 1ES 1959+650](https://www.astronomerstelegram.org/?read=18213)
-- **日期**: 19 Dec 2026 UT | **源**: `1ES 1959+650`
+### [0] | ATel 18215: [Correction to ATel #18214 on FRB 20261015](https://www.astronomerstelegram.org/?read=18215)
+- **日期**: 20 Dec 2026 UT | **源**: `FRB 20261015`
 
-**爆发速递**: SVOM卫星上的ECLAIRs望远镜在2026年12月15日至17日期间探测到高同步峰值BL Lac天体1ES 1959+650的X射线高能爆发，4-10 keV能段计数率显著，并与LHAASO-WCDA的TeV观测具有同步性。
-**观测短评**: 该目标是一类具有显著光学和X射线变率的活动星系核。鉴于其目前处于高能活跃期且具有光学变率，适合利用我们的1m光学望远镜进行光学波段的后随跟进观测与多波段联合研究，具备较高的申请及跟进价值。
+**爆发速递**: 本文是对此前关于快速射电暴FRB 20261015通报（ATel #18214）的更正，补充了该坐标位置（RA 14:45:00, Dec +22:12:00）的测量不确定度，约为3角分。**观测短评**: 该目标属于快速射电暴，与本课题组关注的黑洞X射线双星、AGN吸积及光学小望远镜跟进观测范围无关，无须申请相关设备进行后随观测。
 
 ---
 
-### [8] | ATel 18212: [Fermi-LAT detection of renewed gamma-ray activity from the Narrow-line Seyfert 1 galaxy PMN J0948+0022](https://www.astronomerstelegram.org/?read=18212)
-- **日期**: 18 Dec 2026 UT | **源**: `PMN J0948+0022`
+### [0] | ATel 18214: [An FRB discovered in the FAST POP survey](https://www.astronomerstelegram.org/?read=18214)
+- **日期**: 20 Dec 2026 UT | **源**: `Unknown`
 
-**爆发速递**: Fermi-LAT望远镜观测到窄线西弗1星系(NLS1) PMN J0948+0022再次发生伽马射线辐射增强活动，日均通量较4FGL平均水平上升了约10倍，并呈现出更硬的光子指数。**观测短评**: 该目标属于活跃星系核喷流活动，吻合团队的多波段联合观测兴趣。鉴于其处于高能活跃状态，建议申请Swift或地面光学望远镜进行多波段跟进观测以研究其喷流与吸积状态。
+**爆发速递**: FAST望远镜在POP巡天中通过19波束L波段接收机发现了一例新的快速射电暴（FRB），其色散量约为1033 pc cm^-3，确认具有河外星系起源。
+**观测短评**: 该目标为射电波段的快速射电暴，超出了我们1m光学望远镜的观测能力，且不属于我们课题组的核心研究兴趣，无需申请相关后随观测。
 
 ---
 
