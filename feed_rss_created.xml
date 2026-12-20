@@ -13,8 +13,8 @@
     <language>zh</language>
 
     
-    <pubDate>Sat, 19 Dec 2026 12:12:57 -0000</pubDate>
-    <lastBuildDate>Sat, 19 Dec 2026 12:12:57 -0000</lastBuildDate>
+    <pubDate>Sun, 20 Dec 2026 12:20:59 -0000</pubDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:20:59 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -818,6 +818,19 @@
       
       <description>&lt;h1 id=&#34;atel-weekly-2026-w51&#34;&gt;ATel Weekly: 2026-W51&lt;/h1&gt;
 &lt;p&gt;&lt;em&gt;Tags: #ATel&lt;/em&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;0-atel-18215-correction-to-atel-18214-on-frb-20261015&#34;&gt;[0] | ATel 18215: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18215&#34;&gt;Correction to ATel #18214 on FRB 20261015&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 20 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;FRB 20261015&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 本文是对此前关于快速射电暴FRB 20261015通报（ATel #18214）的更正，补充了该坐标位置（RA 14:45:00, Dec +22:12:00）的测量不确定度，约为3角分。&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标属于快速射电暴，与本课题组关注的黑洞X射线双星、AGN吸积及光学小望远镜跟进观测范围无关，无须申请相关设备进行后随观测。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;0-atel-18214-an-frb-discovered-in-the-fast-pop-survey&#34;&gt;[0] | ATel 18214: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18214&#34;&gt;An FRB discovered in the FAST POP survey&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 20 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;Unknown&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: FAST望远镜在POP巡天中通过19波束L波段接收机发现了一例新的快速射电暴（FRB），其色散量约为1033 pc cm^-3，确认具有河外星系起源。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标为射电波段的快速射电暴，超出了我们1m光学望远镜的观测能力，且不属于我们课题组的核心研究兴趣，无需申请相关后随观测。&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;6-atel-18213-svomeclairs-detection-of-the-high-synchrotron-peaked-bl-lac-object-1es-1959650&#34;&gt;[6] | ATel 18213: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18213&#34;&gt;SVOM/ECLAIRs detection of the high-synchrotron-peaked BL Lac object 1ES 1959+650&lt;/a&gt;&lt;/h3&gt;
 &lt;ul&gt;
