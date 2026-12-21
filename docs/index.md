@@ -9,6 +9,13 @@
 - **ATel 范围**: 17680 之后
 ## 最新天文简报 (ATel)
 
+### [8] | ATel 18216: [Strong optical brightening of the blazar W Comae](https://www.astronomerstelegram.org/?read=18216)
+- **日期**: 20 Dec 2026 UT | **源**: `W Comae`
+
+**爆发速递**: 德国Hans-Haffner-Sternwarte等利用0.5m CDK望远镜R波段监测发现BL Lac天体W Comae四周内增亮超1等，12月19日达13.875±0.049 mag，为2018年以来最亮。**观测短评**: 目标很亮，适合1m望远镜开展光学测光后随；建议申请Swift/XMM-Newton及射电联合观测，以追踪喷流活动。
+
+---
+
 ### [0] | ATel 18215: [Correction to ATel #18214 on FRB 20261015](https://www.astronomerstelegram.org/?read=18215)
 - **日期**: 20 Dec 2026 UT | **源**: `FRB 20261015`
 
@@ -17,13 +24,6 @@
 ---
 
 ### [0] | ATel 18214: [An FRB discovered in the FAST POP survey](https://www.astronomerstelegram.org/?read=18214)
-- **日期**: 20 Dec 2026 UT | **源**: `Unknown`
-
-**爆发速递**: FAST望远镜在POP巡天中通过19波束L波段接收机发现了一例新的快速射电暴（FRB），其色散量约为1033 pc cm^-3，确认具有河外星系起源。
-**观测短评**: 该目标为射电波段的快速射电暴，超出了我们1m光学望远镜的观测能力，且不属于我们课题组的核心研究兴趣，无需申请相关后随观测。
-
----
-
 
 [查看本周完整 ATel](./atels/2026-W51.md)
 

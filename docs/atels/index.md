@@ -158,6 +158,7 @@
 - [AX_Per](./sources/AX_Per.md) | *最新动态: ATel 17725 (19 Mar 2026)*
 
 ### AGN
+- [W_Comae](./sources/W_Comae.md) | *最新动态: ATel 18216 (20 Dec 2026)*
 - [1ES_1959+650](./sources/1ES_1959+650.md) | *最新动态: ATel 18213 (19 Dec 2026)*
 - [PMN_J0948+0022](./sources/PMN_J0948+0022.md) | *最新动态: ATel 18212 (18 Dec 2026)*
 - [BL_Lacertae](./sources/BL_Lacertae.md) | *最新动态: ATel 18210 (18 Dec 2026)*
