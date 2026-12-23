@@ -37,6 +37,12 @@ class FeishuNotifyTests(unittest.TestCase):
         self.assertIn("Summary 2", content)
         self.assertIn("https://example.test/site/atels/", card["elements"][2]["content"])
 
+    def test_build_card_uses_source_label(self):
+        item = _atel(3)
+        item["source"] = "TNS AstroNote"
+        card = feishu_notify.build_card([item])
+        self.assertIn("TNS AstroNote 3", card["elements"][0]["content"])
+
     def test_chunk_atels_splits_by_size(self):
         batches = feishu_notify.chunk_atels([_atel(i) for i in range(7)], size=5)
         self.assertEqual([len(batch) for batch in batches], [5, 2])

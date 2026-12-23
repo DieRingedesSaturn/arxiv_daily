@@ -115,8 +115,9 @@ def build_card(atels: list[dict], site_url: str = DEFAULT_SITE_URL) -> dict:
     atels = sorted(atels, key=lambda x: x.get("score", 0), reverse=True)
     sections = []
     for item in atels:
+        source = item.get("source", "ATel")
         sections.append(
-            f"**[{item.get('score', 0)}] ATel {item.get('id')}** · "
+            f"**[{item.get('score', 0)}] {source} {item.get('id')}** · "
             f"`{item.get('object_name', 'Unknown')}`\n"
             f"[{item.get('title', '')}]({item.get('link', '')})\n\n"
             f"{item.get('summary_md', '')}"

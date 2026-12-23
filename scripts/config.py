@@ -24,6 +24,16 @@ ARXIV_CATEGORIES = ["astro-ph.HE", "astro-ph.SR"]
 ATEL_BASE_URL = "https://www.astronomerstelegram.org"
 ATEL_RSS_URL = f"{ATEL_BASE_URL}/?rss"
 
+# TNS AstroNotes 补充信源；遵守约 10 次/分钟限制，默认间隔 7 秒
+TNS_BASE_URL = "https://www.wis-tns.org"
+TNS_ASTRONOTES_URL = f"{TNS_BASE_URL}/astronotes"
+TNS_REQUEST_INTERVAL = float(os.environ.get("TNS_REQUEST_INTERVAL", "7"))
+TNS_USER_AGENT = os.environ.get(
+    "TNS_USER_AGENT",
+    "Mozilla/5.0 (compatible; arxiv_daily_tracker/1.0; "
+    "+https://github.com/DieRingedesSaturn/arxiv_daily)",
+)
+
 SOURCE_CATEGORIES = ["BHXRB", "NSXRB", "CV", "AGN", "TDE", "QPE", "GRB", "SN", "FRB", "Other"]
 
 KEYWORDS_BROAD = [
@@ -45,5 +55,6 @@ RESEARCH_INTEREST = """
 POSTS_DIR = "./docs/posts"
 ATELS_DIR = "./docs/atels"
 STATE_FILE = os.path.join(ATELS_DIR, "state.json")
+ASTRONOTES_STATE_FILE = os.path.join(ATELS_DIR, "astronotes_state.json")
 ARXIV_STATE_FILE = os.path.join(POSTS_DIR, "state.json")
 SOURCE_MAP_FILE = os.path.join(ATELS_DIR, "source_aliases.json")

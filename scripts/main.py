@@ -5,6 +5,7 @@ ArXiv Daily Tracker - 主入口编排脚本。
     python scripts/main.py                  # 运行全部任务
     python scripts/main.py --task arxiv     # 仅运行 ArXiv
     python scripts/main.py --task atel      # 仅运行 ATel
+    python scripts/main.py --task astronotes # 仅运行 TNS AstroNotes
     python scripts/main.py --task arxiv --backfill-start 2026-08-01 --backfill-end 2026-08-10
 """
 import os
@@ -12,8 +13,12 @@ import json
 import time
 import datetime
 import argparse
+import re
 
-from config import ATELS_DIR, POSTS_DIR, STATE_FILE, ARXIV_STATE_FILE
+from config import (
+    ATELS_DIR, POSTS_DIR, STATE_FILE, ARXIV_STATE_FILE,
+    ASTRONOTES_STATE_FILE,
+)
 from utils import logger
 from arxiv_manager import (
     get_new_arxiv_papers, get_arxiv_papers_for_date, keyword_pre_filter,
@@ -22,46 +27,119 @@ from arxiv_manager import (
 from atel_manager import (
     get_latest_atel_info_from_rss, fetch_atel_detail, ai_summarize_atel,
 )
+from astronote_manager import (
+    get_astronotes_index, fetch_astronote_detail,
+    ai_summarize_astronote, astronote_id_key,
+)
 from site_generator import (
     generate_obsidian_note, update_weekly_atel,
-    update_source_atel, update_indexes,
+    update_source_atel, update_weekly_astronotes, update_indexes,
 )
+
+
+def _notify_file_path():
+    return os.environ.get("ATEL_NOTIFY_FILE", ".cache/atel_notify.json")
+
+
+def _notify_item(obj, analysis, source):
+    return {
+        "source": source,
+        "id": obj["id"],
+        "title": obj["title"],
+        "link": obj["link"],
+        "date": obj.get("date", ""),
+        "score": analysis["score"],
+        "object_name": analysis.get("object_name", "Unknown"),
+        "classification": analysis.get("classification", "Other"),
+        "summary_md": analysis["summary_md"],
+    }
+
+
+def _write_json_atomic(path, data):
+    """原子写入 JSON，避免中途失败留下半个文件。"""
+    directory = os.path.dirname(path)
+    if directory:
+        os.makedirs(directory, exist_ok=True)
+    tmp_path = f"{path}.tmp"
+    with open(tmp_path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+    os.replace(tmp_path, path)
+
+
+def _write_notify_payload(payload):
+    _write_json_atomic(_notify_file_path(), payload)
 
 
 def _save_atel_notify_payload(new_atels):
     """保存本次新增 ATel 供飞书推送步骤读取。"""
-    notify_file = os.environ.get("ATEL_NOTIFY_FILE", ".cache/atel_notify.json")
-    notify_dir = os.path.dirname(notify_file)
-    if notify_dir:
-        os.makedirs(notify_dir, exist_ok=True)
-
     payload = [
-        {
-            "id": item["obj"]["id"],
-            "title": item["obj"]["title"],
-            "link": item["obj"]["link"],
-            "date": item["obj"]["date"],
-            "score": item["analysis"]["score"],
-            "object_name": item["analysis"].get("object_name", "Unknown"),
-            "classification": item["analysis"].get("classification", "Other"),
-            "summary_md": item["analysis"]["summary_md"],
-        }
+        _notify_item(item["obj"], item["analysis"], "ATel")
         for item in new_atels
     ]
+    _write_notify_payload(payload)
 
-    with open(notify_file, "w", encoding="utf-8") as f:
-        json.dump(payload, f, ensure_ascii=False, indent=2)
+
+def _append_astronote_notify_payload(new_notes):
+    """把新增 TNS AstroNote 追加到飞书推送数据中。"""
+    notify_file = _notify_file_path()
+    existing = []
+    if os.path.exists(notify_file):
+        try:
+            with open(notify_file, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            if isinstance(data, list):
+                existing = data
+        except (OSError, ValueError):
+            existing = []
+    existing_keys = {
+        (item.get("source"), str(item.get("id")))
+        for item in existing if isinstance(item, dict)
+    }
+    for item in new_notes:
+        notify_item = _notify_item(item["obj"], item["analysis"], "TNS AstroNote")
+        key = (notify_item["source"], str(notify_item["id"]))
+        if key in existing_keys:
+            continue
+        existing.append(notify_item)
+        existing_keys.add(key)
+    _write_notify_payload(existing)
+
+
+def _collect_written_ids(pattern: str) -> set:
+    """扫描已生成的周报，获取已经写入文件的条目编号。"""
+    ids = set()
+    if not os.path.isdir(ATELS_DIR):
+        return ids
+    regex = re.compile(pattern, re.M)
+    for name in os.listdir(ATELS_DIR):
+        if not name.endswith(".md") or "-W" not in name:
+            continue
+        try:
+            with open(os.path.join(ATELS_DIR, name), "r", encoding="utf-8") as f:
+                content = f.read()
+        except OSError:
+            continue
+        for match in regex.finditer(content):
+            ids.add(match.group(1))
+    return ids
 
 
 def run_atel_task():
     """执行 ATel 同步、分析与存储任务。"""
     os.makedirs(ATELS_DIR, exist_ok=True)
-    _save_atel_notify_payload([])
+    try:
+        _save_atel_notify_payload([])
+    except Exception as error:
+        logger.warning(f"初始化飞书待推送数据失败: {error}")
 
-    if os.path.exists(STATE_FILE):
-        with open(STATE_FILE, 'r', encoding='utf-8') as f:
-            state = json.load(f)
-    else:
+    try:
+        if os.path.exists(STATE_FILE):
+            with open(STATE_FILE, 'r', encoding='utf-8') as f:
+                state = json.load(f)
+        else:
+            state = {'last_id': 0, 'pending_ids': []}
+    except Exception as error:
+        logger.error(f"读取 ATel 状态失败，使用默认状态: {error}")
         state = {'last_id': 0, 'pending_ids': []}
 
     last_id = int(state.get('last_id', 0))
@@ -74,19 +152,46 @@ def run_atel_task():
         f"正在同步 ATel (上次记录 ID: {last_id}, "
         f"待重试: {len(pending_ids)})..."
     )
-    rss_data = get_latest_atel_info_from_rss()
+    try:
+        rss_data = get_latest_atel_info_from_rss() or {}
+    except Exception as error:
+        logger.error(f"获取 ATel RSS 异常: {error}")
+        rss_data = {}
     max_rss_id = max(rss_data.keys()) if rss_data else last_id
     ids_to_process = sorted(
         pending_ids | set(range(last_id + 1, max_rss_id + 1))
     )
 
-    new_atels = []
+    written_atel_ids = {
+        int(value)
+        for value in _collect_written_ids(r'^### \[\d+\] \| ATel (\d+):')
+        if str(value).isdigit()
+    }
+    current_last = last_id
+    remaining_pending = set(pending_ids)
     failed_ids = set()
+    new_atels = []
 
     for aid in ids_to_process:
+        remaining_pending.discard(aid)
+        if aid in written_atel_ids:
+            logger.info(f"  ATel {aid} 已存在于周报，跳过重复 AI 处理。")
+            current_last = max(current_last, aid)
+            state['last_id'] = current_last
+            state['pending_ids'] = sorted(remaining_pending | failed_ids)
+            try:
+                _write_json_atomic(STATE_FILE, state)
+            except Exception as error:
+                logger.error(f"保存 ATel 状态失败: {error}")
+            continue
+
         detail = None
         for retry in range(2):
-            detail = fetch_atel_detail(aid)
+            try:
+                detail = fetch_atel_detail(aid)
+            except Exception as error:
+                logger.warning(f"抓取 ATel {aid} 异常 ({retry + 1}/2): {error}")
+                detail = None
             if detail:
                 break
             time.sleep(5)
@@ -94,28 +199,173 @@ def run_atel_task():
         if not detail:
             logger.warning(f"无法抓取 ATel {aid}，加入待重试队列。")
             failed_ids.add(aid)
-            continue
-
-        logger.info(f"  -> 分析 ATel {aid}: {detail['title'][:40]}...")
-        ans = ai_summarize_atel(detail)
-        if ans:
-            new_atels.append({'obj': detail, 'analysis': ans})
         else:
-            logger.warning(f"ATel {aid} 分析失败，加入待重试队列。")
-            failed_ids.add(aid)
+            logger.info(f"  -> 分析 ATel {aid}: {detail['title'][:40]}...")
+            try:
+                ans = ai_summarize_atel(detail)
+            except Exception as error:
+                logger.warning(f"ATel {aid} AI 分析异常: {error}")
+                ans = None
+            if ans:
+                item = {'obj': detail, 'analysis': ans}
+                try:
+                    update_weekly_atel([item])
+                except Exception as error:
+                    logger.error(f"保存 ATel {aid} 到周报失败: {error}")
+                    failed_ids.add(aid)
+                else:
+                    new_atels.append(item)
+                    try:
+                        update_source_atel([item])
+                    except Exception as error:
+                        logger.warning(
+                            f"更新 ATel {aid} 源追踪失败，周报已保存，继续处理: {error}"
+                        )
+                    try:
+                        _save_atel_notify_payload(new_atels)
+                    except Exception as error:
+                        logger.warning(f"更新飞书待推送数据失败: {error}")
+            else:
+                logger.warning(f"ATel {aid} 分析失败，加入待重试队列。")
+                failed_ids.add(aid)
 
-    if new_atels:
-        update_weekly_atel(new_atels)
-        update_source_atel(new_atels)
-        _save_atel_notify_payload(new_atels)
+        current_last = max(current_last, aid)
+        state['last_id'] = current_last
+        state['pending_ids'] = sorted(remaining_pending | failed_ids)
+        try:
+            _write_json_atomic(STATE_FILE, state)
+        except Exception as error:
+            logger.error(f"保存 ATel 状态失败: {error}")
 
-    if ids_to_process:
-        state['last_id'] = max(last_id, max(ids_to_process))
-        state['pending_ids'] = sorted(failed_ids)
-        with open(STATE_FILE, 'w', encoding='utf-8') as f:
-            json.dump(state, f, ensure_ascii=False, indent=2)
+    try:
+        update_indexes(arxiv_files_updated=False)
+    except Exception as error:
+        logger.warning(f"更新 ATel 索引失败: {error}")
 
-    update_indexes(arxiv_files_updated=False)
+
+def run_astronotes_task():
+    """执行 TNS AstroNotes 增量同步、分析与存储任务。"""
+    os.makedirs(ATELS_DIR, exist_ok=True)
+
+    try:
+        if os.path.exists(ASTRONOTES_STATE_FILE):
+            with open(ASTRONOTES_STATE_FILE, "r", encoding="utf-8") as f:
+                state = json.load(f)
+        else:
+            state = {"last_id": "", "pending_ids": []}
+    except Exception as error:
+        logger.error(f"读取 AstroNotes 状态失败，使用默认状态: {error}")
+        state = {"last_id": "", "pending_ids": []}
+
+    last_id = str(state.get("last_id", "") or "").strip()
+    pending_ids = {
+        str(nid).strip() for nid in state.get("pending_ids", [])
+        if str(nid).strip()
+    }
+
+    if not last_id and not pending_ids:
+        try:
+            notes = get_astronotes_index(max_pages=1)
+        except Exception as error:
+            logger.error(f"获取 TNS AstroNotes 列表异常: {error}")
+            notes = []
+        if not notes:
+            logger.warning("无法获取 TNS AstroNotes 列表，跳过本轮。")
+            return
+        latest = max(notes, key=lambda n: astronote_id_key(n["id"]))
+        state = {"last_id": latest["id"], "pending_ids": []}
+        try:
+            _write_json_atomic(ASTRONOTES_STATE_FILE, state)
+        except Exception as error:
+            logger.error(f"保存 AstroNotes 基线状态失败: {error}")
+        logger.info(f"首次同步 TNS AstroNotes，记录基线 ID: {latest['id']}")
+        return
+
+    last_key = astronote_id_key(last_id) if last_id else (0, 0)
+    try:
+        index_notes = (
+            get_astronotes_index(max_pages=5, stop_at_id=last_id)
+            if last_id else []
+        )
+    except Exception as error:
+        logger.error(f"获取 TNS AstroNotes 列表异常: {error}")
+        index_notes = []
+    new_ids = {
+        note["id"] for note in index_notes
+        if astronote_id_key(note["id"]) > last_key
+    }
+    ids_to_process = sorted(pending_ids | new_ids, key=astronote_id_key)
+
+    if not ids_to_process:
+        logger.info("没有新的 TNS AstroNote。")
+        return
+
+    written_note_ids = _collect_written_ids(
+        r'^### \[\d+\] \| TNS AstroNote ([\d-]+):'
+    )
+    logger.info(
+        f"正在同步 TNS AstroNotes (待处理: {len(ids_to_process)}, "
+        f"上次记录 ID: {last_id or '无'})..."
+    )
+    current_last = last_id
+    remaining_pending = set(pending_ids)
+    failed_ids = set()
+
+    for note_id in ids_to_process:
+        remaining_pending.discard(note_id)
+        if note_id in written_note_ids:
+            logger.info(f"  AstroNote {note_id} 已存在于周报，跳过重复 AI 处理。")
+        else:
+            detail = None
+            try:
+                detail = fetch_astronote_detail(note_id)
+            except Exception as error:
+                logger.warning(f"抓取 AstroNote {note_id} 异常: {error}")
+                detail = None
+            if not detail:
+                logger.warning(f"无法抓取 AstroNote {note_id}，加入待重试队列。")
+                failed_ids.add(note_id)
+            else:
+                logger.info(f"  -> 分析 AstroNote {note_id}: {detail['title'][:40]}...")
+                try:
+                    ans = ai_summarize_astronote(detail)
+                except Exception as error:
+                    logger.warning(f"AstroNote {note_id} AI 分析异常: {error}")
+                    ans = None
+                if ans:
+                    item = {"obj": detail, "analysis": ans}
+                    try:
+                        update_weekly_astronotes([item])
+                    except Exception as error:
+                        logger.error(f"保存 AstroNote {note_id} 到周报失败: {error}")
+                        failed_ids.add(note_id)
+                    else:
+                        try:
+                            _append_astronote_notify_payload([item])
+                        except Exception as error:
+                            logger.warning(f"更新 AstroNote 飞书待推送数据失败: {error}")
+                else:
+                    logger.warning(f"AstroNote {note_id} 分析失败，加入待重试队列。")
+                    failed_ids.add(note_id)
+
+        if current_last:
+            current_last = max(current_last, note_id, key=astronote_id_key)
+        else:
+            current_last = note_id
+        state["last_id"] = current_last
+        state["pending_ids"] = sorted(
+            remaining_pending | failed_ids,
+            key=astronote_id_key,
+        )
+        try:
+            _write_json_atomic(ASTRONOTES_STATE_FILE, state)
+        except Exception as error:
+            logger.error(f"保存 AstroNotes 状态失败: {error}")
+
+    try:
+        update_indexes(arxiv_files_updated=False)
+    except Exception as error:
+        logger.warning(f"更新 AstroNotes 索引失败: {error}")
 
 
 def _resolve_arxiv_target_date(papers, requested_date=None):
@@ -165,7 +415,10 @@ def run_arxiv_task(target_date=None, backfill_date=None):
 
     if not raw_papers:
         logger.info("没有发现需要分析的新论文。")
-        update_indexes(arxiv_files_updated=True)
+        try:
+            update_indexes(arxiv_files_updated=True)
+        except Exception as error:
+            logger.warning(f"更新 arXiv 索引失败: {error}")
         return
 
     target_date = _resolve_arxiv_target_date(raw_papers, target_date)
@@ -181,10 +434,15 @@ def run_arxiv_task(target_date=None, backfill_date=None):
         logger.info(f"正在使用 Lite 模型为 {len(candidates)} 篇候选论文进行初筛打分...")
         scored_successfully = []
         for p in candidates:
-            ans = ai_relevance_check(p)
             p_id = p.entry_id.replace("http://", "https://")
-            
-            if ans.get('one_sentence_summary') != "解析失败":
+            try:
+                ans = ai_relevance_check(p)
+            except Exception as error:
+                logger.warning(
+                    f"  [Failed] 论文评分异常，继续处理后续论文: {p.title[:30]}...: {error}"
+                )
+                ans = None
+            if ans and ans.get('one_sentence_summary') != "解析失败":
                 score = ans.get('score', 0)
                 scored_successfully.append({'paper': p, 'analysis': ans, 'score': score})
                 # 如果分值低，它不需要摘要，直接标记为完成
@@ -204,7 +462,13 @@ def run_arxiv_task(target_date=None, backfill_date=None):
 
             if score >= 6:
                 logger.info(f"  -> [{score}分] {p.title[:30]}...")
-                summary = ai_summarize_short(p, ans)
+                try:
+                    summary = ai_summarize_short(p, ans)
+                except Exception as error:
+                    logger.warning(
+                        f"  [Failed] 摘要生成异常，继续处理后续论文: {p.title[:30]}...: {error}"
+                    )
+                    summary = f"摘要生成失败: {error}"
                 if not summary.startswith("摘要生成失败"):
                     high_score.append({
                         'paper': p, 'analysis': ans,
@@ -220,7 +484,15 @@ def run_arxiv_task(target_date=None, backfill_date=None):
 
         # 仅在有成功解析的论文时才生成笔记
         if high_score or low_score:
-            generate_obsidian_note(high_score, low_score, target_date)
+            note_ids = {
+                item['paper'].entry_id.replace("http://", "https://")
+                for item in high_score + low_score
+            }
+            try:
+                generate_obsidian_note(high_score, low_score, target_date)
+            except Exception as error:
+                logger.error(f"生成 arXiv 日报失败，本次成功项将在下次重试: {error}")
+                finished_ids -= note_ids
         else:
             logger.warning("本次运行未产生任何成功解析的论文。")
 
@@ -228,10 +500,15 @@ def run_arxiv_task(target_date=None, backfill_date=None):
     arxiv_state['processed_ids'] = sorted(
         list(processed_ids | finished_ids), reverse=True
     )[:1000]
-    with open(ARXIV_STATE_FILE, 'w') as f:
-        json.dump(arxiv_state, f, indent=2)
+    try:
+        _write_json_atomic(ARXIV_STATE_FILE, arxiv_state)
+    except Exception as error:
+        logger.error(f"保存 arXiv 状态失败: {error}")
 
-    update_indexes(arxiv_files_updated=True)
+    try:
+        update_indexes(arxiv_files_updated=True)
+    except Exception as error:
+        logger.warning(f"更新 arXiv 索引失败: {error}")
 
 
 def _parse_cli_date(value):
@@ -285,7 +562,12 @@ def main():
         type=_parse_cli_date,
         help="历史回填结束日期 (YYYY-MM-DD，含当日)",
     )
-    parser.add_argument('--task', choices=['arxiv', 'atel', 'all'], default='all', help="执行的任务类型")
+    parser.add_argument(
+        '--task',
+        choices=['arxiv', 'atel', 'astronotes', 'all'],
+        default='all',
+        help="执行的任务类型",
+    )
     args = parser.parse_args()
 
     backfill_requested = (
@@ -304,11 +586,26 @@ def main():
             parser.error(str(error))
         return
 
+    tasks = []
     if args.task in ['atel', 'all']:
-        run_atel_task()
-
+        tasks.append(('atel', run_atel_task))
+    if args.task in ['astronotes', 'all']:
+        tasks.append(('astronotes', run_astronotes_task))
     if args.task in ['arxiv', 'all']:
-        run_arxiv_task(args.date)
+        tasks.append(('arxiv', lambda: run_arxiv_task(args.date)))
+
+    failures = []
+    for name, task_func in tasks:
+        try:
+            task_func()
+        except Exception as error:
+            logger.error(f"{name} 任务异常: {error}")
+            failures.append(name)
+
+    if failures:
+        raise RuntimeError(
+            "以下任务发生异常，但其余任务已继续执行: " + ", ".join(failures)
+        )
 
 
 if __name__ == "__main__":

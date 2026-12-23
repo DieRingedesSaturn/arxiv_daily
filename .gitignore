@@ -3,3 +3,4 @@ __pycache__/
 hotfix_summary.py
 .antigravitycli/
 .cache/
+.env

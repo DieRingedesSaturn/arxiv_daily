@@ -100,6 +100,46 @@ def update_weekly_atel(new_items: list):
             f.write(f"# ATel Weekly: {week}\n\n*Tags: #ATel*\n\n---\n\n" + new_block + old_content)
 
 
+def update_weekly_astronotes(new_items: list):
+    """按 ISO 周将新的 TNS AstroNote 条目追加到对应周报文件。"""
+    os.makedirs(ATELS_DIR, exist_ok=True)
+    weeks = {}
+    for item in new_items:
+        weeks.setdefault(get_iso_week(item['obj']['date']), []).append(item)
+
+    for week, items in weeks.items():
+        file_path = os.path.join(ATELS_DIR, f"{week}.md")
+        items.sort(key=lambda i: i['obj'].get('released', ''), reverse=True)
+
+        old_content = ""
+        if os.path.exists(file_path):
+            with open(file_path, 'r', encoding='utf-8') as f:
+                content = f.read()
+                match = re.search(r'### ', content)
+                if match:
+                    old_content = content[match.start():]
+
+        new_block = ""
+        for i in items:
+            note_id = i['obj']['id']
+            if re.search(rf'\bTNS AstroNote {re.escape(note_id)}:', old_content):
+                logger.warning(
+                    f"AstroNote {note_id} 已存在于 {week}，跳过重复写入。"
+                )
+                continue
+            note_type = i['obj'].get('note_type', '')
+            type_part = f" | **类型**: {note_type}" if note_type else ""
+            new_block += (
+                f"### [{i['analysis']['score']}] | TNS AstroNote {note_id}: "
+                f"[{i['obj']['title']}]({i['obj']['link']})\n"
+                f"- **日期**: {i['obj']['date']} | **源**: `{i['analysis'].get('object_name', 'Unknown')}`{type_part}\n\n"
+                f"{i['analysis']['summary_md']}\n\n---\n\n"
+            )
+
+        with open(file_path, 'w', encoding='utf-8') as f:
+            f.write(f"# ATel Weekly: {week}\n\n*Tags: #ATel #TNS*\n\n---\n\n" + new_block + old_content)
+
+
 # ================= ATel 源追踪 =================
 def update_source_atel(new_items: list):
     """按天体源更新/创建每个源的追踪文件。"""
