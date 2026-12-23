@@ -1,6 +1,7 @@
 # ATel 索引
 
 ## 按周汇总
+- [2026-W52](2026-W52.md)
 - [2026-W51](2026-W51.md)
 - [2026-W50](2026-W50.md)
 - [2026-W49](2026-W49.md)
@@ -103,6 +104,8 @@
 - [4U_0513-40](./sources/4U_0513-40.md) | *最新动态: ATel 17682 (16 Feb 2026)*
 
 ### CV
+- [ASASSN-17re](./sources/ASASSN-17re.md) | *最新动态: ATel 18218 (23 Dec 2026)*
+- [V0495_Cas](./sources/V0495_Cas.md) | *最新动态: ATel 18217 (22 Dec 2026)*
 - [CSS_130205:044904+050321](./sources/CSS_130205:044904+050321.md) | *最新动态: ATel 18211 (18 Dec 2026)*
 - [Gaia20bca](./sources/Gaia20bca.md) | *最新动态: ATel 18208 (16 Dec 2026)*
 - [ASASSN-18kg](./sources/ASASSN-18kg.md) | *最新动态: ATel 18207 (15 Dec 2026)*

@@ -9,23 +9,23 @@
 - **ATel 范围**: 17680 之后
 ## 最新天文简报 (ATel)
 
-### [8] | ATel 18216: [Strong optical brightening of the blazar W Comae](https://www.astronomerstelegram.org/?read=18216)
-- **日期**: 20 Dec 2026 UT | **源**: `W Comae`
+### [6] | ATel 18218: [ASASSN-17re: first reported detection of superhumps in a newly confirmed SU UMa-type dwarf nova](https://www.astronomerstelegram.org/?read=18218)
+- **日期**: 23 Dec 2026 UT | **源**: `ASASSN-17re`
 
-**爆发速递**: 德国Hans-Haffner-Sternwarte等利用0.5m CDK望远镜R波段监测发现BL Lac天体W Comae四周内增亮超1等，12月19日达13.875±0.049 mag，为2018年以来最亮。**观测短评**: 目标很亮，适合1m望远镜开展光学测光后随；建议申请Swift/XMM-Newton及射电联合观测，以追踪喷流活动。
-
----
-
-### [0] | ATel 18215: [Correction to ATel #18214 on FRB 20261015](https://www.astronomerstelegram.org/?read=18215)
-- **日期**: 20 Dec 2026 UT | **源**: `FRB 20261015`
-
-**爆发速递**: 本文是对此前关于快速射电暴FRB 20261015通报（ATel #18214）的更正，补充了该坐标位置（RA 14:45:00, Dec +22:12:00）的测量不确定度，约为3角分。**观测短评**: 该目标属于快速射电暴，与本课题组关注的黑洞X射线双星、AGN吸积及光学小望远镜跟进观测范围无关，无须申请相关设备进行后随观测。
+**爆发速递**: 利用LCOGT 1米望远镜对矮新星ASASSN-17re的最新超爆发进行了时变测光观测，首次探测到了明显的超驼峰（superhumps）调制，并测定了其超驼峰周期，证实其为SU UMa型矮新星。
+**观测短评**: 该目标是一颗激变变星（CV），当前亮度在g'=16.8至17.2等之间，非常适合我们课题组的1米光学望远镜（测光极限21等）进行后续的测光跟进。建议持续监测其超爆发的衰减过程，并开展后续的宁静期测光与时变光谱观测。
 
 ---
 
-### [0] | ATel 18214: [An FRB discovered in the FAST POP survey](https://www.astronomerstelegram.org/?read=18214)
+### [6] | ATel 18217: [Superhumps in the ongoing superoutburst of the ER UMa-like dwarf nova V0495 Cas](https://www.astronomerstelegram.org/?read=18217)
+- **日期**: 22 Dec 2026 UT | **源**: `V0495 Cas`
 
-[查看本周完整 ATel](./atels/2026-W51.md)
+**爆发速递**: 观测团队利用LCOGT 1米望远镜对矮新星V0495 Cas开展了时序光变观测，在其持续的超爆发中探测到了明显的超驼峰结构，测得超驼峰周期约为0.0760天，证实了其超爆发属性。
+**观测短评**: 该目标是一颗激变变星（CV），当前星等约15.5-15.7等，处于我们1米光学望远镜的观测能力范围内（测光极限21等）。鉴于其平台期将持续至2027年1月上旬且强烈建议后续跟进，具有良好的光学后随观测价值。
+
+---
+
+[查看本周完整 ATel](./atels/2026-W52.md)
 
 [查看所有 ATel 索引](./atels/index.md)
 
