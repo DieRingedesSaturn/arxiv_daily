@@ -51,6 +51,7 @@
 ## 爆发源追踪 (按更新日期排列)
 
 ### BHXRB
+- [Gaia_BH10](./sources/Gaia_BH10.md) | *最新动态: ATel 18220 (23 Dec 2026)*
 - [MAXI_J1750-327](./sources/MAXI_J1750-327.md) | *最新动态: ATel 18173 (1 Dec 2026)*
 - [MAXI_J1609-487](./sources/MAXI_J1609-487.md) | *最新动态: ATel 18144 (6 Nov 2026)*
 - [GX_339-4](./sources/GX_339-4.md) | *最新动态: ATel 18141 (4 Nov 2026)*
@@ -104,6 +105,7 @@
 - [4U_0513-40](./sources/4U_0513-40.md) | *最新动态: ATel 17682 (16 Feb 2026)*
 
 ### CV
+- [SDSS_J103147.99+085224.3](./sources/SDSS_J103147.99+085224.3.md) | *最新动态: ATel 18221 (23 Dec 2026)*
 - [ASASSN-17re](./sources/ASASSN-17re.md) | *最新动态: ATel 18218 (23 Dec 2026)*
 - [V0495_Cas](./sources/V0495_Cas.md) | *最新动态: ATel 18217 (22 Dec 2026)*
 - [CSS_130205:044904+050321](./sources/CSS_130205:044904+050321.md) | *最新动态: ATel 18211 (18 Dec 2026)*
