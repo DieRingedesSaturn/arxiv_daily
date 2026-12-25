@@ -9,6 +9,13 @@
 - **ATel 范围**: 17680 之后
 ## 最新天文简报 (ATel)
 
+### [6] | ATel 18222: [Fermi-LAT detection of renewed gamma-ray activity from the Flat Spectrum Radio Quasar OL 256](https://www.astronomerstelegram.org/?read=18222)
+- **日期**: 24 Dec 2026 UT | **源**: `OL 256`
+
+**爆发速递**: Fermi-LAT望远镜观测到平谱射电类星体(FSRQ) OL 256（4FGL J1036.2+2202）的伽马射线活动显著增强，日平均通量较4FGL-DR4平均值增加了20倍以上，光谱变硬。**观测短评**: 该目标属于活动星系核(AGN)，符合多波段联合观测兴趣。由于其处于高能耀发状态，鼓励开展多波段后随观测，可尝试申请Swift、XMM-Newton或空间多波段设备联合监测，但对于1米光学望远镜而言，需评估其光学星等是否在测光极限内。
+
+---
+
 ### [6] | ATel 18221: [Superhumps in the ongoing superoutburst of the dwarf nova SDSS J103147.99+085224.3](https://www.astronomerstelegram.org/?read=18221)
 - **日期**: 23 Dec 2026 UT | **源**: `SDSS J103147.99+085224.3`
 
@@ -17,13 +24,6 @@
 
 ---
 
-### [9] | ATel 18220: [XMM-Newton detection of an X-ray counterpart to the dormant black hole candidate Gaia BH10](https://www.astronomerstelegram.org/?read=18220)
-- **日期**: 23 Dec 2026 UT | **源**: `Gaia BH10`
-
-**爆发速递**: XMM-Newton望远镜通过针对休眠黑洞候选体Gaia BH10的ToO观测，成功在其0.2-12 keV能段探测到X射线对应体，并给出了相应的能谱与X射线光度。
-**观测短评**: 该目标属于黑洞X射线双星研究领域，契合课题组核心方向。文章同时报道了XMM-Newton OM的紫外测光，但由于其光学/紫外星等亮于我们1米望远镜的极限且系统处于长周期轨道，缺乏直接地面光学跟进的迫切性，无需申请额外地面观测。
-
----
 
 [查看本周完整 ATel](./atels/2026-W52.md)
 
