@@ -9,21 +9,21 @@
 - **ATel 范围**: 17680 之后
 ## 最新天文简报 (ATel)
 
-### [6] | ATel 18222: [Fermi-LAT detection of renewed gamma-ray activity from the Flat Spectrum Radio Quasar OL 256](https://www.astronomerstelegram.org/?read=18222)
-- **日期**: 24 Dec 2026 UT | **源**: `OL 256`
+### [1] | ATel 18224: [Discovery of Four Nova Candidates in M31 on Harvard Plates from 1932 and 1945](https://www.astronomerstelegram.org/?read=18224)
+- **日期**: 26 Dec 2026 UT | **源**: `M31`
 
-**爆发速递**: Fermi-LAT望远镜观测到平谱射电类星体(FSRQ) OL 256（4FGL J1036.2+2202）的伽马射线活动显著增强，日平均通量较4FGL-DR4平均值增加了20倍以上，光谱变硬。**观测短评**: 该目标属于活动星系核(AGN)，符合多波段联合观测兴趣。由于其处于高能耀发状态，鼓励开展多波段后随观测，可尝试申请Swift、XMM-Newton或空间多波段设备联合监测，但对于1米光学望远镜而言，需评估其光学星等是否在测光极限内。
-
----
-
-### [6] | ATel 18221: [Superhumps in the ongoing superoutburst of the dwarf nova SDSS J103147.99+085224.3](https://www.astronomerstelegram.org/?read=18221)
-- **日期**: 23 Dec 2026 UT | **源**: `SDSS J103147.99+085224.3`
-
-**爆发速递**: 本文报道了矮新星SDSS J103147.99+085224.3的超爆发，利用LCOGT 1米望远镜开展了多地点时间分辨光变观测，测得其超驼峰周期约为0.0997天，确认其为SU UMa型矮新星。
-**观测短评**: 该目标属于激变变星（CV），亮度约15.5等，非常适合我们课题组的1米光学望远镜进行后续跟进观测。鉴于爆发预计持续至2027年1月初，建议利用自有设备开展测光监测并上传至BHTOM平台。
+**爆发速递**: 研究人员通过对哈佛历史底片（DASCH）数字化数据的分析，在仙女座星系（M31）方向发现了四颗历史新星候选体，并确认了一例银河系前景色矮新星的历史爆发。
+**观测短评**: 本文报道的均为历史爆发事件，且目标距离遥远、已无现实的光学后随观测价值，与本组的望远镜设备和当前核心研究方向不相关，无需申请任何后续观测。
 
 ---
 
+### [1] | ATel 18223: [Thirteen Previously Unrecognized Novae in the Magellanic Clouds, 1923-1952, and Earlier Eruptions of Three Known LMC Novae](https://www.astronomerstelegram.org/?read=18223)
+- **日期**: 25 Dec 2026 UT | **源**: `Unknown`
+
+**爆发速递**: 研究人员通过分析哈佛大学数字化底片（DASCH项目），在麦哲伦星系（LMC和SMC）中新发现了13颗历史上的新星，并识别出3颗已知LMC新星的早期爆发记录。
+**观测短评**: 这些爆发均发生于上世纪中叶的历史事件，目标位于南天球且早已结束，不具备任何当代光学后随观测价值，亦无需申请任何现有望远镜进行跟进。
+
+---
 
 [查看本周完整 ATel](./atels/2026-W52.md)
 
