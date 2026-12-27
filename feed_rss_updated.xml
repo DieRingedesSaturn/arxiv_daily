@@ -13,8 +13,8 @@
     <language>zh</language>
 
     
-    <pubDate>Sat, 26 Dec 2026 13:07:39 -0000</pubDate>
-    <lastBuildDate>Sat, 26 Dec 2026 13:07:39 -0000</lastBuildDate>
+    <pubDate>Sun, 27 Dec 2026 13:21:48 -0000</pubDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:21:48 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -39,6 +39,27 @@
       
       <description>&lt;h1 id=&#34;atel-weekly-2026-w52&#34;&gt;ATel Weekly: 2026-W52&lt;/h1&gt;
 &lt;p&gt;&lt;em&gt;Tags: #ATel&lt;/em&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;1-atel-18227-a-previously-unrecognized-nova-from-1928-in-the-outskirts-of-the-lmc&#34;&gt;[1] | ATel 18227: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18227&#34;&gt;A Previously Unrecognized Nova from 1928 in the Outskirts of the LMC&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 27 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;LMCN 1928-12a&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 本文报告了通过DASCH历史底片巡天在大麦哲伦星系（LMC）外围发现的一颗历史新星（LMCN 1928-12a），其爆发时间可追溯至1928年12月。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标为1928年的历史暂现源，无当前活动性，不具备光学后随观测或申请现役设备观测的价值。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;0-atel-18226-a-probable-supernova-from-1941-in-ngc-2082&#34;&gt;[0] | ATel 18226: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18226&#34;&gt;A Probable Supernova from 1941 in NGC 2082&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 26 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;Unknown&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 研究人员通过数字化哈佛底片(DASCH)在星系NGC 2082中发现了一例可能发生于1941年的超新星候选体。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标发生于1941年且早已结束，完全不具备光学后随观测价值，与本组研究兴趣无关，无需申请任何设备观测。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;6-atel-18225-gaia19axk-first-reported-detection-of-superhumps-in-a-newly-identified-su-uma-type-dwarf-nova&#34;&gt;[6] | ATel 18225: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18225&#34;&gt;Gaia19axk: first reported detection of superhumps in a newly identified SU UMa-type dwarf nova&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 26 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;Gaia19axk&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 观测团队利用LCOGT等地面望远镜对新证认的SU UMa型矮新星Gaia19axk进行了时变测光观测，首次探测到了超包层（superhumps），确认其正处于超级爆发中。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标为激变变星，亮度在测光极限之内，具备光学后随观测价值。鉴于其正处于超级爆发且需进一步监测，可考虑调用我方1米光学望远镜开展跟进观测。&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;1-atel-18224-discovery-of-four-nova-candidates-in-m31-on-harvard-plates-from-1932-and-1945&#34;&gt;[1] | ATel 18224: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18224&#34;&gt;Discovery of Four Nova Candidates in M31 on Harvard Plates from 1932 and 1945&lt;/a&gt;&lt;/h3&gt;
 &lt;ul&gt;
@@ -89,7 +110,7 @@
 &lt;strong&gt;观测短评&lt;/strong&gt;: 该目标是一颗激变变星（CV），当前星等约15.5-15.7等，处于我们1米光学望远镜的观测能力范围内（测光极限21等）。鉴于其平台期将持续至2027年1月上旬且强烈建议后续跟进，具有良好的光学后随观测价值。&lt;/p&gt;
 &lt;hr /&gt;</description>
       <link>https://DieRingedesSaturn.github.io/arxiv_daily/atels/2026-W52/</link>
-      <pubDate>Sat, 26 Dec 2026 13:07:35 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 13:21:43 +0000</pubDate>
       <source url="https://DieRingedesSaturn.github.io/arxiv_daily/feed_rss_updated.xml">ArXiv Daily Tracker</source>
       
       <guid isPermaLink="true">https://DieRingedesSaturn.github.io/arxiv_daily/atels/2026-W52/</guid>
