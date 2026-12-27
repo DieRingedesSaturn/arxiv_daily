@@ -105,7 +105,9 @@
 - [4U_0513-40](./sources/4U_0513-40.md) | *最新动态: ATel 17682 (16 Feb 2026)*
 
 ### CV
+- [LMCN_1928-12a](./sources/LMCN_1928-12a.md) | *最新动态: ATel 18227 (27 Dec 2026)*
 - [M31](./sources/M31.md) | *最新动态: ATel 18224 (26 Dec 2026)*
+- [Gaia19axk](./sources/Gaia19axk.md) | *最新动态: ATel 18225 (26 Dec 2026)*
 - [SDSS_J103147.99+085224.3](./sources/SDSS_J103147.99+085224.3.md) | *最新动态: ATel 18221 (23 Dec 2026)*
 - [ASASSN-17re](./sources/ASASSN-17re.md) | *最新动态: ATel 18218 (23 Dec 2026)*
 - [V0495_Cas](./sources/V0495_Cas.md) | *最新动态: ATel 18217 (22 Dec 2026)*

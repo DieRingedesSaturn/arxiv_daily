@@ -9,19 +9,19 @@
 - **ATel 范围**: 17680 之后
 ## 最新天文简报 (ATel)
 
-### [1] | ATel 18224: [Discovery of Four Nova Candidates in M31 on Harvard Plates from 1932 and 1945](https://www.astronomerstelegram.org/?read=18224)
-- **日期**: 26 Dec 2026 UT | **源**: `M31`
+### [1] | ATel 18227: [A Previously Unrecognized Nova from 1928 in the Outskirts of the LMC](https://www.astronomerstelegram.org/?read=18227)
+- **日期**: 27 Dec 2026 UT | **源**: `LMCN 1928-12a`
 
-**爆发速递**: 研究人员通过对哈佛历史底片（DASCH）数字化数据的分析，在仙女座星系（M31）方向发现了四颗历史新星候选体，并确认了一例银河系前景色矮新星的历史爆发。
-**观测短评**: 本文报道的均为历史爆发事件，且目标距离遥远、已无现实的光学后随观测价值，与本组的望远镜设备和当前核心研究方向不相关，无需申请任何后续观测。
+**爆发速递**: 本文报告了通过DASCH历史底片巡天在大麦哲伦星系（LMC）外围发现的一颗历史新星（LMCN 1928-12a），其爆发时间可追溯至1928年12月。
+**观测短评**: 该目标为1928年的历史暂现源，无当前活动性，不具备光学后随观测或申请现役设备观测的价值。
 
 ---
 
-### [1] | ATel 18223: [Thirteen Previously Unrecognized Novae in the Magellanic Clouds, 1923-1952, and Earlier Eruptions of Three Known LMC Novae](https://www.astronomerstelegram.org/?read=18223)
-- **日期**: 25 Dec 2026 UT | **源**: `Unknown`
+### [0] | ATel 18226: [A Probable Supernova from 1941 in NGC 2082](https://www.astronomerstelegram.org/?read=18226)
+- **日期**: 26 Dec 2026 UT | **源**: `Unknown`
 
-**爆发速递**: 研究人员通过分析哈佛大学数字化底片（DASCH项目），在麦哲伦星系（LMC和SMC）中新发现了13颗历史上的新星，并识别出3颗已知LMC新星的早期爆发记录。
-**观测短评**: 这些爆发均发生于上世纪中叶的历史事件，目标位于南天球且早已结束，不具备任何当代光学后随观测价值，亦无需申请任何现有望远镜进行跟进。
+**爆发速递**: 研究人员通过数字化哈佛底片(DASCH)在星系NGC 2082中发现了一例可能发生于1941年的超新星候选体。
+**观测短评**: 该目标发生于1941年且早已结束，完全不具备光学后随观测价值，与本组研究兴趣无关，无需申请任何设备观测。
 
 ---
 
