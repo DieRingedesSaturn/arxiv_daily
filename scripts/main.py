@@ -243,6 +243,38 @@ def run_atel_task():
         logger.warning(f"更新 ATel 索引失败: {error}")
 
 
+def _merge_unresolved_state(state, unresolved_entries):
+    """合并无法提取编号的条目，记录次数和时间以便排查。"""
+    existing = {}
+    for item in state.get("unresolved", []):
+        if isinstance(item, dict) and item.get("fingerprint"):
+            existing[item["fingerprint"]] = dict(item)
+
+    now = datetime.datetime.now(datetime.timezone.utc).isoformat()
+    for item in unresolved_entries or []:
+        if not isinstance(item, dict):
+            continue
+        fingerprint = item.get("fingerprint")
+        if not fingerprint:
+            continue
+        if fingerprint in existing:
+            existing[fingerprint]["seen_count"] = (
+                int(existing[fingerprint].get("seen_count", 0)) + 1
+            )
+            existing[fingerprint]["last_seen"] = now
+        else:
+            record = dict(item)
+            record["seen_count"] = 1
+            record["first_seen"] = now
+            record["last_seen"] = now
+            existing[fingerprint] = record
+
+    if existing:
+        state["unresolved"] = list(existing.values())[-50:]
+    else:
+        state.pop("unresolved", None)
+
+
 def run_astronotes_task():
     """执行 TNS AstroNotes 增量同步、分析与存储任务。"""
     os.makedirs(ATELS_DIR, exist_ok=True)
@@ -264,16 +296,33 @@ def run_astronotes_task():
     }
 
     if not last_id and not pending_ids:
+        unresolved = []
         try:
-            notes = get_astronotes_index(max_pages=1)
+            notes = get_astronotes_index(max_pages=1, unresolved_out=unresolved)
         except Exception as error:
             logger.error(f"获取 TNS AstroNotes 列表异常: {error}")
             notes = []
         if not notes:
-            logger.warning("无法获取 TNS AstroNotes 列表，跳过本轮。")
+            if unresolved:
+                state = {"last_id": "", "pending_ids": []}
+                _merge_unresolved_state(state, unresolved)
+                try:
+                    _write_json_atomic(ASTRONOTES_STATE_FILE, state)
+                except Exception as error:
+                    logger.error(f"保存 AstroNotes 未解析状态失败: {error}")
+                logger.warning(
+                    f"TNS 列表未能提取有效编号，已记录 {len(unresolved)} 条未解析内容。"
+                )
+            else:
+                logger.warning("无法获取 TNS AstroNotes 列表，跳过本轮。")
             return
         latest = max(notes, key=lambda n: astronote_id_key(n["id"]))
         state = {"last_id": latest["id"], "pending_ids": []}
+        if unresolved:
+            _merge_unresolved_state(state, unresolved)
+            logger.warning(
+                f"TNS 列表有 {len(unresolved)} 条内容未能提取编号，已记录到 unresolved。"
+            )
         try:
             _write_json_atomic(ASTRONOTES_STATE_FILE, state)
         except Exception as error:
@@ -282,14 +331,30 @@ def run_astronotes_task():
         return
 
     last_key = astronote_id_key(last_id) if last_id else (0, 0)
+    unresolved = []
     try:
         index_notes = (
-            get_astronotes_index(max_pages=5, stop_at_id=last_id)
+            get_astronotes_index(
+                max_pages=5,
+                stop_at_id=last_id,
+                unresolved_out=unresolved,
+            )
             if last_id else []
         )
     except Exception as error:
         logger.error(f"获取 TNS AstroNotes 列表异常: {error}")
         index_notes = []
+
+    if unresolved:
+        _merge_unresolved_state(state, unresolved)
+        logger.warning(
+            f"TNS 列表有 {len(unresolved)} 条内容未能提取编号，已记录到 unresolved。"
+        )
+        try:
+            _write_json_atomic(ASTRONOTES_STATE_FILE, state)
+        except Exception as error:
+            logger.error(f"保存 AstroNotes 未解析状态失败: {error}")
+
     new_ids = {
         note["id"] for note in index_notes
         if astronote_id_key(note["id"]) > last_key

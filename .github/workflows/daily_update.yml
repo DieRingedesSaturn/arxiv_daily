@@ -75,6 +75,7 @@ jobs:
           GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL }}
+          TINYFISH_API_KEY: ${{ secrets.TINYFISH_API_KEY }}
           ATEL_NOTIFY_FILE: .cache/atel_notify.json
         run: |
           python scripts/main.py --task astronotes

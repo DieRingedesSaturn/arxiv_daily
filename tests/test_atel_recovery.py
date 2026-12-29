@@ -310,6 +310,38 @@ class AstroNoteTaskTests(unittest.TestCase):
             self.assertEqual(payload[0]["source"], "TNS AstroNote")
             self.assertEqual(payload[0]["id"], "2026-101")
 
+    def test_unresolved_astronote_is_recorded_without_advancing_last_id(self):
+        with TemporaryDirectory() as tmp:
+            state_file = Path(tmp) / "astronotes_state.json"
+            state_file.write_text(
+                '{"last_id": "2026-410", "pending_ids": []}',
+                encoding="utf-8",
+            )
+
+            def fake_index(max_pages=5, stop_at_id="", unresolved_out=None):
+                unresolved_out.append({
+                    "fingerprint": "abc123",
+                    "title": "AstroNote BAD",
+                    "released": "",
+                    "raw_url": "",
+                    "reason": "no_astronote_id",
+                })
+                return []
+
+            with (
+                patch.object(self.main, "ASTRONOTES_STATE_FILE", str(state_file)),
+                patch.object(self.main, "ATELS_DIR", tmp),
+                patch.object(self.main, "get_astronotes_index", side_effect=fake_index),
+                patch.object(self.main, "update_indexes"),
+            ):
+                self.main.run_astronotes_task()
+
+            state = json.loads(state_file.read_text(encoding="utf-8"))
+            self.assertEqual(state["last_id"], "2026-410")
+            self.assertEqual(len(state["unresolved"]), 1)
+            self.assertEqual(state["unresolved"][0]["fingerprint"], "abc123")
+            self.assertEqual(state["unresolved"][0]["seen_count"], 1)
+
     def test_partial_astronote_failure_keeps_success_and_retries_only_failed(self):
         with TemporaryDirectory() as tmp:
             state_file = Path(tmp) / "astronotes_state.json"

@@ -3,6 +3,7 @@ import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
+import unittest.mock
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 SCRIPTS_DIR = PROJECT_ROOT / "scripts"
@@ -50,6 +51,86 @@ DETAIL_HTML = """
 """
 
 
+TINYFISH_INDEX_TEXT = """
+Showing results 1 to 50 out of 2,533
+
+AstroNote 2026-411
+
+Type: Announcement-General
+
+Released: 2026-12-28 19:20:14
+
+Guidelines for the submission of discovery (AT) reports to the TNS
+
+Ofer Yaron, Avishay Gal-Yam (WIS)
+
+Source Group: None
+
+Abstract is truncated here…
+
+AstroNote 2026-410
+
+Type: Object/s-Data/Analysis
+
+Released: 2026-12-28 14:33:52
+
+ePESSTO+ spectroscopic classification of optical transients
+
+N. Ihanec (ING), J. Majumdar (Warsaw)
+
+Source Group: ePESSTO+
+
+Keywords: Spectroscopy, Transient, Supernova
+
+Related Objects:
+
+See object 2026apjr [ASASSN-26go]
+
+See object 2026apsn [ZTF24abchgxv]
+
+AstroNote BAD-HEADING
+"""
+
+TINYFISH_DETAIL_TEXT = """
+DRAFT
+
+2026-12-23 09:30:39
+
+Type: Object/s-Discovery/Classification
+
+Bibcode: 2026TNSAN.404....1P
+
+Independent discoveries of JWST-identified Supernova candidates
+
+Authors: V. Petrecca (INAF-OACn), F. Poidevin (IAC)
+
+Source Group: Euclid STSWG
+
+Keywords: Transient, Supernova
+
+Abstract:
+
+We report the independent discovery of 42 supernova candidates.
+
+The candidates were identified using difference image analysis.
+
+Related Objects:
+
+| Catalog | Name | Reported RA | Reported DEC |
+| --- | --- | --- | --- |
+| TNS | 2025xcm | 17:54:15.461 | +65:09:55.52 |
+| TNS | 2025xco | 17:53:52.319 | +65:11:40.96 |
+
+Related Files:
+
+| File | Comments |
+| --- | --- |
+| photometry.txt | test file |
+
+## Comments
+"""
+
+
 class AstroNoteParsingTests(unittest.TestCase):
     def test_id_key_orders_numerically(self):
         self.assertLess(
@@ -75,6 +156,57 @@ class AstroNoteParsingTests(unittest.TestCase):
         self.assertIn("Full body text.", note["body"])
         self.assertIn("MAXI J1820+070", note["related_objects"])
         self.assertIn("Test AstroNote title", note["content"])
+
+    def test_parse_tinyfish_index_and_unresolved(self):
+        unresolved = []
+        notes = astronote_manager.parse_astronote_index_text(
+            TINYFISH_INDEX_TEXT,
+            links=None,
+            unresolved_out=unresolved,
+        )
+        self.assertEqual([n["id"] for n in notes], ["2026-411", "2026-410"])
+        self.assertEqual(notes[0]["note_type"], "Announcement-General")
+        self.assertEqual(notes[0]["released"], "2026-12-28 19:20:14")
+        self.assertEqual(notes[1]["source_group"], "ePESSTO+")
+        self.assertEqual(notes[1]["related_objects"], ["2026apjr [ASASSN-26go]", "2026apsn [ZTF24abchgxv]"])
+        self.assertEqual(len(unresolved), 1)
+        self.assertEqual(unresolved[0]["reason"], "no_astronote_id")
+
+    def test_parse_tinyfish_detail(self):
+        note = astronote_manager.parse_astronote_detail_text(
+            TINYFISH_DETAIL_TEXT,
+            "2026-404",
+        )
+        self.assertEqual(note["date"], "23 Dec 2026 09:30 UTC")
+        self.assertEqual(note["title"], "Independent discoveries of JWST-identified Supernova candidates")
+        self.assertEqual(note["authors"], "V. Petrecca (INAF-OACn), F. Poidevin (IAC)")
+        self.assertEqual(note["keywords"], ["Transient", "Supernova"])
+        self.assertIn("42 supernova candidates", note["abstract"])
+        self.assertIn("difference image analysis", note["abstract"])
+        self.assertEqual(note["related_objects"], ["2025xcm", "2025xco"])
+
+    def test_fetch_tinyfish_parses_api_response(self):
+        response = unittest.mock.Mock()
+        response.status_code = 200
+        response.json.return_value = {
+            "results": [
+                {
+                    "url": "https://www.wis-tns.org/astronotes",
+                    "text": TINYFISH_INDEX_TEXT,
+                    "links": [],
+                }
+            ]
+        }
+        with (
+            patch.object(astronote_manager, "TINYFISH_API_KEY", "test-key"),
+            patch.object(astronote_manager.requests, "post", return_value=response) as post,
+        ):
+            item = astronote_manager._fetch_tinyfish("https://www.wis-tns.org/astronotes")
+
+        self.assertIn("AstroNote 2026-411", item["text"])
+        self.assertEqual(post.call_args.kwargs["headers"]["X-API-Key"], "test-key")
+        self.assertEqual(post.call_args.kwargs["json"]["ttl"], 0)
+        self.assertTrue(post.call_args.kwargs["json"]["links"])
 
     def test_weekly_astronote_write_and_idempotency(self):
         item = {

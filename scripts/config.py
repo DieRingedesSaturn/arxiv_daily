@@ -34,6 +34,10 @@ TNS_USER_AGENT = os.environ.get(
     "+https://github.com/DieRingedesSaturn/arxiv_daily)",
 )
 
+# TinyFish Fetch API（配置后 TNS AstroNotes 走 TinyFish，避免 GitHub IP 403）
+TINYFISH_API_KEY = os.environ.get("TINYFISH_API_KEY", "")
+TINYFISH_API_URL = os.environ.get("TINYFISH_API_URL", "https://api.fetch.tinyfish.ai")
+
 SOURCE_CATEGORIES = ["BHXRB", "NSXRB", "CV", "AGN", "TDE", "QPE", "GRB", "SN", "FRB", "Other"]
 
 KEYWORDS_BROAD = [
