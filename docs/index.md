@@ -9,23 +9,23 @@
 - **ATel 范围**: 17680 之后
 ## 最新天文简报 (ATel)
 
-### [1] | ATel 18227: [A Previously Unrecognized Nova from 1928 in the Outskirts of the LMC](https://www.astronomerstelegram.org/?read=18227)
-- **日期**: 27 Dec 2026 UT | **源**: `LMCN 1928-12a`
+### [0] | TNS AstroNote 2026-411: [Guidelines for the submission of discovery (AT) reports to the TNS](https://www.wis-tns.org/astronotes/astronote/2026-411)
+- **日期**: 28 Dec 2026 19:20 UTC | **源**: `Unknown` | **类型**: Announcement-General
 
-**爆发速递**: 本文报告了通过DASCH历史底片巡天在大麦哲伦星系（LMC）外围发现的一颗历史新星（LMCN 1928-12a），其爆发时间可追溯至1928年12月。
-**观测短评**: 该目标为1928年的历史暂现源，无当前活动性，不具备光学后随观测或申请现役设备观测的价值。
-
----
-
-### [0] | ATel 18226: [A Probable Supernova from 1941 in NGC 2082](https://www.astronomerstelegram.org/?read=18226)
-- **日期**: 26 Dec 2026 UT | **源**: `Unknown`
-
-**爆发速递**: 研究人员通过数字化哈佛底片(DASCH)在星系NGC 2082中发现了一例可能发生于1941年的超新星候选体。
-**观测短评**: 该目标发生于1941年且早已结束，完全不具备光学后随观测价值，与本组研究兴趣无关，无需申请任何设备观测。
+**简报要点**: 该 AstroNote 并非具体的暂现源观测报告，而是 TNS 官方发布的关于提交暂现源发现（AT）报告的最新指导方针与规范要求。
+**观测短评**: 本文仅为公告说明性质，不涉及具体的科学研究目标或可供跟进的天文爆发源，与课题组的观测研究兴趣完全无关。
 
 ---
 
-[查看本周完整 ATel](./atels/2026-W52.md)
+### [4] | ATel 18228: [Discovery of a rising Optical Transient (Mephisto J124808.96+272738) in simultaneous multi-band Photometry with the Mephisto facility](https://www.astronomerstelegram.org/?read=18228)
+- **日期**: 29 Dec 2026 UT | **源**: `Mephisto J124808.96+272738`
+
+**爆发速递**: Mephisto望远镜通过多波段巡天发现了一个正在持续变亮的新光学暂现源Mephisto J124808.96+272738，暂未分类。
+**观测短评**: 该目标亮度在我们的1米望远镜测光极限之内，具有光学后随观测价值。但由于缺乏光谱信息且暂未明确物理性质，建议首先获取光谱以确定其属性，再决定是否申请其他设备进行多波段联合观测。
+
+---
+
+[查看本周完整 ATel](./atels/2026-W53.md)
 
 [查看所有 ATel 索引](./atels/index.md)
 
