@@ -295,66 +295,47 @@ def run_astronotes_task():
         if str(nid).strip()
     }
 
-    if not last_id and not pending_ids:
-        unresolved = []
-        try:
-            notes = get_astronotes_index(max_pages=1, unresolved_out=unresolved)
-        except Exception as error:
-            logger.error(f"获取 TNS AstroNotes 列表异常: {error}")
-            notes = []
-        if not notes:
-            if unresolved:
-                state = {"last_id": "", "pending_ids": []}
-                _merge_unresolved_state(state, unresolved)
-                try:
-                    _write_json_atomic(ASTRONOTES_STATE_FILE, state)
-                except Exception as error:
-                    logger.error(f"保存 AstroNotes 未解析状态失败: {error}")
-                logger.warning(
-                    f"TNS 列表未能提取有效编号，已记录 {len(unresolved)} 条未解析内容。"
-                )
-            else:
-                logger.warning("无法获取 TNS AstroNotes 列表，跳过本轮。")
-            return
-        latest = max(notes, key=lambda n: astronote_id_key(n["id"]))
-        state = {"last_id": latest["id"], "pending_ids": []}
-        if unresolved:
-            _merge_unresolved_state(state, unresolved)
-            logger.warning(
-                f"TNS 列表有 {len(unresolved)} 条内容未能提取编号，已记录到 unresolved。"
-            )
-        try:
-            _write_json_atomic(ASTRONOTES_STATE_FILE, state)
-        except Exception as error:
-            logger.error(f"保存 AstroNotes 基线状态失败: {error}")
-        logger.info(f"首次同步 TNS AstroNotes，记录基线 ID: {latest['id']}")
-        return
-
-    last_key = astronote_id_key(last_id) if last_id else (0, 0)
+    baseline = not last_id and not pending_ids
     unresolved = []
-    try:
-        index_notes = (
-            get_astronotes_index(
-                max_pages=5,
+    index_notes = []
+    if last_id or baseline:
+        try:
+            index_notes = get_astronotes_index(
+                max_pages=1 if baseline else 5,
                 stop_at_id=last_id,
                 unresolved_out=unresolved,
             )
-            if last_id else []
-        )
-    except Exception as error:
-        logger.error(f"获取 TNS AstroNotes 列表异常: {error}")
-        index_notes = []
+        except Exception as error:
+            logger.error(f"获取 TNS AstroNotes 列表异常: {error}")
 
     if unresolved:
         _merge_unresolved_state(state, unresolved)
         logger.warning(
-            f"TNS 列表有 {len(unresolved)} 条内容未能提取编号，已记录到 unresolved。"
+            f"TNS 列表有 {len(unresolved)} 处未解析，保留原同步位置，下次重新检查。"
         )
         try:
             _write_json_atomic(ASTRONOTES_STATE_FILE, state)
         except Exception as error:
             logger.error(f"保存 AstroNotes 未解析状态失败: {error}")
 
+    if baseline:
+        if unresolved:
+            return
+        if not index_notes:
+            logger.warning("无法获取 TNS AstroNotes 列表，跳过本轮。")
+            return
+        latest = max(index_notes, key=lambda n: astronote_id_key(n["id"]))
+        state["last_id"] = latest["id"]
+        try:
+            _write_json_atomic(ASTRONOTES_STATE_FILE, state)
+        except Exception as error:
+            logger.error(f"保存 AstroNotes 基线状态失败: {error}")
+            return
+        logger.info(f"首次同步 TNS AstroNotes，记录基线 ID: {latest['id']}")
+        return
+
+    # 列表不完整时仍处理已识别条目。下次从原位重扫，按周报中的编号去重。
+    last_key = astronote_id_key(last_id) if last_id else (0, 0)
     new_ids = {
         note["id"] for note in index_notes
         if astronote_id_key(note["id"]) > last_key
@@ -372,7 +353,6 @@ def run_astronotes_task():
         f"正在同步 TNS AstroNotes (待处理: {len(ids_to_process)}, "
         f"上次记录 ID: {last_id or '无'})..."
     )
-    current_last = last_id
     remaining_pending = set(pending_ids)
     failed_ids = set()
 
@@ -413,11 +393,9 @@ def run_astronotes_task():
                     logger.warning(f"AstroNote {note_id} 分析失败，加入待重试队列。")
                     failed_ids.add(note_id)
 
-        if current_last:
-            current_last = max(current_last, note_id, key=astronote_id_key)
-        else:
-            current_last = note_id
-        state["last_id"] = current_last
+        # 仅让本轮完整列表中的新增编号推进游标，避免单独重试时跨过缺口。
+        if not unresolved and (note_id in new_ids or not last_id):
+            state["last_id"] = note_id
         state["pending_ids"] = sorted(
             remaining_pending | failed_ids,
             key=astronote_id_key,

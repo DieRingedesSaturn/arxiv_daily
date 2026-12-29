@@ -272,6 +272,54 @@ def _fingerprint(*parts) -> str:
     return hashlib.sha1(raw.encode("utf-8")).hexdigest()
 
 
+def _link_note_id(link) -> str:
+    if isinstance(link, dict):
+        link = link.get("url") or link.get("href")
+    if not isinstance(link, str):
+        return ""
+    match = re.fullmatch(
+        r"(?:https?://(?:www\.)?wis-tns\.org)?/astronotes/astronote/(\d{4}-\d+)/?(?:[?#].*)?",
+        link.strip(),
+    )
+    return match.group(1) if match else ""
+
+
+def _heading_note_id(heading: str) -> str:
+    match = re.fullmatch(r"AstroNote\s+(\d{4}-\d+)", heading)
+    if match:
+        return match.group(1)
+    # Markdown 标题的显示文字可能损坏，优先使用该标题自己的详情链接。
+    link = re.search(r"\]\(([^)]+)\)", heading)
+    return _link_note_id(link.group(1)) if link else ""
+
+
+def _recover_missing_ids(ids: list[str], link_ids: set[str]) -> None:
+    """仅当相邻编号之间的候选链接数恰好匹配缺口时，才恢复这一组编号。"""
+    candidates = link_ids.difference(ids)
+    start = 0
+    for end, note_id in enumerate(ids + [""]):
+        if not note_id and end < len(ids):
+            continue
+        if start < end:
+            upper = astronote_id_key(ids[start - 1]) if start else None
+            lower = astronote_id_key(note_id)
+            # 页首或页尾只有单侧边界，不能把正文引用的旧编号当作缺失条目。
+            gap = end - start
+            if upper and not note_id:
+                lower = (upper[0], upper[1] - gap - 1)
+            elif not upper and note_id:
+                upper = (lower[0], lower[1] + gap + 1)
+            matches = [
+                nid for nid in candidates
+                if lower < astronote_id_key(nid)
+                and (upper is None or astronote_id_key(nid) < upper)
+            ]
+            if len(matches) == gap:
+                ids[start:end] = sorted(matches, key=astronote_id_key, reverse=True)
+                candidates.difference_update(matches)
+        start = end + 1
+
+
 def parse_astronote_index_text(
     text: str,
     links=None,
@@ -279,18 +327,31 @@ def parse_astronote_index_text(
 ) -> list[dict]:
     """解析 TinyFish 返回的 AstroNotes 列表 Markdown/文本。"""
     text = (text or "").replace("\r\n", "\n")
-    heading_re = re.compile(r"(?m)^[ \t#*]*AstroNote\b[^\n]*$")
+    # TinyFish 会把侧栏附在列表之后。历史热门条目不能参与分页停止判断。
+    sections = re.split(
+        r"(?im)^[ \t#*]*(?:Most Viewed|Recent Released Tools)[ \t#*]*$", text, maxsplit=1,
+    )
+    text = sections[0]
+    heading_re = re.compile(r"(?m)^[ \t#*]*\[?AstroNote\b[^\n]*$")
     headings = list(heading_re.finditer(text))
+    labels = [m.group().strip(" \t#*") for m in headings]
+    ids = [_heading_note_id(label) for label in labels]
+    link_ids = set()
+    if links and (not ids or "" in ids):
+        link_ids = {nid for link in links if (nid := _link_note_id(link))}
+        if len(sections) > 1:
+            link_ids.difference_update(re.findall(r"\b\d{4}-\d+\b(?!-)", sections[1]))
+        _recover_missing_ids(ids, link_ids)
     notes = []
     seen = set()
 
     for idx, match in enumerate(headings):
-        raw_heading = re.sub(r"^[ \t#*]+", "", match.group(0)).strip().rstrip("*# ").strip()
-        id_match = re.match(r"^AstroNote\s+(\d{4}-\d+)\s*$", raw_heading)
+        raw_heading = labels[idx]
+        note_id = ids[idx]
         block_end = headings[idx + 1].start() if idx + 1 < len(headings) else len(text)
         block = text[match.end():block_end]
 
-        if not id_match:
+        if not note_id:
             if unresolved_out is not None:
                 unresolved_out.append({
                     "fingerprint": _fingerprint("heading", raw_heading),
@@ -301,7 +362,6 @@ def parse_astronote_index_text(
                 })
             continue
 
-        note_id = id_match.group(1)
         if note_id in seen:
             continue
         seen.add(note_id)
@@ -354,12 +414,7 @@ def parse_astronote_index_text(
             "related_objects": related_objects,
         })
 
-    if not notes and links:
-        link_ids = []
-        for link in links:
-            id_match = re.search(r"/astronotes/astronote/(\d{4}-\d+)", str(link))
-            if id_match and id_match.group(1) not in link_ids:
-                link_ids.append(id_match.group(1))
+    if not headings and text.strip():
         for note_id in link_ids:
             notes.append({
                 "id": note_id,
@@ -373,14 +428,19 @@ def parse_astronote_index_text(
                 "related_objects": [],
             })
 
-    if not notes and not headings and unresolved_out is not None and text.strip():
-        first_line = text.strip().splitlines()[0][:200]
+    # 标题整行丢失时，上面的循环不会产生未解析记录。用页面声明的条数兜底。
+    span = re.search(r"Showing results (\d[\d,]*) to (\d[\d,]*) out of", text)
+    count_mismatch = False
+    if span:
+        first, last = (int(n.replace(",", "")) for n in span.groups())
+        count_mismatch = len(notes) != last - first + 1 and all(ids)
+    if unresolved_out is not None and (count_mismatch or (not notes and not headings)):
         unresolved_out.append({
             "fingerprint": _fingerprint("page", text[:500]),
-            "title": first_line,
+            "title": text.strip().split("\n", 1)[0][:200],
             "released": "",
             "raw_url": "",
-            "reason": "no_astronote_id",
+            "reason": "incomplete_index" if count_mismatch else "no_astronote_id",
         })
 
     notes.sort(key=lambda item: astronote_id_key(item["id"]), reverse=True)
@@ -397,11 +457,13 @@ def parse_astronote_detail_text(text: str, note_id: str) -> dict | None:
         match = re.search(pattern, text, re.M)
         return match.group(1).strip() if match else ""
 
-    date_m = re.search(r"(?m)^\s*(\d{4}-\d{2}-\d{2}\s+\d{2}:\d{2}:\d{2})\s*$", text)
-    date_raw = date_m.group(1).strip() if date_m else ""
+    date_raw = _field(r"^[ \t]*(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2})[ \t]*$")
+    date_str = _format_released_date(date_raw)
+    authors = _field(r"^[ \t]*Authors:[ \t]*(.*)$")
+    if date_str == date_raw or not authors:
+        return None
     note_type = _field(r"^\s*Type:\s*(.+?)\s*$")
     bibcode = _field(r"^\s*Bibcode:\s*(.+?)\s*$")
-    authors = _field(r"^\s*Authors:\s*(.+?)\s*$")
     source_group = _field(r"^\s*Source Group:\s*(.+?)\s*$")
     keywords_line = _field(r"^\s*Keywords:\s*(.+?)\s*$")
     keywords = [] if keywords_line.lower() in ("", "none") else [
@@ -409,50 +471,30 @@ def parse_astronote_detail_text(text: str, note_id: str) -> dict | None:
     ]
 
     lines = text.splitlines()
-    authors_idx = next(
-        (i for i, line in enumerate(lines) if line.strip().startswith("Authors:")),
-        None,
-    )
-    title = ""
-    if authors_idx is not None:
-        i = authors_idx - 1
-        while i >= 0 and not lines[i].strip():
-            i -= 1
-        title_parts = []
-        while i >= 0:
-            line = lines[i].strip()
-            if not line:
-                break
-            if line.startswith(("Type:", "Bibcode:", "AstroNote", "DRAFT")) or re.match(
-                r"^\d{4}-\d{2}-\d{2}", line
-            ):
-                break
-            title_parts.append(line)
-            i -= 1
-        title = " ".join(reversed(title_parts)).strip()
-    if not title:
-        for line in lines:
-            stripped = line.strip()
-            if not stripped or stripped in ("DRAFT", "Comments", "## Comments"):
-                continue
-            if stripped.startswith((
-                "Type:", "Bibcode:", "Authors:", "Source Group:", "Keywords:",
-                "Abstract:", "Related Objects:", "Related Files:",
-            )) or re.match(r"^(AstroNote\s+\d{4}-\d+|\d{4}-\d{2}-\d{2})", stripped):
-                continue
-            title = stripped
+    authors_idx = next(i for i, line in enumerate(lines) if line.strip().startswith("Authors:"))
+    title_parts = []
+    for line in reversed(lines[:authors_idx]):
+        line = line.strip()
+        if not line and not title_parts:
+            continue
+        if not line or line.startswith(("Type:", "Bibcode:", "DRAFT", date_raw)) or re.fullmatch(
+            r"AstroNote\s+\d{4}-\d+", line
+        ):
             break
+        title_parts.append(line)
+    title = " ".join(reversed(title_parts))
     if not title:
-        title = f"AstroNote {note_id}"
+        return None
 
-    abstract = ""
-    abstract_m = re.search(r"(?m)^\s*Abstract:\s*(.*)$", text)
-    if abstract_m:
-        tail = abstract_m.group(1) + text[abstract_m.end():]
-        end_m = re.search(r"(?m)^(?:Related Objects:|Related Files:|Comments\b|## Comments\b)", tail)
-        if end_m:
-            tail = tail[:end_m.start()]
-        abstract = tail.strip()
+    abstract_m = re.search(r"(?m)^[ \t]*Abstract:", text)
+    if not abstract_m:
+        return None
+    abstract = re.split(
+        r"(?m)^[ \t]*(?:Related Objects:|Related Files:|(?:## )?Comments\b)",
+        text[abstract_m.end():], maxsplit=1,
+    )[0].strip()
+    if not abstract:
+        return None
 
     related_objects = []
     related_m = re.search(
@@ -475,7 +517,6 @@ def parse_astronote_detail_text(text: str, note_id: str) -> dict | None:
                 continue
             related_objects.append(name)
 
-    date_str = _format_released_date(date_raw)
     content = "\n".join([
         f"Title: {title}",
         f"Type: {note_type}",
@@ -557,6 +598,16 @@ def get_astronotes_index(
             break
 
     notes.sort(key=lambda item: astronote_id_key(item["id"]), reverse=True)
+    if notes and stop_key and astronote_id_key(notes[-1]["id"]) > stop_key:
+        # 后续页请求失败或达到翻页上限，当前批次还没有覆盖到上次同步的位置。
+        logger.warning(f"AstroNotes 翻页未到达上次同步位置 {stop_at_id}。")
+        if unresolved_out is not None:
+            unresolved_out.append({
+                "fingerprint": _fingerprint("pagination", stop_at_id),
+                "title": f"未到达 {stop_at_id}",
+                "raw_url": url,
+                "reason": "incomplete_pagination",
+            })
     return notes
 
 

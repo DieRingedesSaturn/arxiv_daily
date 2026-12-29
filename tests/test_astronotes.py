@@ -1,3 +1,4 @@
+import json
 import sys
 import unittest
 from pathlib import Path
@@ -10,6 +11,7 @@ SCRIPTS_DIR = PROJECT_ROOT / "scripts"
 sys.path.insert(0, str(SCRIPTS_DIR))
 
 import astronote_manager
+import main
 import site_generator
 
 
@@ -185,6 +187,96 @@ class AstroNoteParsingTests(unittest.TestCase):
         self.assertIn("difference image analysis", note["abstract"])
         self.assertEqual(note["related_objects"], ["2025xcm", "2025xco"])
 
+    def test_tinyfish_sidebar_does_not_stop_pagination(self):
+        pages = [
+            {"text": "AstroNote 2026-413\n## Most Viewed\nAstroNote 2020-70",
+             "links": ["/astronotes/astronote/2020-70"]},
+            {"text": "AstroNote 2026-412\nAstroNote 2026-411\n"
+                     "## Recent Released Tools\nAstroNote 2026-315"},
+        ]
+        unresolved = []
+        with (
+            patch.object(astronote_manager, "TINYFISH_API_KEY", "test-key"),
+            patch.object(astronote_manager, "_fetch_tinyfish", side_effect=pages) as fetch,
+        ):
+            notes = astronote_manager.get_astronotes_index(
+                stop_at_id="2026-411", unresolved_out=unresolved,
+            )
+        self.assertEqual(fetch.call_count, 2)
+        self.assertTrue(fetch.call_args.args[0].endswith("?page=1"))
+        self.assertEqual([item["id"] for item in notes], ["2026-413", "2026-412", "2026-411"])
+        self.assertEqual(unresolved, [])
+
+    def test_partial_pagination_reports_gap(self):
+        unresolved = []
+        with (
+            patch.object(astronote_manager, "TINYFISH_API_KEY", "test-key"),
+            patch.object(astronote_manager, "_fetch_tinyfish",
+                         side_effect=[{"text": "AstroNote 2026-413"}, None]),
+        ):
+            notes = astronote_manager.get_astronotes_index(
+                stop_at_id="2026-411", unresolved_out=unresolved,
+            )
+        self.assertEqual([item["id"] for item in notes], ["2026-413"])
+        self.assertEqual(unresolved[0]["reason"], "incomplete_pagination")
+
+    def test_mixed_headings_recover_only_matching_links(self):
+        unresolved = []
+        notes = astronote_manager.parse_astronote_index_text(
+            "AstroNote 2026-414\n[AstroNote BAD](/astronotes/astronote/2026-413)\n"
+            "AstroNote BAD\nRecovered title\nAstroNote 2026-411\n"
+            "## Most Viewed\nAstroNote 2020-70",
+            links=["https://www.wis-tns.org/astronotes/astronote/2026-412",
+                   "/astronotes/astronote/2020-70", "/astronotes/astronote/2026-378"],
+            unresolved_out=unresolved,
+        )
+        self.assertEqual([n["id"] for n in notes], ["2026-414", "2026-413", "2026-412", "2026-411"])
+        self.assertEqual(notes[2]["title"], "Recovered title")
+        self.assertEqual(unresolved, [])
+
+    def test_ambiguous_links_do_not_fill_missing_heading(self):
+        unresolved = []
+        notes = astronote_manager.parse_astronote_index_text(
+            "AstroNote 2026-414\nAstroNote BAD\nAstroNote 2026-411",
+            links=["/astronotes/astronote/2026-412", "/astronotes/astronote/2026-413"],
+            unresolved_out=unresolved,
+        )
+        self.assertEqual([n["id"] for n in notes], ["2026-414", "2026-411"])
+        self.assertEqual(unresolved[0]["reason"], "no_astronote_id")
+
+    def test_only_adjacent_link_can_recover_last_heading(self):
+        for links, expected in (
+            (["/astronotes/astronote/2020-70"], ["2026-413"]),
+            (["/astronotes/astronote/2020-70", "/astronotes/astronote/2026-412"],
+             ["2026-413", "2026-412"]),
+        ):
+            with self.subTest(links=links):
+                unresolved = []
+                notes = astronote_manager.parse_astronote_index_text(
+                    "AstroNote 2026-413\nAstroNote BAD", links, unresolved,
+                )
+                self.assertEqual([n["id"] for n in notes], expected)
+                self.assertEqual(len(unresolved), 2 - len(expected))
+
+    def test_detect_missing_row_without_heading(self):
+        unresolved = []
+        astronote_manager.parse_astronote_index_text(
+            "Showing results 1 to 3 out of 300\nAstroNote 2026-413\nAstroNote 2026-411",
+            unresolved_out=unresolved,
+        )
+        self.assertEqual(unresolved[0]["reason"], "incomplete_index")
+
+    def test_reject_invalid_tinyfish_detail(self):
+        for text in (
+            "403 Forbidden\nAccess denied", "Please sign in", TINYFISH_INDEX_TEXT,
+            TINYFISH_DETAIL_TEXT.replace("2026-12-23", "2026-02-31"),
+            TINYFISH_DETAIL_TEXT.replace("V. Petrecca (INAF-OACn), F. Poidevin (IAC)", ""),
+            TINYFISH_DETAIL_TEXT.replace("Independent discoveries of JWST-identified Supernova candidates", ""),
+            TINYFISH_DETAIL_TEXT.split("Abstract:")[0] + "Abstract:\n\nRelated Objects:\n| TNS | foo |",
+        ):
+            with self.subTest(text=text):
+                self.assertIsNone(astronote_manager.parse_astronote_detail_text(text, "2026-404"))
+
     def test_fetch_tinyfish_parses_api_response(self):
         response = unittest.mock.Mock()
         response.status_code = 200
@@ -232,6 +324,74 @@ class AstroNoteParsingTests(unittest.TestCase):
             content = weekly.read_text(encoding="utf-8")
             self.assertEqual(content.count("TNS AstroNote 2026-100:"), 1)
             self.assertIn("TNS AstroNote 2026-100", content)
+
+
+class AstroNoteSyncTests(unittest.TestCase):
+    def test_rescan_missing_id_and_retry_invalid_detail_without_duplicates(self):
+        partial = {"text": "AstroNote 2026-405\nAstroNote BAD\nAstroNote 2026-403"}
+        complete = {"text": partial["text"].replace("BAD", "2026-404")}
+        responses = [
+            partial, {"text": TINYFISH_DETAIL_TEXT.replace(".404.", ".405.")},
+            complete, {"text": "403 Forbidden\nAccess denied"},
+            complete, {"text": TINYFISH_DETAIL_TEXT},
+        ]
+        with TemporaryDirectory() as tmp:
+            state = Path(tmp) / "astronotes_state.json"
+            notify = Path(tmp) / "notify.json"
+            weekly = Path(tmp) / "2026-W52.md"
+            state.write_text('{"last_id":"2026-403", "pending_ids":[]}', encoding="utf-8")
+            with (
+                patch.object(main, "ASTRONOTES_STATE_FILE", str(state)),
+                patch.object(main, "ATELS_DIR", tmp),
+                patch.object(site_generator, "ATELS_DIR", tmp),
+                patch.dict("os.environ", {"ATEL_NOTIFY_FILE": str(notify)}),
+                patch.object(astronote_manager, "TINYFISH_API_KEY", "test-key"),
+                patch.object(astronote_manager, "_fetch_tinyfish", side_effect=responses),
+                patch.object(main, "ai_summarize_astronote",
+                             return_value={"score": 7, "summary_md": "test"}) as analyze,
+                patch.object(main, "update_indexes"),
+            ):
+                main.run_astronotes_task()
+                self.assertEqual(json.loads(state.read_text())["last_id"], "2026-403")
+                self.assertIn("TNS AstroNote 2026-405:", weekly.read_text())
+
+                main.run_astronotes_task()
+                self.assertEqual(json.loads(state.read_text())["pending_ids"], ["2026-404"])
+                self.assertEqual(analyze.call_count, 1)
+                self.assertNotIn("2026-404", weekly.read_text())
+                self.assertEqual([n["id"] for n in json.loads(notify.read_text())], ["2026-405"])
+
+                main.run_astronotes_task()
+                final = json.loads(state.read_text())
+                self.assertEqual(final["last_id"], "2026-405")
+                self.assertEqual(final["pending_ids"], [])
+                self.assertEqual([c.args[0]["id"] for c in analyze.call_args_list],
+                                 ["2026-405", "2026-404"])
+                for note_id in ("2026-404", "2026-405"):
+                    self.assertEqual(weekly.read_text().count(f"TNS AstroNote {note_id}:"), 1)
+                self.assertEqual([n["id"] for n in json.loads(notify.read_text())],
+                                 ["2026-405", "2026-404"])
+
+    def test_incomplete_first_page_defers_baseline(self):
+        incomplete = {"text": "AstroNote 2026-405\nAstroNote BAD"}
+        complete = {"text": "AstroNote 2026-405\nAstroNote 2026-404"}
+        with (
+            TemporaryDirectory() as tmp,
+            patch.object(main, "ATELS_DIR", tmp),
+            patch.object(main, "ASTRONOTES_STATE_FILE", str(Path(tmp) / "state.json")),
+            patch.object(astronote_manager, "TINYFISH_API_KEY", "test-key"),
+            patch.object(astronote_manager, "_fetch_tinyfish",
+                         side_effect=[incomplete, incomplete, complete]),
+            patch.object(main, "fetch_astronote_detail") as detail,
+        ):
+            state = Path(tmp) / "state.json"
+            main.run_astronotes_task()
+            main.run_astronotes_task()
+            self.assertEqual(json.loads(state.read_text())["last_id"], "")
+            self.assertEqual(json.loads(state.read_text())["unresolved"][0]["seen_count"], 2)
+            main.run_astronotes_task()
+            self.assertEqual(json.loads(state.read_text())["last_id"], "2026-405")
+            detail.assert_not_called()
 
 
 if __name__ == "__main__":
