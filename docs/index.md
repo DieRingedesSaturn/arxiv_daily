@@ -9,21 +9,21 @@
 - **ATel 范围**: 17680 之后
 ## 最新天文简报 (ATel)
 
-### [0] | TNS AstroNote 2026-411: [Guidelines for the submission of discovery (AT) reports to the TNS](https://www.wis-tns.org/astronotes/astronote/2026-411)
-- **日期**: 28 Dec 2026 19:20 UTC | **源**: `Unknown` | **类型**: Announcement-General
+### [4] | TNS AstroNote 2026-413: [ePESSTO+ spectroscopic classification of optical transients](https://www.wis-tns.org/astronotes/astronote/2026-413)
+- **日期**: 30 Dec 2026 14:19 UTC | **源**: `ePESSTO+` | **类型**: Object/s-Discovery/Classification
 
-**简报要点**: 该 AstroNote 并非具体的暂现源观测报告，而是 TNS 官方发布的关于提交暂现源发现（AT）报告的最新指导方针与规范要求。
-**观测短评**: 本文仅为公告说明性质，不涉及具体的科学研究目标或可供跟进的天文爆发源，与课题组的观测研究兴趣完全无关。
+**简报要点**: ePESSTO+ 团队利用 ESO NTT 望远镜对多个光学暂现源进行了光谱分类，其中包括两颗 Ia 型超新星、一颗 Iax 型超新星以及一颗激变变星 (CV)。**观测短评**: 该通告包含一颗激变变星分类，虽然本课题组主要关注高能吸积与暂现源，但该 CV 目标或可评估其是否适合利用本台 1m 光学望远镜进行常规跟进。
+
+---
+
+### [3] | TNS AstroNote 2026-412: [UBC Southern Observatory photometric follow-up of selected transients (2026 Dec 25-28)](https://www.wis-tns.org/astronotes/astronote/2026-412)
+- **日期**: 30 Dec 2026 13:51 UTC | **源**: `UBC Thunderbird South` | **类型**: Object/s-Data/Analysis
+
+**简报要点**: UBC南方天文台利用0.5米望远镜对多个光学暂现源（包括AT 2026afvu和AT 2026ahvu等）进行了B、V、R、I波段的光学测光监测与数据发布。
+**观测短评**: 本文仅为常规的小型望远镜光学测光后随报告，未明确具体暂现源物理属性，与本课题组核心的吸积物理及高能天体物理研究相关性较低，不建议重点跟进。
 
 ---
 
-### [4] | ATel 18228: [Discovery of a rising Optical Transient (Mephisto J124808.96+272738) in simultaneous multi-band Photometry with the Mephisto facility](https://www.astronomerstelegram.org/?read=18228)
-- **日期**: 29 Dec 2026 UT | **源**: `Mephisto J124808.96+272738`
-
-**爆发速递**: Mephisto望远镜通过多波段巡天发现了一个正在持续变亮的新光学暂现源Mephisto J124808.96+272738，暂未分类。
-**观测短评**: 该目标亮度在我们的1米望远镜测光极限之内，具有光学后随观测价值。但由于缺乏光谱信息且暂未明确物理性质，建议首先获取光谱以确定其属性，再决定是否申请其他设备进行多波段联合观测。
-
----
 
 [查看本周完整 ATel](./atels/2026-W53.md)
 
