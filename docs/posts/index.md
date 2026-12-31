@@ -1,5 +1,6 @@
 # ArXiv 目录
 
+- [2026-12-31](Arxiv_Summary_2026-12-31.md)
 - [2026-12-30](Arxiv_Summary_2026-12-30.md)
 - [2026-12-29](Arxiv_Summary_2026-12-29.md)
 - [2026-12-25](Arxiv_Summary_2026-12-25.md)
