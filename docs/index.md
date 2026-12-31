@@ -9,21 +9,21 @@
 - **ATel 范围**: 17680 之后
 ## 最新天文简报 (ATel)
 
-### [4] | TNS AstroNote 2026-413: [ePESSTO+ spectroscopic classification of optical transients](https://www.wis-tns.org/astronotes/astronote/2026-413)
-- **日期**: 30 Dec 2026 14:19 UTC | **源**: `ePESSTO+` | **类型**: Object/s-Discovery/Classification
+### [0] | TNS AstroNote 2026-415: [Spectroscopic Classifications of WFST Transients with ARC 3.5-m/KOSMOS](https://www.wis-tns.org/astronotes/astronote/2026-415)
+- **日期**: 31 Dec 2026 10:38 UTC | **源**: `WFST` | **类型**: Object/s-Discovery/Classification
 
-**简报要点**: ePESSTO+ 团队利用 ESO NTT 望远镜对多个光学暂现源进行了光谱分类，其中包括两颗 Ia 型超新星、一颗 Iax 型超新星以及一颗激变变星 (CV)。**观测短评**: 该通告包含一颗激变变星分类，虽然本课题组主要关注高能吸积与暂现源，但该 CV 目标或可评估其是否适合利用本台 1m 光学望远镜进行常规跟进。
-
----
-
-### [3] | TNS AstroNote 2026-412: [UBC Southern Observatory photometric follow-up of selected transients (2026 Dec 25-28)](https://www.wis-tns.org/astronotes/astronote/2026-412)
-- **日期**: 30 Dec 2026 13:51 UTC | **源**: `UBC Thunderbird South` | **类型**: Object/s-Data/Analysis
-
-**简报要点**: UBC南方天文台利用0.5米望远镜对多个光学暂现源（包括AT 2026afvu和AT 2026ahvu等）进行了B、V、R、I波段的光学测光监测与数据发布。
-**观测短评**: 本文仅为常规的小型望远镜光学测光后随报告，未明确具体暂现源物理属性，与本课题组核心的吸积物理及高能天体物理研究相关性较低，不建议重点跟进。
+**简报要点**: 本篇 AstroNote 报道了利用 APO 3.5米望远镜上的 KOSMOS 光谱仪对四个来自 WFST 的暂现源进行的体光谱分类结果，包含一例 Ia 型超新星、一例 I 型超亮超新星、一例 II 型超新星以及一例 Ib 型超新星。
+**观测短评**: 报道的目标均为经典超新星，不属于本课题组重点关注的黑洞X射线双星、活动星系核、TDE或QPE等吸积物理范畴，且缺乏适合本组1米光学望远镜的具体跟进价值，相关性较低。
 
 ---
 
+### [1] | TNS AstroNote 2026-414: [ATLAS26ptb (AT2026atin): discovery of a candidate SN in ESO 111- G 010 (67 Mpc)](https://www.wis-tns.org/astronotes/astronote/2026-414)
+- **日期**: 30 Dec 2026 20:06 UTC | **源**: `AT2026atin` | **类型**: Object/s-Discovery/Classification
+
+**简报要点**: 本篇 AstroNote 报告了由 ATLAS 巡天项目在星系 ESO 111- G 010 中发现的一颗候选超新星暂现源 AT2026atin (ATLAS26ptb)，距离约为 67 Mpc，发现时星等约 17.02 等。观测者鼓励对该目标进行光谱分类和后续观测。
+**观测短评**: 该目标为常规超新星，不属于课题组重点关注的黑洞X射线双星、AGN吸积、TDE或QPE等核心研究范畴，相关性较低，暂无须使用组内设备跟进。
+
+---
 
 [查看本周完整 ATel](./atels/2026-W53.md)
 
