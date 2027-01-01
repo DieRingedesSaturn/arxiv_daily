@@ -13,8 +13,8 @@
     <language>zh</language>
 
     
-    <pubDate>Thu, 31 Dec 2026 14:38:11 -0000</pubDate>
-    <lastBuildDate>Thu, 31 Dec 2026 14:38:11 -0000</lastBuildDate>
+    <pubDate>Fri, 01 Jan 2027 15:05:00 -0000</pubDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:05:00 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -30,6 +30,164 @@
     
 
     
+    
+    <item>
+      <title>arXiv Daily: 2027-01-01</title>
+      
+      
+      
+      
+      <description>&lt;h1 id=&#34;arxiv-daily-2027-01-01&#34;&gt;arXiv Daily: 2027-01-01&lt;/h1&gt;
+&lt;p&gt;&lt;em&gt;Tags: #arXiv #Astrophysics&lt;/em&gt;&lt;/p&gt;
+&lt;h2 id=&#34;8&#34;&gt;重点关注 (8篇)&lt;/h2&gt;
+&lt;h3 id=&#34;9-producing-repeating-partial-tdes-and-stellar-emris-in-nuclear-star-clusters-long-term-orbital-evolution-with-two-body-relaxation-and-dynamical-tides&#34;&gt;[9] | &lt;a href=&#34;https://arxiv.org/abs/2612.49562v1&#34;&gt;Producing Repeating Partial TDEs and Stellar EMRIs in Nuclear Star Clusters: Long-Term Orbital Evolution with Two-body Relaxation and Dynamical Tides&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Authors&lt;/strong&gt;: Tu Guo, Dong Lai et al.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;研究了核星团中恒星在超大质量黑洞作用下的长期轨道演化，探讨了重复部分潮汐撕裂事件与极端质量比旋近的产生机制。&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;研究背景&lt;/strong&gt;: 恒星若掠过超大质量黑洞（SMBH）的潮汐半径则可能被完全破坏形成TDE，若近心距适中则可能存活并产生重复部分潮汐弥散事件（rpTDEs）。此前关于潮汐作用如何影响rpTDEs的发生率与观测特征尚不明确。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;数据方法&lt;/strong&gt;: 本文开发了一个代数映射模型，用于研究核星团中高度偏心轨道恒星的长期演化，重点考虑了双体弛豫与动力学潮汐的共同影响。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;核心结论&lt;/strong&gt;: 研究发现，初始周期大于数百年的恒星演化为rpTDEs，而小于数十年的主要演化为极端质量比旋近（EMRIs）。考虑潮汐加热导致的恒星膨胀后，原本注定成为EMRIs的系统最终也会通过质量丢失或转移转化为rpTDEs。这表明短周期rpTDEs前身星经历了显著的长期潮汐加热，其结构异于常态主序星。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;9-an-improved-approximation-to-inner-radii-of-accretion-disks&#34;&gt;[9] | &lt;a href=&#34;https://arxiv.org/abs/2612.50462v1&#34;&gt;An improved approximation to inner radii of accretion disks&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Authors&lt;/strong&gt;: Aishee Chakraborty, Andrzej Niedzwiecki, Andrzej A. Zdziarski et al.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;本文推导了考虑广义相对论效应的吸积盘内边界半径修正公式，用于提升黑洞X射线双星能谱拟合的准确性。&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;研究背景&lt;/strong&gt;: 在拟合吸积双星的X射线光谱时，天文学家常用忽略零应力内边界条件的非相对论黑体盘模型（如diskbb）来估算内盘半径，进而推断中心致密天体的质量或自旋。然而，以往由Kubota等人提出的经典修正因子忽略了广义相对论效应，导致后续推导的质量和自旋存在偏差。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;数据方法&lt;/strong&gt;: 本研究通过将一组先进的广义相对论吸积盘光谱利用diskbb模型进行拟合，对传统方法进行了重新审视与校准，推导出一套全新的、考虑了观测视角依赖关系的精确修正公式。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;核心结论&lt;/strong&gt;: 该研究指出并纠正了此前广泛使用的内盘半径修正因子的不准确性，提供了更精确的视角依赖修正公式。这将显著提升利用X射线光谱测量黑洞质量与自旋的准确性，完善了强引力场下的吸积盘物理图像。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;8-multi-wavelength-view-of-3c-279-during-the-2017-2018-eht-campaigns-including-an-unprecedented-gamma-ray-flare&#34;&gt;[8] | &lt;a href=&#34;https://arxiv.org/abs/2612.50173v1&#34;&gt;Multi-wavelength view of 3C 279 during the 2017-2018 EHT campaigns, including an unprecedented &lt;span class=&#34;arithmatex&#34;&gt;\(\gamma\)&lt;/span&gt;-ray flare&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Authors&lt;/strong&gt;: Ermes Aviano (for the EHT-MWL Science Working Group, the EHT, Fermi-LAT et al. | &lt;strong&gt;Targets&lt;/strong&gt;: 3C 279&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;本文利用多波段观测研究了活动星系核3C 279在2017-2018年EHT观测期间的喷流与耀发活动。&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;研究背景&lt;/strong&gt;: 平谱射电类星体 3C 279 是事件视界望远镜（EHT）的重要观测目标。为了理解其极端射电至甚高能伽马射线辐射机制，迫切需要联合多波段观测揭示其内喷流在视界尺度上的动力学演化。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;数据方法&lt;/strong&gt;: 本工作结合了 2017 和 2018 年 EHT 在 230 GHz 的微角秒级高分辨率观测，以及覆盖射电到甚高能伽马射线的准同时多波段数据，并应用湍流极端多区（TEMZ）模型对多变辐射进行了理论模拟与解释。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;核心结论&lt;/strong&gt;: 2017 年 EHT 解析出日变标度的多成分内核喷流，伴随罕见光学耀发与 GeV 活动；2018 年则捕捉到一个在 EHT 观测前达到峰值的空前伽马射线耀发。研究探讨了激波与磁重联机制，深化了对活动星系核喷流高能辐射起源的理解。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;8-the-launch-zone-of-a-quasar-outflow-spatially-resolved-gas-dynamics-down-to-01pc-at-zsim3&#34;&gt;[8] | &lt;a href=&#34;https://arxiv.org/abs/2612.50574v1&#34;&gt;The Launch Zone of a Quasar Outflow: Spatially Resolved Gas Dynamics Down to 0.1~pc at &lt;span class=&#34;arithmatex&#34;&gt;\(z\sim3\)&lt;/span&gt;&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Authors&lt;/strong&gt;: GRAVITY+ Collaboration, :, K. Abd El Dayem et al. | &lt;strong&gt;Targets&lt;/strong&gt;: J0351-1219&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;利用VLTI/GRAVITY+干涉观测高红移类星体J0351-1219，空间解析了其0.1秒差距尺度上的宽线区与窄线区气体动力学，揭示了类星体外流的起飞区与吸积盘风的连续过渡。&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;研究背景&lt;/strong&gt;: 阐明高光度类星体如何在其内部吸积区驱动星系尺度外流，长期受限于传统空间分辨率。解析宇宙正午时期类星体外流的起飞区，对理解黑洞反馈至关重要。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;数据方法&lt;/strong&gt;: 本文利用VLTI/GRAVITY+干涉测量技术，对&lt;span class=&#34;arithmatex&#34;&gt;\(z=3.30\)&lt;/span&gt;的类星体J0351-1219进行观测，将窄线区气体分辨率推进至秒差距、宽带线区推进至0.1秒差距，并结合动力学模型对[O III]气体进行联合拟合。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;核心结论&lt;/strong&gt;: 研究解析出一个致密旋转盘与一个非对称双锥形外流共存的系统，证实外流在1.3 pc处由盘风驱动。测量得到黑洞质量及高爱丁顿比，发现标准&lt;span class=&#34;arithmatex&#34;&gt;\(\alpha\)&lt;/span&gt;盘模型受限，而质量流率与吸积率相当，彰显了GRAVITY+直接绘制类星体反馈的能力。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;7-signatures-of-rotating-magnetic-flux-tubes-in-the-inner-jet-of-m-87&#34;&gt;[7] | &lt;a href=&#34;https://arxiv.org/abs/2612.50441v1&#34;&gt;Signatures of rotating magnetic flux tubes in the inner jet of M 87&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Authors&lt;/strong&gt;: V. A. Makeev (MPIfR), J. -S. Kim (MPIfR), A. P. Lobanov (MPIfR) et al. | &lt;strong&gt;Targets&lt;/strong&gt;: M 87&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;本文利用VLBA观测分析了M87星系内喷流的时变结构，探讨了其与吸积盘磁场动力学及喷流速度结构的关联。&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;研究背景&lt;/strong&gt;: 揭示相对论性喷流内区结构演化，对于理解喷流动力学与吸积流的物理联系至关重要，M87星系是研究这一机制的理想天体。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;数据方法&lt;/strong&gt;: 研究团队利用贝叶斯成像软件 resolve，对2007年至2008年期间 43 GHz VLBA 的 28 个历元观测数据进行了重构分析，高精度追踪 M87 喷流内区的时变结构。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;核心结论&lt;/strong&gt;: 发现了两个周期约为 390 天的振荡扰动及两个反向旋转的螺旋状发射模式。研究提出，慢速模式对应锚定于吸积盘约 &lt;span class=&#34;arithmatex&#34;&gt;\(30\,r_{\rm g}\)&lt;/span&gt; 处的旋转磁通量管，快速模式源于下落区约 &lt;span class=&#34;arithmatex&#34;&gt;\(3\)&lt;/span&gt;-&lt;span class=&#34;arithmatex&#34;&gt;\(6\,r_{\rm g}\)&lt;/span&gt; 处，表明吸积盘磁场动力学驱动了喷流的相干扰动与速度分层结构。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;7-a-variability-metric-pipeline-for-agn-studies&#34;&gt;[7] | &lt;a href=&#34;https://arxiv.org/abs/2611.33435v2&#34;&gt;A Variability Metric Pipeline for AGN studies&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Authors&lt;/strong&gt;: Diego Mart\&#39;inez Collipal (UdeC), Swayamtrupta Panda (NOIRLab) et al.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;开发了一个基于Python的活动星系核（AGN）光变分析流程，利用ZTF数据进行大规模时标统计与分类研究。&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;研究背景&lt;/strong&gt;: 活动星系核（AGN）的光变呈现出高度的多样性，能够深入探测吸积物理及超大质量黑洞与其环境的相互作用。面对日益庞大的时域天文数据集，开发可扩展的自动化分析技术已成为当前大视场时域巡天研究的关键需求。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;数据方法&lt;/strong&gt;: 本研究开发了一个基于Python的光变特征指标分析流水线，并将其应用于茨威基瞬变设施（ZTF）观测的14061个近邻AGN（&lt;span class=&#34;arithmatex&#34;&gt;\(z\lesssim 0.09\)&lt;/span&gt;）样本中。结合WISE红外测光数据，并利用UMAP降维算法对多维光变指标进行聚类分析。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;核心结论&lt;/strong&gt;: 研究表明，振幅指标与时间指标（如&lt;span class=&#34;arithmatex&#34;&gt;\(\eta\)&lt;/span&gt;）互为补充，其中&lt;span class=&#34;arithmatex&#34;&gt;\(\eta\)&lt;/span&gt;可有效追踪AGN活动强度。I型与II型AGN的光变模式高度重合，暗示可能存在分类偏差。聚类分析成功筛选出包含极端变源和变脸AGN的高振幅候选体，该流水线具备向鲁宾天文台LSST等未来巡天推广的可扩展性。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;6-doppler-induced-photometric-variability-in-unequal-mass-binaries-and-galactic-centre-objects-as-its-limiting-case&#34;&gt;[6] | &lt;a href=&#34;https://arxiv.org/abs/2612.50319v1&#34;&gt;Doppler-induced photometric variability in unequal-mass binaries and Galactic centre objects as its limiting case&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Authors&lt;/strong&gt;: Jakub Vysko\v{c}il, Michal Zaja\v{c}ek, Petr Kurf\&#34;urst et al. | &lt;strong&gt;Targets&lt;/strong&gt;: Cen X-3, S2&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;研究了双星及银心天体中由相对论多普勒辐射增强引起的测光变率，探讨其在寻找休眠黑洞双星中的应用。&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;研究背景&lt;/strong&gt;: 天体物理源的径向运动会通过相对论多普勒聚束效应改变其观测到的光谱能量分布并产生光变。该研究旨在探究双星及超大质量黑洞轨道天体中多普勒致光变波长依赖性，探索其在识别休眠黑洞双星候选体方面的潜力。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;数据方法&lt;/strong&gt;: 研究人员将光谱光通量的相对论变换应用于热辐射模型。对于未解析双星，组合各子星通量并引入辐射Bolometric特征温度作为通播段选择的近似指南，同时借助洛希瓣约束推导出极限轨道周期和速度。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;核心结论&lt;/strong&gt;: 代表性主序双星表现出毫星等量级的峰谷变化（如K0V+M0V双星可达0.003 mag）。研究表明，精密多通道光度测定可作为光谱学和天体测量学的补充，有助于表征轨道运动并识别休眠黑洞双星候选体。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;6-the-eclipse-timing-puzzle-of-dw-uma-unstable-multi-companion-models-and-a-magnetic-activity-interpretation&#34;&gt;[6] | &lt;a href=&#34;https://arxiv.org/abs/2612.50518v1&#34;&gt;The Eclipse Timing Puzzle of DW UMa: Unstable Multi-Companion Models and a Magnetic-Activity Interpretation&lt;/a&gt;&lt;/h3&gt;
+&lt;p&gt;&lt;strong&gt;Authors&lt;/strong&gt;: Ezgi Sertkan, \&#34;Ozg\&#34;ur Ba\c{s}t\&#34;urk, Ekrem M. Esmer et al. | &lt;strong&gt;Targets&lt;/strong&gt;: DW UMa&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;通过长达四十年的食时变分析与动力学建模，探讨了激变变星DW UMa轨道周期变化的多伴星模型与磁活动机制。&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;&lt;strong&gt;研究背景&lt;/strong&gt;: 针对激变变星DW UMa长期存在的蚀时变异（ETV）谜题，旨在探究其轨道周期变化的物理机制，检验多星系统假设与次星磁活动机制的合理性。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;数据方法&lt;/strong&gt;: 团队整合了长达四十余年的924个主凌星时刻数据，结合文献档案、地面测光与TESS空间望远镜的高精度短周期观测，系统对比了14个嵌套的ETV拟合模型。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;核心结论&lt;/strong&gt;: 尽管数据揭示了两个分别长达10.54年和38.53年的周期性调制，但N体动力学积分证实多星模型不稳定。相比之下，基于方位角发电机波理论的次星磁活动模型能自洽地解释这些调制。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h2 id=&#34;33&#34;&gt;其他相关 (33篇)&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;[5]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2611.41198v2&#34;&gt;The Galactic Cosmic-Ray Knee in the LHAASO Era&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;本文综述了LHAASO时代银河系宇宙线拐折的起源与银河系PeVatron候选体，特别强调了微类星体在其中的贡献。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[4]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.50515v1&#34;&gt;A Near-Eddington X-Ray Pulsar in a Metal-Poor Dwarf Galaxy&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;在贫金属矮星系中发现了一颗近爱丁顿亮度的X射线脉冲星，可能是一暂现Be/X射线双星。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[4]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.50657v1&#34;&gt;Mrk 421 in its faintest phase: a state-by-state SSC view of the 2015-2016 campaign&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;本文利用多波段监测数据研究了耀变体Mrk 421在2015-2016年极低光度时期的能谱能量分布与喷流状态。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[3]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.49217v1&#34;&gt;X-ray line coincidence photopumping in astrophysical plasmas: recent work, future prospects and barriers to success&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;本文综述了天体物理等离子体中X射线线重合光抽运机制的研究现状、探测壁垒及未来前景。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[3]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.49283v1&#34;&gt;Testing gravitational-wave-driven chirp from SMBH binaries using PTF observations&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;利用PTF观测数据通过贝叶斯模型检验超大质量黑洞双星的引力波驱动啁啾信号，但未发现有效证据。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[3]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.50361v1&#34;&gt;Gas dynamical friction imprints and spin-precession biases in LISA intermediate-mass black hole binaries in AGN disks&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;本文研究了活动星系核盘中气态动力学摩擦对LISA中中等质量黑洞双星参数恢复的影响及自旋进动偏差。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[3]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.50559v1&#34;&gt;Electromagnetic Emission of an Isolated White Dwarf Resulting from Binary White Dwarfs Merger&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;本文研究了双白矮星并合产物及抛射物引起的多波段电磁辐射与暂现源特征。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[3]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.50730v1&#34;&gt;Do Gaia Black Hole Candidates Cluster around LHAASO Sources?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;通过位置统计分析，研究发现盖亚黑洞候选体与LHAASO超高能伽马射线源之间没有显著的空间成团性。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[3]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.51160v1&#34;&gt;Not the Black Hole: Gaia Resolves a Flare in an Active Galaxy into a Likely Supernova beside the Nucleus&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;利用盖亚卫星空间分辨率解析出活动星系NGC 2110中心附近的暂现源是一颗超新星，而非黑洞活动。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[3]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.49243v1&#34;&gt;Orbital Dynamics and Thermal Disk Emission in a Parity-Violating Conformal Kerr Spacetime&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;本文研究了宇称违反共形Kerr时空中的轨道动力学与热吸积盘辐射特性。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[3]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.49250v1&#34;&gt;Broad H&lt;span class=&#34;arithmatex&#34;&gt;\(\alpha\)&lt;/span&gt; persistence reveals contamination at the low-mass end of the DESI black hole census&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;通过SDSS历史光谱分析发现DESI巡天中低质量黑洞样本的宽Hα发射线存在显著污染，主要由外流引起。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[3]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2609.10689v2&#34;&gt;Wave optical imaging of an oscillating electric dipole orbiting a black hole&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;本文利用黑洞微扰理论研究了Kerr黑洞附近振荡电偶极子的波动光学成像与辐射特性。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[2]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.49793v1&#34;&gt;Semianalytic Modeling of Neutron Star Thermal X-Ray Pulse Profiles: Formulation, Validation, and Bayesian Inference&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;该论文提出了一种中子星热X射线脉冲轮廓的半解析建模与贝叶斯推断方法。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[2]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.51057v1&#34;&gt;Neutrino-Dark Matter Interactions in Spikes: Matter Potential, Flavor Composition, and Neutrino Mass&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;该论文研究了中微子与黑洞周围暗物质尖峰的相互作用及其对中微子味组成的影响。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[2]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2604.18676v3&#34;&gt;Binary Evolution Can Mimic the Pair-Instability Mass Gap in Black Hole Mergers&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;本文研究了双星演化中的质量转移如何模仿黑洞合并中的不稳定性质量间隙，属于引力波源天体物理学领域。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[1]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.49827v1&#34;&gt;Empirical mass--spin structure of individual merging black holes in GWTC-5.0&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;本文分析了GWTC-5.0中554个合并黑洞的质量与自旋结构，揭示了其经验聚类特征。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[1]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.49830v1&#34;&gt;Pressure anisotropy and magnetic fields in neutron stars through gravitational waves&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;本文利用引力波探测研究中子星内部的压力各向异性和强磁场效应及其对潮汐形变的影响。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[1]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.50292v1&#34;&gt;Absorption features of XDINS J2143+0654: a key to understanding the nature of compact stars&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;通过同步辐射模型和电子海振荡模型研究了中子星XDINS J2143+0654的光学红外幂律辐射及X射线吸收特征。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[1]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.49228v1&#34;&gt;Magnetic tidal Love number of a black hole in a collisionless halo&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;该论文从理论上推导了无碰撞暗物质晕中黑洞的磁性潮汐Love数，重点探讨了轨道动力学与暗物质晕各向异性的影响。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[1]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.50386v1&#34;&gt;Time Origins and Metadata Defects in ESA Gaia DR4 VOParquet and TAP Products&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;本文分析了ESA盖亚DR4数据发布中轨道目录的时间原点错误及元数据缺陷，并提供了修正方案。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[1]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.50787v1&#34;&gt;Simultaneous H&lt;span class=&#34;arithmatex&#34;&gt;\(\alpha\)&lt;/span&gt; Polarimetric and Spectral Differential Imaging of AB Aur: A Localized H&lt;span class=&#34;arithmatex&#34;&gt;\(\alpha\)&lt;/span&gt; Excess at &lt;span class=&#34;arithmatex&#34;&gt;\(f_1\)&lt;/span&gt; and the Optical Variation of AB Aur b&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;本文利用高分辨率偏振和光谱差分成像技术研究了年轻恒星AB Aur及其周围的原行星盘与候选原行星。参数与原行星及吸积过程相关。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[1]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.32202v2&#34;&gt;It takes two to broaden: Close pairs and false planets in Gaia DR4 epoch images. Relative astrometry and flux ratios below 250 mas&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;利用盖亚DR4历元图像直接测量近距离双星和假行星，填补了太阳型双星分离度分布的空白。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[1]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2401.05764v3&#34;&gt;Gravity limits the kinetic energy of a massive elementary particle&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;本文从理论上探讨了引力潮汐效应对靠近致密星的小质量基本粒子动能的限制作用。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[0]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.49189v1&#34;&gt;Millisecond-scale structures in stellar winds of massive stars probed by fast radio bursts&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;该论文利用快速射电暴揭示了大质量恒星风中毫秒尺度的团块结构。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[0]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.49246v1&#34;&gt;Exploring Upward-Propagating Acoustic Waves Through Spectral Line Dynamics using 3D RHD Simulations of the Lower Solar Atmosphere&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;本文利用3D辐射流体动力学模拟研究了太阳低层大气中向上传播的声波的光谱线动力学。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[0]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.49255v1&#34;&gt;Emergence of a sub-granular magnetic loop near the edge of a granule&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;本文利用磁流体动力学模拟研究了宁静太阳中次颗粒尺度磁通量环的emergence过程。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[0]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.50148v1&#34;&gt;Large Solar Flare Prediction Using Multimodal Fusion Models with High-energy-density Parameters and Nonpotentiality-parameter Maps&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;本文利用多模态融合模型和非势能参数图进行太阳耀斑预测，与课题组的黑洞吸积、暂现源及高能天体物理研究无关。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[0]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.50549v1&#34;&gt;Evaluation of Post-LHC Hadronic Interaction Models Using Muon Multiplicity in EAS Measured with the GRAPES-3 Experiment&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;本文利用GRAPES-3实验测量了广延空气簇射中的缪子多重性，评估了后LHC时代的强相互作用模型。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[0]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.49224v1&#34;&gt;LAC-TEL: A two-layer Water Cherenkov Detector Array (WCDA) for detecting cosmic ray electrons and &lt;span class=&#34;arithmatex&#34;&gt;\(\gamma-\)&lt;/span&gt;rays&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;本文介绍了LAC-TEL双层水契伦哥探测器阵列的设计及其在高能宇宙线电子和伽马射线探测中的强子背景抑制模拟结果。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[0]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.49428v1&#34;&gt;Unique Langmuir Waves in Parker Solar Probe Observations Within an Interplanetary Coronal Mass Ejection at 49 Rs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;本文利用帕克太阳探测器分析了日冕物质抛射内部独特的朗缪尔波与等离子体密度快速变化。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[0]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2612.50387v1&#34;&gt;Transitions from high to low transport and spontaneous imbalance in interchange-driven Alfv\&#39;enic turbulence&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;本文研究了磁化等离子体中浮力驱动动力学与阿尔芬湍流的输运转换机制。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[0]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2603.24983v3&#34;&gt;Constraints on the Physical Association between ICECAT1 Neutrinos and Fast Radio Bursts Using the Second CHIME/FRB Catalogue&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;本文利用CHIME/FRB第二版目录与IceCube的ICECAT1中微子数据进行了时空交叉匹配，未发现FRB与高能中微子之间存在统计学显著的关联。&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;[0]&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2606.05451v2&#34;&gt;Ultraviolet-driven Atmospheric Degeneracies Challenge Conventional Biosignature Frameworks for Terrestrial Planets with Ultracool M Dwarf Hosts: an Archean-analog TRAPPIST-1 e Case Study&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;本文研究了M矮星TRAPPIST-1的紫外光谱不确定性对类地系外行星大气生物特征的影响。&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <link>https://DieRingedesSaturn.github.io/arxiv_daily/posts/Arxiv_Summary_2027-01-01/</link>
+      <pubDate>Fri, 01 Jan 2027 15:04:58 +0000</pubDate>
+      <source url="https://DieRingedesSaturn.github.io/arxiv_daily/feed_rss_created.xml">ArXiv Daily Tracker</source>
+      
+      <guid isPermaLink="true">https://DieRingedesSaturn.github.io/arxiv_daily/posts/Arxiv_Summary_2027-01-01/</guid>
+      
+    </item>
     
     <item>
       <title>arXiv Daily: 2026-12-31</title>
@@ -496,6 +654,33 @@
       
       <description>&lt;h1 id=&#34;atel-weekly-2026-w53&#34;&gt;ATel Weekly: 2026-W53&lt;/h1&gt;
 &lt;p&gt;&lt;em&gt;Tags: #ATel #TNS&lt;/em&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;1-tns-astronote-2026-418-atlas26ptu-at2026atux-discovery-of-a-candidate-sn-in-mcg-01-23-021-73-mpc&#34;&gt;[1] | TNS AstroNote 2026-418: &lt;a href=&#34;https://www.wis-tns.org/astronotes/astronote/2026-418&#34;&gt;ATLAS26ptu (AT2026atux): discovery of a candidate SN in MCG-01-23-021 (73 Mpc)&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 31 Dec 2026 17:01 UTC | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;AT2026atux&lt;/code&gt; | &lt;strong&gt;类型&lt;/strong&gt;: Object/s-Discovery/Classification&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;简报要点&lt;/strong&gt;: 本文报告了ATLAS巡天项目在星系MCG-01-23-021中发现的一颗暂现源AT2026atux，距离约为73 Mpc。该目标已被ePESSTO+分类为具有闪光特征的II型超新星，光谱呈现非常蓝的连续谱，目前处于缓慢演化阶段。&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标是一颗相对较近的超新星，但属于课题组核心研究的致密天体吸积与高能暂现源范畴之外，且其当前星等超出了课题组1米望远镜的光谱极限，不建议作为重点跟进目标。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;4-tns-astronote-2026-417-roman-imaging-of-at-2026atxp-and-two-upcoming-opportunities-to-test-for-fading&#34;&gt;[4] | TNS AstroNote 2026-417: &lt;a href=&#34;https://www.wis-tns.org/astronotes/astronote/2026-417&#34;&gt;Roman imaging of AT 2026atxp and two upcoming opportunities to test for fading&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 31 Dec 2026 16:18 UTC | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;AT 2026atxp&lt;/code&gt; | &lt;strong&gt;类型&lt;/strong&gt;: Object/s-Discovery/Classification&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;简报要点&lt;/strong&gt;: 本篇 AstroNote 报告了基于南希·格雷斯·罗曼太空望远镜(Roman)公用调试观测数据发现的一颗未分类红外暂现源 AT 2026atxp。该源在 F146 滤光片下被探测到持续变亮至约 25.57 等，且在较短的基线内显示出稳定的位置，其宿主星系关联尚不确定。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标是一颗红外波段微弱的暂现源，且星等极暗（约 25-26 等），超出了课题组 1 米光学望远镜的极限。由于其属于远距离或高红移的暂现源候选体，且缺乏 X射线或射星等强相关高能多波段指引，与本组当前的核心吸积物理和中小望远镜跟进能力匹配度较低，暂不建议投入主要精力跟进。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;1-tns-astronote-2026-416-epessto-spectroscopic-classification-of-optical-transients&#34;&gt;[1] | TNS AstroNote 2026-416: &lt;a href=&#34;https://www.wis-tns.org/astronotes/astronote/2026-416&#34;&gt;ePESSTO+ spectroscopic classification of optical transients&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 31 Dec 2026 15:08 UTC | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;ePESSTO+&lt;/code&gt; | &lt;strong&gt;类型&lt;/strong&gt;: Object/s-Discovery/Classification&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;简报要点&lt;/strong&gt;: ePESSTO+团队利用ESO NTT望远镜对多个光学暂现源进行了光谱分类，包括三种Ia型超新星、一种Ia-91T型、三种II型超新星（含一个显示闪光特征的年轻II型超新星SN2026atux）以及两个性质不明的噪声光谱目标。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该笔记主要涉及常规超新星的光谱分类与证认，与课题组核心研究的吸积物理、黑洞X射线双星及AGN等方向无关，不建议投入设备进行跟进。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;6-atel-18231-superhumps-during-the-superoutburst-of-the-dwarf-nova-v0683-vir&#34;&gt;[6] | ATel 18231: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18231&#34;&gt;Superhumps during the superoutburst of the dwarf nova V0683 Vir&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 31 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;V0683 Vir&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 研究人员利用ZTF和LCOGT 1米望远镜发现矮新星V0683 Vir正处于超级爆发状态，并首次探测到了其超驼峰(superhump)周期约为88.5分钟，证实其为SU UMa型矮新星。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标是一颗激变变星(CV)，其爆发亮度的测光监测适合1米级光学望远镜跟进。但由于该目标已经过峰值并已有LCO等设备持续后随，暂无必要额外申请我方望远镜观测。&lt;/p&gt;
 &lt;hr /&gt;
 &lt;h3 id=&#34;0-tns-astronote-2026-415-spectroscopic-classifications-of-wfst-transients-with-arc-35-mkosmos&#34;&gt;[0] | TNS AstroNote 2026-415: &lt;a href=&#34;https://www.wis-tns.org/astronotes/astronote/2026-415&#34;&gt;Spectroscopic Classifications of WFST Transients with ARC 3.5-m/KOSMOS&lt;/a&gt;&lt;/h3&gt;
 &lt;ul&gt;
@@ -3541,162 +3726,6 @@
       <source url="https://DieRingedesSaturn.github.io/arxiv_daily/feed_rss_created.xml">ArXiv Daily Tracker</source>
       
       <guid isPermaLink="true">https://DieRingedesSaturn.github.io/arxiv_daily/posts/Arxiv_Summary_2026-12-08/</guid>
-      
-    </item>
-    
-    <item>
-      <title>ATel Weekly: 2026-W50</title>
-      
-      
-      
-      
-      <description>&lt;h1 id=&#34;atel-weekly-2026-w50&#34;&gt;ATel Weekly: 2026-W50&lt;/h1&gt;
-&lt;p&gt;&lt;em&gt;Tags: #ATel&lt;/em&gt;&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;1-atel-18204-spectroscopy-of-the-new-outburst-of-the-m33-lbv-candidate-lggs-j013416073036421-m33c-10788-a-hot-to-cool-s-dor-type-transition&#34;&gt;[1] | ATel 18204: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18204&#34;&gt;Spectroscopy of the new outburst of the M33 LBV candidate LGGS J013416.07+303642.1 (= M33C-10788): a hot-to-cool S Dor-type transition&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 13 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;LGGS J013416.07+303642.1&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 板垣公也利用光学设备发现了M33中的暂现源TCP J01341605+3036420，其位置与LBV候选体LGGS J013416.07+303642.1重合，光谱观测表明该源正经历从热到冷的S Dor型转变。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标属于高光度蓝变星（LBV）爆发，不属于课题组重点关注的吸积致密星或AGN范畴。虽然其处于本台1m望远镜的光学观测极限内（测光约16.8等），但缺乏紧迫的多波段联合观测与空间高能设备申请需求，暂无后随观测必要。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;6-atel-18203-fermi-lat-detection-of-renewed-gamma-ray-activity-from-the-flat-spectrum-radio-quasar-pks-0227-369&#34;&gt;[6] | ATel 18203: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18203&#34;&gt;Fermi-LAT detection of renewed gamma-ray activity from the flat-spectrum radio quasar  PKS 0227-369&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 13 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;PKS 0227-369&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: Fermi-LAT空间望远镜观测到平谱射电类星体 PKS 0227-369 爆发高能伽马射线活动，日平均流量较平均值激增50倍，达到历史最高水平。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标属于活动星系核（AGN），符合多波段联合观测兴趣。但其赤纬约为-36.7度，北纬40度的1m光学望远镜难以有效跟进，且缺乏直接的光学后续观测价值评估，建议关注空间多波段或南半球设备进展。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;4-atel-18202-persistence-of-a-strong-p-cygni-absorption-in-the-ir-hei-1083-micron-line-in-recurrent-nova-m31n-2008-12a&#34;&gt;[4] | ATel 18202: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18202&#34;&gt;Persistence of a strong P Cygni absorption in the IR  HeI 1.083 micron line in recurrent  nova M31N-2008-12a&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 13 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;M31N-2008-12a&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 研究人员使用Gemini望远镜对仙女座星系中的复发新星M31N-2008-12a进行了红外光谱观测，发现其He I 1.083微米谱线持续呈现强烈的P Cygni吸收特征。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标是一颗经典的复发新星，属于激变变星相关范畴。但由于其位于M31（仙女座星系），光学亮度较暗（超出我们1m望远镜的极限），且主要依靠大口径设备进行红外光谱追踪，因此我们无需申请跟进。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;2-atel-18201-prompt-near-infrared-gemini-gnirs-spectroscopy-of-m31n-2008-12a&#34;&gt;[2] | ATel 18201: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18201&#34;&gt;Prompt Near-Infrared Gemini GNIRS spectroscopy of M31N-2008-12a&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 13 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;M31N-2008-12a&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 观测团队利用双子座北极星(Gemini North)的GNIRS设备，对处于爆发中的再发新星M31N-2008-12a进行了近红外光谱(0.98-2.53微米)观测，发现其展现了显著的H I发射线以及带有深P-Cygni吸收特征的He I 1.083微米谱线。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 目标属于再发新星，虽然属于我们的重点拓展兴趣边缘，但该目标位于仙女座星系(M31)，且当前主要由8米级Gemini望远镜在近红外波段开展跟进。考虑到我们的1m光学望远镜测光极限及光谱能力限制，该目标并不适合我们的设备进行有效跟进观测，暂无申请其他设备观测的必要。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;3-atel-18200-photometric-follow-up-of-the-recurrent-nova-m31n-2008-12a&#34;&gt;[3] | ATel 18200: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18200&#34;&gt;Photometric follow-up of the recurrent nova M31N 2008-12a&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 12 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;M31N 2008-12a&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 印度IERCOO天文台的0.6米VASISTHA望远镜对复发新星M31N 2008-12a当前的爆发进行了光学测光后随观测，在爆发后约1.03天测得Rc波段星等为18.34。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标属于激变变星（新星），位于M31星系。虽然属于我们关注的CV范畴，但其光学亮度（18.34等）接近甚至超出了我们1m望远镜（测光极限21等，光谱极限16等）的舒适跟进区间，且处于仙女座星系，观测价值有限，暂无需使用我们的设备进行跟进。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;3-atel-18199-recurrent-nova-m31n-2008-12a-atlas-forced-photometry-of-the-2026-eruption-and-pre-discovery-limits&#34;&gt;[3] | ATel 18199: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18199&#34;&gt;Recurrent Nova M31N 2008-12a: ATLAS forced photometry of the 2026 eruption and pre-discovery limits&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 12 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;M31N 2008-12a&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: ATLAS望远镜对M31再发新星M31N 2008-12a在2026年爆发进行了强制光度测量，锁定了爆发时间窗口。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标为M31星系内的再发新星，虽然属于激变变星相关范畴，但距离遥远且星等偏暗，超出我方1m光学望远镜的有效跟进能力，暂无申请其他设备观测的必要。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;1-atel-18198-asas-sn-identification-of-deep-recurrent-multi-year-dimming-in-nsv-30&#34;&gt;[1] | ATel 18198: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18198&#34;&gt;ASAS-SN Identification of Deep, Recurrent, Multi-Year Dimming in NSV 30&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 12 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;NSV 30&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: ASAS-SN利用全天巡天数据发现变星NSV 30出现了一次异常深且持续多年的变暗事件，伴随明显的颜色变红现象，历史档案表明这种深变暗事件可能每21年左右周期性复发。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标是一颗长周期或半规则变星，属于恒星物理范畴，与本组关注的黑洞吸积、活动星系核或暂现源核心领域无关，且其暗期星等偏暗超出了我们1米望远镜的光谱极限，无后随观测价值。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;2-atel-18197-git-photometry-for-the-2026-outburst-of-m31n-2008-12a&#34;&gt;[2] | ATel 18197: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18197&#34;&gt;GIT Photometry for the 2026 outburst of M31N 2008-12a&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 12 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;M31N 2008-12a&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 本文报道了利用0.7米GROWTH-India望远镜对仙女座星系(M31)中的经典新星M31N 2008-12a在2026年爆发进行的光学测光观测结果。在g&#39;和r&#39;波段探测到了该目标。&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标位于M31星系且星等较暗(约18.5等)，超出了我们1米望远镜的光谱极限与优质测光能力，且新星不属于本组核心研究兴趣，暂无后随观测必要。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;3-atel-18196-xrismxtend-transient-search-xts-detected-an-x-ray-flare-from-xrism-j23270845&#34;&gt;[3] | ATel 18196: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18196&#34;&gt;XRISM/Xtend Transient Search (XTS) detected an X-ray flare from XRISM J2327+0845&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 12 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;XRISM J2327+0845&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: XRISM/Xtend Transient Search (XTS) 团队利用 XRISM 卫星在 2026 年 12 月 11 日探测到来自 X 射线源 XRISM J2327+0845 的一次 X 射线耀发，呈现指数衰减特征。&lt;strong&gt;观测短评&lt;/strong&gt;: 该源假定距离仅 24 pc，可能对应一颗恒星或附近弱暂现源，光度较低且偏离本课题组核心的吸积物理研究兴趣，且其光学对应体星等信息尚需明确，暂无明确的光学后随观测必要。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;6-atel-18195-1es-2344514-bootes-4met-optical-follow-up-after-the-december-2026-tev-flare&#34;&gt;[6] | ATel 18195: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18195&#34;&gt;1ES 2344+514: BOOTES-4/MET optical follow-up after the December 2026 TeV flare&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 11 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;1ES 2344+514&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: BOOTES-4/MET望远镜在BL Lac天体1ES 2344+514发生TeV高能伽马射线耀发后，对其开展了多波段光学后随观测，并给出了g、r、i波段的五夜暂现测光数据。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标属于活动星系核(AGN)，符合我们的核心研究领域。由于其光学亮度较高且已进入后随阶段，具有一定多波段联合分析价值，但鉴于BOOTES-4已完成密集测光，目前暂无使用我们1米望远镜进行重复跟进的迫切需求。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;0-atel-18194-catalog-v1-of-pulsars-discovered-in-the-fast-pop-survey&#34;&gt;[0] | ATel 18194: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18194&#34;&gt;Catalog v1 of Pulsars discovered in the FAST POP survey&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 11 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;Unknown&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: FAST望远镜利用POP巡天项目公布了第一批发现的33颗脉冲星星表，给出了其坐标、自转周期和色散量。&lt;strong&gt;观测短评&lt;/strong&gt;: 本文属于射电脉冲星证认工作，与本课题组关注的黑洞X射线双星、活动星系核及光学后随设备无直接关联，无需安排望远镜观测。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;3-atel-18193-spectroscopic-confirmation-of-the-2026-eruption-of-the-rapid-recurrent-nova-m31n-2008-12a&#34;&gt;[3] | ATel 18193: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18193&#34;&gt;Spectroscopic Confirmation of the 2026 Eruption of the Rapid Recurrent Nova M31N 2008-12a&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 11 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;M31N 2008-12a&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 2008-12a研究团队使用利物浦望远镜的SPRAT仪器对M31N 2008-12a的2026年新星爆发进行了光谱证认，发现极宽的巴尔末发射线及He I、N II、N III等特征。&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标为仙女座星系(M31)内的复发新星，测光星等较暗，超出我们1米光学望远镜的观测极限（测光极限21等，光谱极限16等），因此不适合我们的望远镜跟进，也无申请其他大设备观测的必要。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;0-atel-18192-ugmrt-search-for-repeat-bursts-and-persistent-radio-emission-from-frb-20261029a&#34;&gt;[0] | ATel 18192: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18192&#34;&gt;uGMRT search for repeat bursts and persistent radio emission from FRB 20261029A&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 11 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;FRB 20261029A&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 研究团队使用升级版巨型米波射电望远镜(uGMRT)对快速射电暴FRB 20261029A进行了后随观测，未探测到重复爆发或持续性射电辐射。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标属于快速射电暴，且无光学后随价值，不适合我们的1米光学望远镜及多波段X射线/伽马射线设备跟进，无需申请相关观测。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;6-atel-18191-recurrent-nova-m31n-2008-12a-discovery-of-the-2026-eruption-at-xingming-observatory&#34;&gt;[6] | ATel 18191: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18191&#34;&gt;Recurrent Nova M31N 2008-12a: discovery of the 2026 eruption at Xingming Observatory&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 10 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;M31N 2008-12a&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 星鸣天文台0.6米望远镜于2026年12月10.58 UT发现了M31星系中的复发新星M31N 2008-12a的2026年预测爆发，测得CV星等约为18.83。&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标为经典复发新星，具有极高的光学后随观测价值。虽然其亮度（约18.8等）在我们1m望远镜的测光极限范围内，但考虑到其位于仙女座星系（M31）且星等较暗，对于光谱观测挑战较大，需评估是否申请更大口径设备或空间望远镜联合跟进。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;6-atel-18190-optical-and-near-infrared-tirspechct-photometry-and-early-superhumps-in-tcp-j001912702207325&#34;&gt;[6] | ATel 18190: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18190&#34;&gt;Optical and Near-infrared TIRSPEC/HCT photometry and early superhumps in TCP J00191270+2207325&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 10 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;TCP J00191270+2207325&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 研究团队使用Himalayan Chandra Telescope (HCT)对WZ Sge型矮新星TCP J00191270+2207325进行了光学与近红外测光及光谱观测，探测到了早期超驼峰调制信号。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标为激变变星，亮度约为12.6等，处于我们1m望远镜的测光极限范围内，具备良好的光学跟进价值，但考虑到属于已发现并持续监测的目标，自主申请其他大型设备或使用本台望远镜的必要性一般。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;3-atel-18189-fermigbm-is-currently-detecting-pulsations-from-the-bex-ray-binary-4u-1145-619&#34;&gt;[3] | ATel 18189: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18189&#34;&gt;Fermi/GBM is currently detecting pulsations from the Be/X-ray binary 4u 1145-619&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 8 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;4U 1145-619&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: Fermi/GBM通过GAPP项目在2026年12月2日探测到了Be/X射线双星4U 1145-619的脉冲辐射和新一轮X射线爆发，此前该爆发由MAXI/GSC首次报告。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标为中子星X射线双星，主要在X射线波段活动，不在我们课题组重点关注的黑洞X射线双星或活动星系核范围内，且作为高能X射线源，缺乏光学后随跟进的急迫价值，暂无使用本组1m望远镜观测的必要。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;1-atel-18188-spectroscopic-classification-of-astrophysical-transients-with-kcwi-on-the-keck-ii-telescope&#34;&gt;[1] | ATel 18188: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18188&#34;&gt;Spectroscopic Classification of Astrophysical Transients with KCWI on the Keck II Telescope&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 8 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;Multiple&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 本ATel简报报道了使用Keck II望远镜上的KCWI对多个暂现源（包括ZTF26abshbdu、GOTO26mwu等超新星候选体）进行的光谱分类与红移测量。&lt;strong&gt;观测短评&lt;/strong&gt;: 报道的目标主要为不同类型的超新星（SN Ia, SN Ib, SN II），红移较高且多处于爆发后较晚位相，不属于本组重点关注的吸积与喷流物理范畴，且部分目标超出1米望远镜跟进能力，暂无申请跟进观测的必要。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;6-atel-18187-fermi-lat-detection-of-renewed-gamma-ray-activity-from-the-flat-spectrum-radio-quasar-pks-2208-137&#34;&gt;[6] | ATel 18187: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18187&#34;&gt;Fermi-LAT detection of renewed gamma-ray activity from the flat-spectrum radio quasar PKS 2208-137&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 8 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;PKS 2208-137&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: Fermi-LAT望远镜观测到平谱射电类星体PKS 2208-137的伽马射线活性显著增强，其日平均光变通量较4FGL-DR4平均水平上升了约70倍。&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标为活动星系核，契合本组多波段联合观测的研究方向。但鉴于其主要在伽马波段活跃且缺乏光学亮点提示，常规光学后随价值有限，是否申请其他空间或多波段设备协同观测需视其后续多波段耀发情况而定。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;8-atel-18186-maxi-j1803-451-discovery-of-a-new-x-ray-transient-exhibiting-a-possible-long-duration-type-i-x-ray-burst&#34;&gt;[8] | ATel 18186: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18186&#34;&gt;MAXI J1803-451 : Discovery of a new X-ray transient exhibiting a possible long-duration type-I X-ray burst&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 8 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;MAXI J1803-451&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: MAXI/GSC发现了一颗新的X射线暂现源MAXI J1803-451，其光谱表现为持续数小时冷却的黑体辐射，疑似为一例长持续时间I型X射线暴。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标为中子星X射线双星事件，作者鼓励多波段后随观测。若该源伴随光学对应体且亮度在我们1m望远镜极限内，则具备光学跟进与多波段联合研究价值，建议关注后续的射电及光学暂现源通告。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;6-atel-18185-addendum-to-atel-18184-on-ep-j00223-1317&#34;&gt;[6] | ATel 18185: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18185&#34;&gt;Addendum to ATel #18184 on EP J0022.3-1317&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 8 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;EP J0022.3-1317&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 本文补充了Einstein Probe对EP J0022.3-1317的WXT与FXT定位精度及X射线光谱拟合结果，并给出了ATLAS光学对应体的测光星等。观测显示其具较陡的幂律能谱。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 目标已获得X射线及约19.8-19.9星等的光学对应体测光数据。考虑到测光星等接近我们1m望远镜的极限（21等），且对象可能偏向AGN或特殊暂现源，具备光学后随观测价值，可评估是否利用现有设备进行跟进监测。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;7-atel-18184-ep-j00223-1317-einstein-probe-detection-of-an-x-ray-transient&#34;&gt;[7] | ATel 18184: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18184&#34;&gt;EP J0022.3-1317: Einstein Probe detection of an X-ray transient&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 8 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;EP J0022.3-1317&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 爱因斯坦探针卫星(EP)通过宽视场X射线望远镜(WXT)及后随X射线望远镜(FXT)，发现了一个新的X射线暂现源EP J0022.3-1317，其光学对应体在ATLAS巡天中显示出光变峰值。&lt;strong&gt;观测短评&lt;/strong&gt;: 该源可能与一个已知星系相关，其X射线光度较高且光谱较软，可能属于AGN或TDE候选体。考虑到其光学星等在19-20等左右，在我们1m光学望远镜的测光极限之内，具备后续光学监测的价值，建议结合多波段数据进一步跟进。&lt;/p&gt;
-&lt;hr /&gt;</description>
-      <link>https://DieRingedesSaturn.github.io/arxiv_daily/atels/2026-W50/</link>
-      <pubDate>Tue, 08 Dec 2026 18:31:27 +0000</pubDate>
-      <source url="https://DieRingedesSaturn.github.io/arxiv_daily/feed_rss_created.xml">ArXiv Daily Tracker</source>
-      
-      <guid isPermaLink="true">https://DieRingedesSaturn.github.io/arxiv_daily/atels/2026-W50/</guid>
       
     </item>
     
