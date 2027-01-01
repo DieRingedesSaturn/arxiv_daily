@@ -107,6 +107,7 @@
 
 ### CV
 - [Gaia17bet](./sources/Gaia17bet.md) | *最新动态: ATel 18230 (31 Dec 2026)*
+- [V0683_Vir](./sources/V0683_Vir.md) | *最新动态: ATel 18231 (31 Dec 2026)*
 - [LMCN_1928-12a](./sources/LMCN_1928-12a.md) | *最新动态: ATel 18227 (27 Dec 2026)*
 - [M31](./sources/M31.md) | *最新动态: ATel 18224 (26 Dec 2026)*
 - [Gaia19axk](./sources/Gaia19axk.md) | *最新动态: ATel 18225 (26 Dec 2026)*

@@ -9,21 +9,21 @@
 - **ATel 范围**: 17680 之后
 ## 最新天文简报 (ATel)
 
-### [0] | TNS AstroNote 2026-415: [Spectroscopic Classifications of WFST Transients with ARC 3.5-m/KOSMOS](https://www.wis-tns.org/astronotes/astronote/2026-415)
-- **日期**: 31 Dec 2026 10:38 UTC | **源**: `WFST` | **类型**: Object/s-Discovery/Classification
+### [1] | TNS AstroNote 2026-418: [ATLAS26ptu (AT2026atux): discovery of a candidate SN in MCG-01-23-021 (73 Mpc)](https://www.wis-tns.org/astronotes/astronote/2026-418)
+- **日期**: 31 Dec 2026 17:01 UTC | **源**: `AT2026atux` | **类型**: Object/s-Discovery/Classification
 
-**简报要点**: 本篇 AstroNote 报道了利用 APO 3.5米望远镜上的 KOSMOS 光谱仪对四个来自 WFST 的暂现源进行的体光谱分类结果，包含一例 Ia 型超新星、一例 I 型超亮超新星、一例 II 型超新星以及一例 Ib 型超新星。
-**观测短评**: 报道的目标均为经典超新星，不属于本课题组重点关注的黑洞X射线双星、活动星系核、TDE或QPE等吸积物理范畴，且缺乏适合本组1米光学望远镜的具体跟进价值，相关性较低。
+**简报要点**: 本文报告了ATLAS巡天项目在星系MCG-01-23-021中发现的一颗暂现源AT2026atux，距离约为73 Mpc。该目标已被ePESSTO+分类为具有闪光特征的II型超新星，光谱呈现非常蓝的连续谱，目前处于缓慢演化阶段。**观测短评**: 该目标是一颗相对较近的超新星，但属于课题组核心研究的致密天体吸积与高能暂现源范畴之外，且其当前星等超出了课题组1米望远镜的光谱极限，不建议作为重点跟进目标。
+
+---
+
+### [4] | TNS AstroNote 2026-417: [Roman imaging of AT 2026atxp and two upcoming opportunities to test for fading](https://www.wis-tns.org/astronotes/astronote/2026-417)
+- **日期**: 31 Dec 2026 16:18 UTC | **源**: `AT 2026atxp` | **类型**: Object/s-Discovery/Classification
+
+**简报要点**: 本篇 AstroNote 报告了基于南希·格雷斯·罗曼太空望远镜(Roman)公用调试观测数据发现的一颗未分类红外暂现源 AT 2026atxp。该源在 F146 滤光片下被探测到持续变亮至约 25.57 等，且在较短的基线内显示出稳定的位置，其宿主星系关联尚不确定。
+**观测短评**: 该目标是一颗红外波段微弱的暂现源，且星等极暗（约 25-26 等），超出了课题组 1 米光学望远镜的极限。由于其属于远距离或高红移的暂现源候选体，且缺乏 X射线或射星等强相关高能多波段指引，与本组当前的核心吸积物理和中小望远镜跟进能力匹配度较低，暂不建议投入主要精力跟进。
 
 ---
 
-### [1] | TNS AstroNote 2026-414: [ATLAS26ptb (AT2026atin): discovery of a candidate SN in ESO 111- G 010 (67 Mpc)](https://www.wis-tns.org/astronotes/astronote/2026-414)
-- **日期**: 30 Dec 2026 20:06 UTC | **源**: `AT2026atin` | **类型**: Object/s-Discovery/Classification
-
-**简报要点**: 本篇 AstroNote 报告了由 ATLAS 巡天项目在星系 ESO 111- G 010 中发现的一颗候选超新星暂现源 AT2026atin (ATLAS26ptb)，距离约为 67 Mpc，发现时星等约 17.02 等。观测者鼓励对该目标进行光谱分类和后续观测。
-**观测短评**: 该目标为常规超新星，不属于课题组重点关注的黑洞X射线双星、AGN吸积、TDE或QPE等核心研究范畴，相关性较低，暂无须使用组内设备跟进。
-
----
 
 [查看本周完整 ATel](./atels/2026-W53.md)
 
