@@ -13,8 +13,8 @@
     <language>zh</language>
 
     
-    <pubDate>Fri, 01 Jan 2027 15:05:00 -0000</pubDate>
-    <lastBuildDate>Fri, 01 Jan 2027 15:05:00 -0000</lastBuildDate>
+    <pubDate>Sat, 02 Jan 2027 13:47:04 -0000</pubDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:47:04 -0000</lastBuildDate>
     <ttl>1440</ttl>
 
     
@@ -30,6 +30,130 @@
     
 
     
+    
+    <item>
+      <title>ATel Weekly: 2026-W53</title>
+      
+      
+      
+      
+      <description>&lt;h1 id=&#34;atel-weekly-2026-w53&#34;&gt;ATel Weekly: 2026-W53&lt;/h1&gt;
+&lt;p&gt;&lt;em&gt;Tags: #ATel #TNS&lt;/em&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;3-tns-astronote-2027-4-at-2026aqie-significant-multiband-brightening-of-an-unclassified-rubin-transient-near-a-galaxy-spectroscopy-encouraged&#34;&gt;[3] | TNS AstroNote 2027-4: &lt;a href=&#34;https://www.wis-tns.org/astronotes/astronote/2027-4&#34;&gt;AT 2026aqie: significant multiband brightening of an unclassified Rubin transient near a galaxy; spectroscopy encouraged&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 02 Jan 2027 09:58 UTC | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;AT 2026aqie&lt;/code&gt; | &lt;strong&gt;类型&lt;/strong&gt;: Object/s-Data/Analysis&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;简报要点&lt;/strong&gt;: 本文报道了利用 Rubin/LSST 警报流发现的光学暂现源 AT 2026aqie 的光变演化及多波段变亮特征，可能为超新星或激变变星。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标亮度较暗（i波段约21.9等），接近本组1米望远镜的测光极限，且缺乏强相关性，暂不建议优先跟进。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;6-tns-astronote-2027-3-two-nearby-galaxies-that-lost-their-bright-radio-sources-since-the-1990s-wisea-j14582434-3730108-and-2mfgc-3334&#34;&gt;[6] | TNS AstroNote 2027-3: &lt;a href=&#34;https://www.wis-tns.org/astronotes/astronote/2027-3&#34;&gt;Two nearby galaxies that lost their bright radio sources since the 1990s: WISEA J145824.34-373010.8 and 2MFGC 3334&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 02 Jan 2027 09:54 UTC | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;WISEA J145824.34-373010.8&lt;/code&gt; | &lt;strong&gt;类型&lt;/strong&gt;: Object/s-Data/Analysis&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;简报要点&lt;/strong&gt;: 本篇 AstroNote 报道了通过对比公共射电巡天数据（NVSS与RACS），发现两个邻近星系（WISEA J145824.34-373010.8 和 2MFGC 3334）中的亮射电辐射源在过去几十年间显著变暗（衰减达数十倍）。作者指出其可能源于喷流衰减、潮汐撕裂事件（TDE）或离轴伽马射线暴。&lt;strong&gt;观测短评&lt;/strong&gt;: 该发现涉及活动星系核（AGN）及可能的暂现吸积事件（如TDE）的长期射电时变，与课题组在吸积与喷流物理领域的研究兴趣相关。鉴于作者建议进行光学光谱和甚长基线干涉（VLBI）后随观测，若能结合多波段射电或空间X射线设备进行联合跟进，将具有一定的研究价值。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;6-tns-astronote-2027-2-rbs-1742-a-nearby-bl-lac-object-that-faded-about-47-times-at-14-ghz-since-the-1990s&#34;&gt;[6] | TNS AstroNote 2027-2: &lt;a href=&#34;https://www.wis-tns.org/astronotes/astronote/2027-2&#34;&gt;RBS 1742: a nearby BL Lac object that faded about 47 times at 1.4 GHz since the 1990s&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 02 Jan 2027 09:53 UTC | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;RBS 1742&lt;/code&gt; | &lt;strong&gt;类型&lt;/strong&gt;: Object/s-Data/Analysis&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;简报要点&lt;/strong&gt;: 作者通过分析公开巡天数据发现，邻近BL Lac天体（活动星系核）RBS 1742的1.4 GHz射电辐射自20世纪90年代以来显著减弱了约47倍，同时X射线流量也下降了约7倍。这一现象可能源于耀变体喷流的衰减，或是曾经发生的潮汐撕裂事件（TDE）。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该对象涉及活动星系核与可能的TDE，符合课题组对吸积与喷流物理的研究兴趣。虽然其光学和X射线流量变暗，但作者鼓励进行新的多波段（光学、X射线、射电）后随观测，课题组可利用Swift或XMM-Newton等X射线设备进行跟进研究。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;8-tns-astronote-2027-1-rx-j01369-3510-a-super-eddington-narrow-line-seyfert-1-galaxy-now-more-than-32-times-brighter-in-radio-than-in-the-1990s&#34;&gt;[8] | TNS AstroNote 2027-1: &lt;a href=&#34;https://www.wis-tns.org/astronotes/astronote/2027-1&#34;&gt;RX J0136.9-3510: a super-Eddington narrow-line Seyfert 1 galaxy now more than 32 times brighter in radio than in the 1990s&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 02 Jan 2027 09:43 UTC | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;RX J0136.9-3510&lt;/code&gt; | &lt;strong&gt;类型&lt;/strong&gt;: Object/s-Data/Analysis&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;简报要点&lt;/strong&gt;: 本篇 AstroNote 报告了超爱丁顿窄线赛弗特1型星系 RX J0136.9-3510 在射电波段的大幅增强，从20世纪90年代的射电宁静状态转变为如今的射电响亮状态，亮度增加超过32倍，近期观测显示其通量在数月内出现显著变化。&lt;strong&gt;观测短评&lt;/strong&gt;: 该对象属于活动星系核（AGN）及喷流物理研究范畴，与课题组的核心研究领域高度相关。虽然属于射电波段变化源，但鉴于其吸积特性及潜在的多波段关联，值得保持关注并探索后续的射电与多波段联合观测机会。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;1-tns-astronote-2026-418-atlas26ptu-at2026atux-discovery-of-a-candidate-sn-in-mcg-01-23-021-73-mpc&#34;&gt;[1] | TNS AstroNote 2026-418: &lt;a href=&#34;https://www.wis-tns.org/astronotes/astronote/2026-418&#34;&gt;ATLAS26ptu (AT2026atux): discovery of a candidate SN in MCG-01-23-021 (73 Mpc)&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 31 Dec 2026 17:01 UTC | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;AT2026atux&lt;/code&gt; | &lt;strong&gt;类型&lt;/strong&gt;: Object/s-Discovery/Classification&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;简报要点&lt;/strong&gt;: 本文报告了ATLAS巡天项目在星系MCG-01-23-021中发现的一颗暂现源AT2026atux，距离约为73 Mpc。该目标已被ePESSTO+分类为具有闪光特征的II型超新星，光谱呈现非常蓝的连续谱，目前处于缓慢演化阶段。&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标是一颗相对较近的超新星，但属于课题组核心研究的致密天体吸积与高能暂现源范畴之外，且其当前星等超出了课题组1米望远镜的光谱极限，不建议作为重点跟进目标。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;4-tns-astronote-2026-417-roman-imaging-of-at-2026atxp-and-two-upcoming-opportunities-to-test-for-fading&#34;&gt;[4] | TNS AstroNote 2026-417: &lt;a href=&#34;https://www.wis-tns.org/astronotes/astronote/2026-417&#34;&gt;Roman imaging of AT 2026atxp and two upcoming opportunities to test for fading&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 31 Dec 2026 16:18 UTC | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;AT 2026atxp&lt;/code&gt; | &lt;strong&gt;类型&lt;/strong&gt;: Object/s-Discovery/Classification&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;简报要点&lt;/strong&gt;: 本篇 AstroNote 报告了基于南希·格雷斯·罗曼太空望远镜(Roman)公用调试观测数据发现的一颗未分类红外暂现源 AT 2026atxp。该源在 F146 滤光片下被探测到持续变亮至约 25.57 等，且在较短的基线内显示出稳定的位置，其宿主星系关联尚不确定。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标是一颗红外波段微弱的暂现源，且星等极暗（约 25-26 等），超出了课题组 1 米光学望远镜的极限。由于其属于远距离或高红移的暂现源候选体，且缺乏 X射线或射星等强相关高能多波段指引，与本组当前的核心吸积物理和中小望远镜跟进能力匹配度较低，暂不建议投入主要精力跟进。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;1-tns-astronote-2026-416-epessto-spectroscopic-classification-of-optical-transients&#34;&gt;[1] | TNS AstroNote 2026-416: &lt;a href=&#34;https://www.wis-tns.org/astronotes/astronote/2026-416&#34;&gt;ePESSTO+ spectroscopic classification of optical transients&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 31 Dec 2026 15:08 UTC | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;ePESSTO+&lt;/code&gt; | &lt;strong&gt;类型&lt;/strong&gt;: Object/s-Discovery/Classification&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;简报要点&lt;/strong&gt;: ePESSTO+团队利用ESO NTT望远镜对多个光学暂现源进行了光谱分类，包括三种Ia型超新星、一种Ia-91T型、三种II型超新星（含一个显示闪光特征的年轻II型超新星SN2026atux）以及两个性质不明的噪声光谱目标。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该笔记主要涉及常规超新星的光谱分类与证认，与课题组核心研究的吸积物理、黑洞X射线双星及AGN等方向无关，不建议投入设备进行跟进。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;6-atel-18231-superhumps-during-the-superoutburst-of-the-dwarf-nova-v0683-vir&#34;&gt;[6] | ATel 18231: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18231&#34;&gt;Superhumps during the superoutburst of the dwarf nova V0683 Vir&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 31 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;V0683 Vir&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 研究人员利用ZTF和LCOGT 1米望远镜发现矮新星V0683 Vir正处于超级爆发状态，并首次探测到了其超驼峰(superhump)周期约为88.5分钟，证实其为SU UMa型矮新星。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标是一颗激变变星(CV)，其爆发亮度的测光监测适合1米级光学望远镜跟进。但由于该目标已经过峰值并已有LCO等设备持续后随，暂无必要额外申请我方望远镜观测。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;0-tns-astronote-2026-415-spectroscopic-classifications-of-wfst-transients-with-arc-35-mkosmos&#34;&gt;[0] | TNS AstroNote 2026-415: &lt;a href=&#34;https://www.wis-tns.org/astronotes/astronote/2026-415&#34;&gt;Spectroscopic Classifications of WFST Transients with ARC 3.5-m/KOSMOS&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 31 Dec 2026 10:38 UTC | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;WFST&lt;/code&gt; | &lt;strong&gt;类型&lt;/strong&gt;: Object/s-Discovery/Classification&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;简报要点&lt;/strong&gt;: 本篇 AstroNote 报道了利用 APO 3.5米望远镜上的 KOSMOS 光谱仪对四个来自 WFST 的暂现源进行的体光谱分类结果，包含一例 Ia 型超新星、一例 I 型超亮超新星、一例 II 型超新星以及一例 Ib 型超新星。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 报道的目标均为经典超新星，不属于本课题组重点关注的黑洞X射线双星、活动星系核、TDE或QPE等吸积物理范畴，且缺乏适合本组1米光学望远镜的具体跟进价值，相关性较低。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;1-tns-astronote-2026-414-atlas26ptb-at2026atin-discovery-of-a-candidate-sn-in-eso-111-g-010-67-mpc&#34;&gt;[1] | TNS AstroNote 2026-414: &lt;a href=&#34;https://www.wis-tns.org/astronotes/astronote/2026-414&#34;&gt;ATLAS26ptb (AT2026atin): discovery of a candidate SN in ESO 111- G 010 (67 Mpc)&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 30 Dec 2026 20:06 UTC | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;AT2026atin&lt;/code&gt; | &lt;strong&gt;类型&lt;/strong&gt;: Object/s-Discovery/Classification&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;简报要点&lt;/strong&gt;: 本篇 AstroNote 报告了由 ATLAS 巡天项目在星系 ESO 111- G 010 中发现的一颗候选超新星暂现源 AT2026atin (ATLAS26ptb)，距离约为 67 Mpc，发现时星等约 17.02 等。观测者鼓励对该目标进行光谱分类和后续观测。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标为常规超新星，不属于课题组重点关注的黑洞X射线双星、AGN吸积、TDE或QPE等核心研究范畴，相关性较低，暂无须使用组内设备跟进。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;6-atel-18230-gaia17bet-superhump-period-determination-during-a-new-superoutburst&#34;&gt;[6] | ATel 18230: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18230&#34;&gt;Gaia17bet: superhump period determination during a new superoutburst&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 31 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;Gaia17bet&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 研究团队通过LCOGT 1米望远镜对矮新星Gaia17bet进行了时序光度观测，在其超级爆发期间成功探测到了超驼峰（superhumps）信号，测得超驼峰周期约为0.059867天。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标为激变变星，属于我方1米光学望远镜的观测能力范围内，且具备光学后随监测价值，但由于已有LCO等国际设备深度介入，暂无迫切申请其他大型设备的必要。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;4-tns-astronote-2026-413-epessto-spectroscopic-classification-of-optical-transients&#34;&gt;[4] | TNS AstroNote 2026-413: &lt;a href=&#34;https://www.wis-tns.org/astronotes/astronote/2026-413&#34;&gt;ePESSTO+ spectroscopic classification of optical transients&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 30 Dec 2026 14:19 UTC | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;ePESSTO+&lt;/code&gt; | &lt;strong&gt;类型&lt;/strong&gt;: Object/s-Discovery/Classification&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;简报要点&lt;/strong&gt;: ePESSTO+ 团队利用 ESO NTT 望远镜对多个光学暂现源进行了光谱分类，其中包括两颗 Ia 型超新星、一颗 Iax 型超新星以及一颗激变变星 (CV)。&lt;strong&gt;观测短评&lt;/strong&gt;: 该通告包含一颗激变变星分类，虽然本课题组主要关注高能吸积与暂现源，但该 CV 目标或可评估其是否适合利用本台 1m 光学望远镜进行常规跟进。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;3-tns-astronote-2026-412-ubc-southern-observatory-photometric-follow-up-of-selected-transients-2026-dec-25-28&#34;&gt;[3] | TNS AstroNote 2026-412: &lt;a href=&#34;https://www.wis-tns.org/astronotes/astronote/2026-412&#34;&gt;UBC Southern Observatory photometric follow-up of selected transients (2026 Dec 25-28)&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 30 Dec 2026 13:51 UTC | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;UBC Thunderbird South&lt;/code&gt; | &lt;strong&gt;类型&lt;/strong&gt;: Object/s-Data/Analysis&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;简报要点&lt;/strong&gt;: UBC南方天文台利用0.5米望远镜对多个光学暂现源（包括AT 2026afvu和AT 2026ahvu等）进行了B、V、R、I波段的光学测光监测与数据发布。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 本文仅为常规的小型望远镜光学测光后随报告，未明确具体暂现源物理属性，与本课题组核心的吸积物理及高能天体物理研究相关性较低，不建议重点跟进。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;6-atel-18229-optical-brightening-of-the-jetted-narrow-line-seyfert-1-galaxy-pmn-j09480022&#34;&gt;[6] | ATel 18229: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18229&#34;&gt;Optical brightening of the jetted narrow-line Seyfert 1 galaxy PMN J0948+0022&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 29 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;PMN J0948+0022&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: ZTF和ATLAS望远镜观测到喷流型窄线赛弗特1星系PMN J0948+0022发生显著光学耀发，亮度较基准水平上升约2星等，峰值出现在2026年12月12日，此前该源已被Fermi-LAT探测到高能伽马射线辐射增强。&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标属于活动星系核(AGN)范畴且当前处于光学亮态，实测r波段约为15.9星等，处于我方1m光学望远镜的观测极限内（极限16等），具备光学后随观测价值。建议结合Swift或空间X射线设备开展多波段联合观测申请。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;0-tns-astronote-2026-411-guidelines-for-the-submission-of-discovery-at-reports-to-the-tns&#34;&gt;[0] | TNS AstroNote 2026-411: &lt;a href=&#34;https://www.wis-tns.org/astronotes/astronote/2026-411&#34;&gt;Guidelines for the submission of discovery (AT) reports to the TNS&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 28 Dec 2026 19:20 UTC | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;Unknown&lt;/code&gt; | &lt;strong&gt;类型&lt;/strong&gt;: Announcement-General&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;简报要点&lt;/strong&gt;: 该 AstroNote 并非具体的暂现源观测报告，而是 TNS 官方发布的关于提交暂现源发现（AT）报告的最新指导方针与规范要求。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 本文仅为公告说明性质，不涉及具体的科学研究目标或可供跟进的天文爆发源，与课题组的观测研究兴趣完全无关。&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h3 id=&#34;4-atel-18228-discovery-of-a-rising-optical-transient-mephisto-j12480896272738-in-simultaneous-multi-band-photometry-with-the-mephisto-facility&#34;&gt;[4] | ATel 18228: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18228&#34;&gt;Discovery of a rising Optical Transient (Mephisto J124808.96+272738) in simultaneous multi-band Photometry with the Mephisto facility&lt;/a&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 29 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;Mephisto J124808.96+272738&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: Mephisto望远镜通过多波段巡天发现了一个正在持续变亮的新光学暂现源Mephisto J124808.96+272738，暂未分类。
+&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标亮度在我们的1米望远镜测光极限之内，具有光学后随观测价值。但由于缺乏光谱信息且暂未明确物理性质，建议首先获取光谱以确定其属性，再决定是否申请其他设备进行多波段联合观测。&lt;/p&gt;
+&lt;hr /&gt;</description>
+      <link>https://DieRingedesSaturn.github.io/arxiv_daily/atels/2026-W53/</link>
+      <pubDate>Sat, 02 Jan 2027 13:47:00 +0000</pubDate>
+      <source url="https://DieRingedesSaturn.github.io/arxiv_daily/feed_rss_updated.xml">ArXiv Daily Tracker</source>
+      
+      <guid isPermaLink="true">https://DieRingedesSaturn.github.io/arxiv_daily/atels/2026-W53/</guid>
+      
+    </item>
     
     <item>
       <title>arXiv Daily: 2027-01-01</title>
@@ -186,104 +310,6 @@
       <source url="https://DieRingedesSaturn.github.io/arxiv_daily/feed_rss_updated.xml">ArXiv Daily Tracker</source>
       
       <guid isPermaLink="true">https://DieRingedesSaturn.github.io/arxiv_daily/posts/Arxiv_Summary_2027-01-01/</guid>
-      
-    </item>
-    
-    <item>
-      <title>ATel Weekly: 2026-W53</title>
-      
-      
-      
-      
-      <description>&lt;h1 id=&#34;atel-weekly-2026-w53&#34;&gt;ATel Weekly: 2026-W53&lt;/h1&gt;
-&lt;p&gt;&lt;em&gt;Tags: #ATel #TNS&lt;/em&gt;&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;1-tns-astronote-2026-418-atlas26ptu-at2026atux-discovery-of-a-candidate-sn-in-mcg-01-23-021-73-mpc&#34;&gt;[1] | TNS AstroNote 2026-418: &lt;a href=&#34;https://www.wis-tns.org/astronotes/astronote/2026-418&#34;&gt;ATLAS26ptu (AT2026atux): discovery of a candidate SN in MCG-01-23-021 (73 Mpc)&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 31 Dec 2026 17:01 UTC | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;AT2026atux&lt;/code&gt; | &lt;strong&gt;类型&lt;/strong&gt;: Object/s-Discovery/Classification&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;简报要点&lt;/strong&gt;: 本文报告了ATLAS巡天项目在星系MCG-01-23-021中发现的一颗暂现源AT2026atux，距离约为73 Mpc。该目标已被ePESSTO+分类为具有闪光特征的II型超新星，光谱呈现非常蓝的连续谱，目前处于缓慢演化阶段。&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标是一颗相对较近的超新星，但属于课题组核心研究的致密天体吸积与高能暂现源范畴之外，且其当前星等超出了课题组1米望远镜的光谱极限，不建议作为重点跟进目标。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;4-tns-astronote-2026-417-roman-imaging-of-at-2026atxp-and-two-upcoming-opportunities-to-test-for-fading&#34;&gt;[4] | TNS AstroNote 2026-417: &lt;a href=&#34;https://www.wis-tns.org/astronotes/astronote/2026-417&#34;&gt;Roman imaging of AT 2026atxp and two upcoming opportunities to test for fading&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 31 Dec 2026 16:18 UTC | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;AT 2026atxp&lt;/code&gt; | &lt;strong&gt;类型&lt;/strong&gt;: Object/s-Discovery/Classification&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;简报要点&lt;/strong&gt;: 本篇 AstroNote 报告了基于南希·格雷斯·罗曼太空望远镜(Roman)公用调试观测数据发现的一颗未分类红外暂现源 AT 2026atxp。该源在 F146 滤光片下被探测到持续变亮至约 25.57 等，且在较短的基线内显示出稳定的位置，其宿主星系关联尚不确定。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标是一颗红外波段微弱的暂现源，且星等极暗（约 25-26 等），超出了课题组 1 米光学望远镜的极限。由于其属于远距离或高红移的暂现源候选体，且缺乏 X射线或射星等强相关高能多波段指引，与本组当前的核心吸积物理和中小望远镜跟进能力匹配度较低，暂不建议投入主要精力跟进。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;1-tns-astronote-2026-416-epessto-spectroscopic-classification-of-optical-transients&#34;&gt;[1] | TNS AstroNote 2026-416: &lt;a href=&#34;https://www.wis-tns.org/astronotes/astronote/2026-416&#34;&gt;ePESSTO+ spectroscopic classification of optical transients&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 31 Dec 2026 15:08 UTC | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;ePESSTO+&lt;/code&gt; | &lt;strong&gt;类型&lt;/strong&gt;: Object/s-Discovery/Classification&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;简报要点&lt;/strong&gt;: ePESSTO+团队利用ESO NTT望远镜对多个光学暂现源进行了光谱分类，包括三种Ia型超新星、一种Ia-91T型、三种II型超新星（含一个显示闪光特征的年轻II型超新星SN2026atux）以及两个性质不明的噪声光谱目标。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 该笔记主要涉及常规超新星的光谱分类与证认，与课题组核心研究的吸积物理、黑洞X射线双星及AGN等方向无关，不建议投入设备进行跟进。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;6-atel-18231-superhumps-during-the-superoutburst-of-the-dwarf-nova-v0683-vir&#34;&gt;[6] | ATel 18231: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18231&#34;&gt;Superhumps during the superoutburst of the dwarf nova V0683 Vir&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 31 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;V0683 Vir&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 研究人员利用ZTF和LCOGT 1米望远镜发现矮新星V0683 Vir正处于超级爆发状态，并首次探测到了其超驼峰(superhump)周期约为88.5分钟，证实其为SU UMa型矮新星。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标是一颗激变变星(CV)，其爆发亮度的测光监测适合1米级光学望远镜跟进。但由于该目标已经过峰值并已有LCO等设备持续后随，暂无必要额外申请我方望远镜观测。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;0-tns-astronote-2026-415-spectroscopic-classifications-of-wfst-transients-with-arc-35-mkosmos&#34;&gt;[0] | TNS AstroNote 2026-415: &lt;a href=&#34;https://www.wis-tns.org/astronotes/astronote/2026-415&#34;&gt;Spectroscopic Classifications of WFST Transients with ARC 3.5-m/KOSMOS&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 31 Dec 2026 10:38 UTC | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;WFST&lt;/code&gt; | &lt;strong&gt;类型&lt;/strong&gt;: Object/s-Discovery/Classification&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;简报要点&lt;/strong&gt;: 本篇 AstroNote 报道了利用 APO 3.5米望远镜上的 KOSMOS 光谱仪对四个来自 WFST 的暂现源进行的体光谱分类结果，包含一例 Ia 型超新星、一例 I 型超亮超新星、一例 II 型超新星以及一例 Ib 型超新星。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 报道的目标均为经典超新星，不属于本课题组重点关注的黑洞X射线双星、活动星系核、TDE或QPE等吸积物理范畴，且缺乏适合本组1米光学望远镜的具体跟进价值，相关性较低。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;1-tns-astronote-2026-414-atlas26ptb-at2026atin-discovery-of-a-candidate-sn-in-eso-111-g-010-67-mpc&#34;&gt;[1] | TNS AstroNote 2026-414: &lt;a href=&#34;https://www.wis-tns.org/astronotes/astronote/2026-414&#34;&gt;ATLAS26ptb (AT2026atin): discovery of a candidate SN in ESO 111- G 010 (67 Mpc)&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 30 Dec 2026 20:06 UTC | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;AT2026atin&lt;/code&gt; | &lt;strong&gt;类型&lt;/strong&gt;: Object/s-Discovery/Classification&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;简报要点&lt;/strong&gt;: 本篇 AstroNote 报告了由 ATLAS 巡天项目在星系 ESO 111- G 010 中发现的一颗候选超新星暂现源 AT2026atin (ATLAS26ptb)，距离约为 67 Mpc，发现时星等约 17.02 等。观测者鼓励对该目标进行光谱分类和后续观测。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标为常规超新星，不属于课题组重点关注的黑洞X射线双星、AGN吸积、TDE或QPE等核心研究范畴，相关性较低，暂无须使用组内设备跟进。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;6-atel-18230-gaia17bet-superhump-period-determination-during-a-new-superoutburst&#34;&gt;[6] | ATel 18230: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18230&#34;&gt;Gaia17bet: superhump period determination during a new superoutburst&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 31 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;Gaia17bet&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: 研究团队通过LCOGT 1米望远镜对矮新星Gaia17bet进行了时序光度观测，在其超级爆发期间成功探测到了超驼峰（superhumps）信号，测得超驼峰周期约为0.059867天。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标为激变变星，属于我方1米光学望远镜的观测能力范围内，且具备光学后随监测价值，但由于已有LCO等国际设备深度介入，暂无迫切申请其他大型设备的必要。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;4-tns-astronote-2026-413-epessto-spectroscopic-classification-of-optical-transients&#34;&gt;[4] | TNS AstroNote 2026-413: &lt;a href=&#34;https://www.wis-tns.org/astronotes/astronote/2026-413&#34;&gt;ePESSTO+ spectroscopic classification of optical transients&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 30 Dec 2026 14:19 UTC | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;ePESSTO+&lt;/code&gt; | &lt;strong&gt;类型&lt;/strong&gt;: Object/s-Discovery/Classification&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;简报要点&lt;/strong&gt;: ePESSTO+ 团队利用 ESO NTT 望远镜对多个光学暂现源进行了光谱分类，其中包括两颗 Ia 型超新星、一颗 Iax 型超新星以及一颗激变变星 (CV)。&lt;strong&gt;观测短评&lt;/strong&gt;: 该通告包含一颗激变变星分类，虽然本课题组主要关注高能吸积与暂现源，但该 CV 目标或可评估其是否适合利用本台 1m 光学望远镜进行常规跟进。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;3-tns-astronote-2026-412-ubc-southern-observatory-photometric-follow-up-of-selected-transients-2026-dec-25-28&#34;&gt;[3] | TNS AstroNote 2026-412: &lt;a href=&#34;https://www.wis-tns.org/astronotes/astronote/2026-412&#34;&gt;UBC Southern Observatory photometric follow-up of selected transients (2026 Dec 25-28)&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 30 Dec 2026 13:51 UTC | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;UBC Thunderbird South&lt;/code&gt; | &lt;strong&gt;类型&lt;/strong&gt;: Object/s-Data/Analysis&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;简报要点&lt;/strong&gt;: UBC南方天文台利用0.5米望远镜对多个光学暂现源（包括AT 2026afvu和AT 2026ahvu等）进行了B、V、R、I波段的光学测光监测与数据发布。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 本文仅为常规的小型望远镜光学测光后随报告，未明确具体暂现源物理属性，与本课题组核心的吸积物理及高能天体物理研究相关性较低，不建议重点跟进。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;6-atel-18229-optical-brightening-of-the-jetted-narrow-line-seyfert-1-galaxy-pmn-j09480022&#34;&gt;[6] | ATel 18229: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18229&#34;&gt;Optical brightening of the jetted narrow-line Seyfert 1 galaxy PMN J0948+0022&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 29 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;PMN J0948+0022&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: ZTF和ATLAS望远镜观测到喷流型窄线赛弗特1星系PMN J0948+0022发生显著光学耀发，亮度较基准水平上升约2星等，峰值出现在2026年12月12日，此前该源已被Fermi-LAT探测到高能伽马射线辐射增强。&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标属于活动星系核(AGN)范畴且当前处于光学亮态，实测r波段约为15.9星等，处于我方1m光学望远镜的观测极限内（极限16等），具备光学后随观测价值。建议结合Swift或空间X射线设备开展多波段联合观测申请。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;0-tns-astronote-2026-411-guidelines-for-the-submission-of-discovery-at-reports-to-the-tns&#34;&gt;[0] | TNS AstroNote 2026-411: &lt;a href=&#34;https://www.wis-tns.org/astronotes/astronote/2026-411&#34;&gt;Guidelines for the submission of discovery (AT) reports to the TNS&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 28 Dec 2026 19:20 UTC | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;Unknown&lt;/code&gt; | &lt;strong&gt;类型&lt;/strong&gt;: Announcement-General&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;简报要点&lt;/strong&gt;: 该 AstroNote 并非具体的暂现源观测报告，而是 TNS 官方发布的关于提交暂现源发现（AT）报告的最新指导方针与规范要求。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 本文仅为公告说明性质，不涉及具体的科学研究目标或可供跟进的天文爆发源，与课题组的观测研究兴趣完全无关。&lt;/p&gt;
-&lt;hr /&gt;
-&lt;h3 id=&#34;4-atel-18228-discovery-of-a-rising-optical-transient-mephisto-j12480896272738-in-simultaneous-multi-band-photometry-with-the-mephisto-facility&#34;&gt;[4] | ATel 18228: &lt;a href=&#34;https://www.astronomerstelegram.org/?read=18228&#34;&gt;Discovery of a rising Optical Transient (Mephisto J124808.96+272738) in simultaneous multi-band Photometry with the Mephisto facility&lt;/a&gt;&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;日期&lt;/strong&gt;: 29 Dec 2026 UT | &lt;strong&gt;源&lt;/strong&gt;: &lt;code&gt;Mephisto J124808.96+272738&lt;/code&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;爆发速递&lt;/strong&gt;: Mephisto望远镜通过多波段巡天发现了一个正在持续变亮的新光学暂现源Mephisto J124808.96+272738，暂未分类。
-&lt;strong&gt;观测短评&lt;/strong&gt;: 该目标亮度在我们的1米望远镜测光极限之内，具有光学后随观测价值。但由于缺乏光谱信息且暂未明确物理性质，建议首先获取光谱以确定其属性，再决定是否申请其他设备进行多波段联合观测。&lt;/p&gt;
-&lt;hr /&gt;</description>
-      <link>https://DieRingedesSaturn.github.io/arxiv_daily/atels/2026-W53/</link>
-      <pubDate>Fri, 01 Jan 2027 14:59:36 +0000</pubDate>
-      <source url="https://DieRingedesSaturn.github.io/arxiv_daily/feed_rss_updated.xml">ArXiv Daily Tracker</source>
-      
-      <guid isPermaLink="true">https://DieRingedesSaturn.github.io/arxiv_daily/atels/2026-W53/</guid>
       
     </item>
     
