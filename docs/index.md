@@ -9,18 +9,18 @@
 - **ATel 范围**: 17680 之后
 ## 最新天文简报 (ATel)
 
-### [1] | TNS AstroNote 2026-418: [ATLAS26ptu (AT2026atux): discovery of a candidate SN in MCG-01-23-021 (73 Mpc)](https://www.wis-tns.org/astronotes/astronote/2026-418)
-- **日期**: 31 Dec 2026 17:01 UTC | **源**: `AT2026atux` | **类型**: Object/s-Discovery/Classification
+### [3] | TNS AstroNote 2027-4: [AT 2026aqie: significant multiband brightening of an unclassified Rubin transient near a galaxy; spectroscopy encouraged](https://www.wis-tns.org/astronotes/astronote/2027-4)
+- **日期**: 02 Jan 2027 09:58 UTC | **源**: `AT 2026aqie` | **类型**: Object/s-Data/Analysis
 
-**简报要点**: 本文报告了ATLAS巡天项目在星系MCG-01-23-021中发现的一颗暂现源AT2026atux，距离约为73 Mpc。该目标已被ePESSTO+分类为具有闪光特征的II型超新星，光谱呈现非常蓝的连续谱，目前处于缓慢演化阶段。**观测短评**: 该目标是一颗相对较近的超新星，但属于课题组核心研究的致密天体吸积与高能暂现源范畴之外，且其当前星等超出了课题组1米望远镜的光谱极限，不建议作为重点跟进目标。
+**简报要点**: 本文报道了利用 Rubin/LSST 警报流发现的光学暂现源 AT 2026aqie 的光变演化及多波段变亮特征，可能为超新星或激变变星。
+**观测短评**: 该目标亮度较暗（i波段约21.9等），接近本组1米望远镜的测光极限，且缺乏强相关性，暂不建议优先跟进。
 
 ---
 
-### [4] | TNS AstroNote 2026-417: [Roman imaging of AT 2026atxp and two upcoming opportunities to test for fading](https://www.wis-tns.org/astronotes/astronote/2026-417)
-- **日期**: 31 Dec 2026 16:18 UTC | **源**: `AT 2026atxp` | **类型**: Object/s-Discovery/Classification
+### [6] | TNS AstroNote 2027-3: [Two nearby galaxies that lost their bright radio sources since the 1990s: WISEA J145824.34-373010.8 and 2MFGC 3334](https://www.wis-tns.org/astronotes/astronote/2027-3)
+- **日期**: 02 Jan 2027 09:54 UTC | **源**: `WISEA J145824.34-373010.8` | **类型**: Object/s-Data/Analysis
 
-**简报要点**: 本篇 AstroNote 报告了基于南希·格雷斯·罗曼太空望远镜(Roman)公用调试观测数据发现的一颗未分类红外暂现源 AT 2026atxp。该源在 F146 滤光片下被探测到持续变亮至约 25.57 等，且在较短的基线内显示出稳定的位置，其宿主星系关联尚不确定。
-**观测短评**: 该目标是一颗红外波段微弱的暂现源，且星等极暗（约 25-26 等），超出了课题组 1 米光学望远镜的极限。由于其属于远距离或高红移的暂现源候选体，且缺乏 X射线或射星等强相关高能多波段指引，与本组当前的核心吸积物理和中小望远镜跟进能力匹配度较低，暂不建议投入主要精力跟进。
+**简报要点**: 本篇 AstroNote 报道了通过对比公共射电巡天数据（NVSS与RACS），发现两个邻近星系（WISEA J145824.34-373010.8 和 2MFGC 3334）中的亮射电辐射源在过去几十年间显著变暗（衰减达数十倍）。作者指出其可能源于喷流衰减、潮汐撕裂事件（TDE）或离轴伽马射线暴。**观测短评**: 该发现涉及活动星系核（AGN）及可能的暂现吸积事件（如TDE）的长期射电时变，与课题组在吸积与喷流物理领域的研究兴趣相关。鉴于作者建议进行光学光谱和甚长基线干涉（VLBI）后随观测，若能结合多波段射电或空间X射线设备进行联合跟进，将具有一定的研究价值。
 
 ---
 
